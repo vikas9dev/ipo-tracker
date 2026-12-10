@@ -61,7 +61,7 @@ git switch main
 | ipowatch GMP page | A second GMP, to cross-check | every run | Cross-check is skipped |
 | NSE current issues | Official total subscription | every run | investorgain's figure is used |
 | chittorgarh mainboard + SME lists | Archive: every IPO since the 1st of last month | once a day | Yesterday's list is kept |
-| ipowatch detail page (per IPO) | Financials, KPIs, peers, anchor book, promoter holding | 6 h while open, else 1 day; once after listing | "No data" for the long-term verdict |
+| ipowatch detail page (per IPO) | Financials, KPIs, peers, anchor book, promoter holding | 6 h while open, else 1 day; once after listing | "No data" for the long-term score |
 | ipowatch GMP page (per IPO) | The source's own day-by-day GMP history | same | Only this tracker's snapshots are charted |
 | chittorgarh IPO page (per IPO) | Lot, subscription by category (QIB, NII, retail), listing-day open/high/low/close, broker views | same | Those parts are hidden |
 
@@ -93,7 +93,7 @@ kept only in memory.
 ## The page
 
 - Summary cards: open now, upcoming, average listing gain (30 days), GMP accuracy, best GMP now.
-- "Open for bidding" cards with countdown, GMP, subscription and both verdicts.
+- "Open for bidding" cards with countdown, GMP, subscription and both scores.
 - Table with status tabs, segment (Mainboard by default), month and search filters. Every column
   sorts: click once (high→low, or A→Z), twice to flip, three times for the default order.
 - Click a card or row: a drawer with Overview, GMP history, Subscription & listing, Company.
@@ -104,7 +104,7 @@ kept only in memory.
 
 Both are fixed rules. Each panel lists every rule that fired, with its points.
 
-**Listing gain** (apply, sell on listing day) — starts at 50.
+**Listing gain** (if sold on listing day) — starts at 50.
 
 | Rule | Points |
 |---|---|
@@ -117,7 +117,7 @@ Both are fixed rules. Each panel lists every rule that fired, with its points.
 | Closed under 3x, or under 2x on the last day | −15 / −10 |
 | SME | −10 |
 
-≥70 **Apply** · 55–69 **Maybe** · under 55 **Avoid** · no GMP yet → **Wait**.
+≥70 **Strong** · 55–69 **Fair** · under 55 **Weak** · no GMP yet → **Wait**.
 
 **Long term** (hold 3+ years) — starts at 40, because companies list when their numbers look
 best and the seller sets the price.
@@ -135,7 +135,7 @@ best and the seller sets the price.
 | OFS ≥75% / ≥50% of issue; fresh issue only | −10 / −5; +5 |
 | SME | −15 |
 
-≥75 **Hold-worthy** · 50–74 **Neutral** · under 50 **Avoid**.
+≥75 **Strong** · 50–74 **Fair** · under 50 **Weak**.
 
 Growth is measured on full financial years (the "31 MAR" columns) only. A part-year column,
 such as "30 JUN", is shown but not scored.
@@ -151,7 +151,7 @@ such as "30 JUN", is shown but not scored.
 | `lib/parse.mjs` | One parser per source |
 | `lib/chrome.mjs` | Headless Chrome, for pages built by JavaScript |
 | `lib/match.mjs` | Matches names across sources; `IPOWATCH_ALIASES` for brand names (OYO → Oravel Stays) |
-| `lib/score.mjs` | The two verdicts |
+| `lib/score.mjs` | The two scores |
 
 When a source changes its layout, the run still finishes but fields come back empty, and the
 banner on the page names the failing source. Fix the parser in `lib/parse.mjs` and its test.

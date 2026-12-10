@@ -5,9 +5,9 @@ import { applyMath, gmpTrend, listingScore, longTermScore } from '../lib/score.m
 const NOW = Date.parse('2026-12-10T06:00:00Z');
 const base = { name: 'Test Co', segment: 'mainboard', status: 'open', priceHigh: 100, lot: 150, gmp: 30, gmpPct: 30, sub: 60 };
 
-test('strong GMP and subscription → Apply', () => {
+test('strong GMP and subscription → Strong', () => {
   const r = listingScore(base, { nowMs: NOW });
-  assert.equal(r.verdict.label, 'Apply');
+  assert.equal(r.verdict.label, 'Strong');
   assert.ok(r.reasons.length >= 2);
 });
 
@@ -16,8 +16,8 @@ test('no GMP → Wait, listed → Listed', () => {
   assert.equal(listingScore({ ...base, status: 'listed' }).verdict.label, 'Listed');
 });
 
-test('flat GMP → Avoid; SME is marked down', () => {
-  assert.equal(listingScore({ ...base, gmp: 1, gmpPct: 1, sub: 2 }, { nowMs: NOW }).verdict.label, 'Avoid');
+test('flat GMP → Weak; SME is marked down', () => {
+  assert.equal(listingScore({ ...base, gmp: 1, gmpPct: 1, sub: 2 }, { nowMs: NOW }).verdict.label, 'Weak');
   const main = listingScore(base, { nowMs: NOW }).score;
   const sme = listingScore({ ...base, segment: 'sme' }, { nowMs: NOW }).score;
   assert.equal(main - sme, 10);
@@ -57,20 +57,20 @@ const det = (over = {}) => ({
   ...over,
 });
 
-test('long term: steady grower priced under peers → Hold-worthy', () => {
+test('long term: steady grower priced under peers → Strong', () => {
   const r = longTermScore(base, det());
-  assert.equal(r.verdict.label, 'Hold-worthy');
+  assert.equal(r.verdict.label, 'Strong');
   // The partial quarter (30 JUN) is ignored: growth is measured on full years only.
   assert.ok(r.reasons.some((x) => /Revenue grew \+29\.1% a year over 2 years/.test(x.text)));
 });
 
-test('long term: loss-maker, mostly OFS → Avoid', () => {
+test('long term: loss-maker, mostly OFS → Weak', () => {
   const d = det({
     financials: { periods: ['31 MAR 2026', '31 MAR 2025'], rows: { 'Total Income': [100, 90], 'Profit After Tax': [-10, -5] } },
     kpis: {},
     summary: { issueSizeCr: 100, freshCr: 10, ofsCr: 90 },
   });
-  assert.equal(longTermScore(base, d).verdict.label, 'Avoid');
+  assert.equal(longTermScore(base, d).verdict.label, 'Weak');
 });
 
 test('long term: SME, sudden profit jump and thin margin all cost points', () => {
