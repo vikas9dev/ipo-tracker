@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IPO Tracker</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📈</text></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#table-section">Skip to the IPO table</a>
+
+  <header class="appbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true">₹</span>
+      <div>
+        <div class="brand-name">IPO Tracker</div>
+        <div class="brand-sub">Indian IPOs · GMP · rule-based verdicts</div>
+      </div>
+    </div>
+    <div class="appbar-right">
+      <span class="pill" id="status-line" role="status">Loading…</span>
+      <button id="refresh" type="button" class="btn primary"><span class="spin" aria-hidden="true"></span><span>Refresh</span></button>
+    </div>
+  </header>
+
+  <main class="page">
+    <div id="errors" class="banner warn" hidden></div>
+
+    <section aria-labelledby="kpi-title">
+      <h2 id="kpi-title" class="visually-hidden">Summary</h2>
+      <div class="kpis" id="kpis"></div>
+    </section>
+
+    <section id="open-section" aria-labelledby="open-title" hidden>
+      <div class="section-head">
+        <h2 id="open-title">Open for bidding</h2>
+        <span class="muted" id="open-sub"></span>
+      </div>
+      <div class="cards" id="open-cards"></div>
+    </section>
+
+    <section id="table-section" aria-labelledby="table-title" class="panel-box">
+      <div class="section-head">
+        <h2 id="table-title">All IPOs</h2>
+        <span class="muted">Click a column title to sort. Click a row for details.</span>
+      </div>
+
+      <div class="toolbar">
+        <div class="seg" role="tablist" aria-label="Status" id="tabs"></div>
+        <div class="filters">
+          <div class="seg small" role="group" aria-label="Segment" id="segment">
+            <button type="button" data-seg="mainboard" aria-pressed="true">Mainboard</button>
+            <button type="button" data-seg="sme" aria-pressed="false">SME</button>
+            <button type="button" data-seg="all" aria-pressed="false">All</button>
+          </div>
+          <label class="field"><span>Opened in</span>
+            <select id="month"><option value="all">All months</option></select>
+          </label>
+          <label class="field search"><span class="visually-hidden">Search</span>
+            <input id="search" type="search" placeholder="Search company…" autocomplete="off">
+          </label>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table class="ipos" id="ipos">
+          <thead><tr id="head"></tr></thead>
+          <tbody id="rows"></tbody>
+        </table>
+        <p id="empty" class="empty" hidden>No IPOs match these filters.</p>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <p><b>Read this first.</b> GMP (grey market premium) is an unofficial number from dealers. It is not regulated and can be
+        pushed up or down. The verdicts come from fixed rules, listed point by point for each IPO. They are not advice. Read the RHP before you apply.</p>
+      <p>Sources:
+        <a href="https://www.investorgain.com/report/live-ipo-gmp/331/" rel="noopener" target="_blank">investorgain</a> (list, GMP),
+        <a href="https://ipowatch.in/ipo-grey-market-premium-latest-ipo-gmp/" rel="noopener" target="_blank">ipowatch</a> (second GMP, GMP history, financials),
+        <a href="https://www.nseindia.com/market-data/all-upcoming-issues-ipo" rel="noopener" target="_blank">NSE</a> (subscription),
+        <a href="https://www.chittorgarh.com/report/mainboard-ipo-list-in-india-bse-nse/83/" rel="noopener" target="_blank">chittorgarh</a> (past IPOs, subscription by category, listing-day prices).
+      </p>
+    </footer>
+  </main>
+
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden>
+    <div class="drawer-head">
+      <div>
+        <h2 id="drawer-title">IPO</h2>
+        <div id="drawer-chips" class="chips"></div>
+      </div>
+      <button type="button" class="btn icon" id="drawer-close" aria-label="Close details">✕</button>
+    </div>
+    <div id="drawer-body" class="drawer-body"></div>
+  </aside>
+
+  <script src="app.js" type="module"></script>
+</body>
+</html>

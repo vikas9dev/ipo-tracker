@@ -1,0 +1,75 @@
+# Fetch new IPO data every 3 hours, save it on the `data` branch, and publish the site.
+#
+# One-time setup: Settings → Pages → Source: "GitHub Actions", and a `data` branch
+# (README → "GitHub Pages").
+
+name: Update and deploy
+
+on:
+  schedule:
+    - cron: '17 */3 * * *' # every 3 h (UTC). GitHub can start a scheduled run late.
+  workflow_dispatch: # "Run workflow" button
+  push:
+    branches: [main] # a code change rebuilds the site from the saved data
+
+permissions:
+  contents: write # push to the data branch
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    env:
+      IPO_DATA_DIR: ${{ github.workspace }}/data-wt
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Tests
+        run: npm test
+
+      - name: Check out the data branch
+        run: |
+          git fetch --depth=1 origin data
+          git worktree add --detach data-wt FETCH_HEAD
+
+      - name: Fetch new data
+        if: github.event_name != 'push'
+        # A failed source must not stop the deploy: the page shows the error and the last good data.
+        continue-on-error: true
+        run: node scripts/fetch.mjs
+
+      - name: Save the data
+        if: github.event_name != 'push'
+        working-directory: data-wt
+        run: |
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No change."
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -q -m "data: $(date -u +%Y-%m-%dT%H:%MZ)"
+          git push origin HEAD:data
+
+      - name: Build the site
+        run: node scripts/build-site.mjs site
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - id: deploy
+        uses: actions/deploy-pages@v4

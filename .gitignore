@@ -1,0 +1,5 @@
+node_modules/
+# Live data sits on the `data` branch (see README). Locally, npm start keeps it here.
+data/
+# Built by scripts/build-site.mjs
+site/
