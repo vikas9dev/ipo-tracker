@@ -336,6 +336,8 @@ async function openDrawer(id, { keepFocus = false } = {}) {
   document.body.style.overflow = 'hidden';
   $('#drawer-close').focus();
   renderRows();
+  // Stats: count each IPO opened as an event (GoatCounter; absent locally or when blocked).
+  window.goatcounter?.count?.({ path: `ipo/${id}`, title: x.name, event: true });
   const res = await fetch(`api/ipo/${encodeURIComponent(id)}.json`);
   if (state.openId !== id) return;
   if (!res.ok) {
