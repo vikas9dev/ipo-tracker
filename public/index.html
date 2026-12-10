@@ -3,7 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>IPO Tracker</title>
+  <title>IPO Tracker: live IPO GMP, subscription and listing gains (India)</title>
+  <meta name="description" content="Live GMP (grey market premium) of Indian IPOs, mainboard and SME: GMP history, subscription, listing gains and rule-based scores. Updated every 3 hours.">
+  <link rel="canonical" href="https://vikas9dev.github.io/ipo-tracker/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="IPO Tracker: live IPO GMP (India)">
+  <meta property="og:description" content="Live GMP (grey market premium) of Indian IPOs, mainboard and SME: GMP history, subscription, listing gains and rule-based scores. Updated every 3 hours.">
+  <meta property="og:url" content="https://vikas9dev.github.io/ipo-tracker/">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📈</text></svg>">
   <link rel="stylesheet" href="style.css">
 </head>
@@ -21,6 +27,7 @@
     <div class="appbar-right">
       <span class="pill" id="status-line" role="status">Loading…</span>
       <button id="refresh" type="button" class="btn primary"><span class="spin" aria-hidden="true"></span><span>Refresh</span></button>
+      <a id="visits" class="visits" target="_blank" rel="noopener" title="Site stats (GoatCounter)" hidden></a>
     </div>
   </header>
 
@@ -81,7 +88,6 @@
         <a href="https://www.nseindia.com/market-data/all-upcoming-issues-ipo" rel="noopener" target="_blank">NSE</a> (subscription),
         <a href="https://www.chittorgarh.com/report/mainboard-ipo-list-in-india-bse-nse/83/" rel="noopener" target="_blank">chittorgarh</a> (past IPOs, subscription by category, listing-day prices).
       </p>
-      <p id="visits" hidden></p>
     </footer>
   </main>
 

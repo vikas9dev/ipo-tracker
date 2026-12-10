@@ -674,7 +674,7 @@ $('#refresh').addEventListener('click', async () => {
 load();
 setInterval(load, 10 * 60 * 1000);
 
-// Public visitor count in the footer (GoatCounter's counter API). Only on the live site;
+// Public visitor count, top right (GoatCounter's counter API). Only on the live site;
 // stays hidden if the request fails or is blocked.
 const STATS = 'https://vikas9dev-ipo-tracker.goatcounter.com';
 async function showVisits() {
@@ -685,17 +685,11 @@ async function showVisits() {
     const { count } = await res.json();
     if (!count) return;
     const el = $('#visits');
-    el.innerHTML = '';
-    el.append(`👀 ${count} visitors so far · `);
-    const a = document.createElement('a');
-    a.href = STATS;
-    a.target = '_blank';
-    a.rel = 'noopener';
-    a.textContent = 'full stats';
-    el.append(a);
+    el.href = STATS;
+    el.textContent = `👀 Visitors: ${count}`;
     el.hidden = false;
   } catch {
-    // no stats: leave the line hidden
+    // no stats: leave the link hidden
   }
 }
 showVisits();
