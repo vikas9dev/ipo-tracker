@@ -52,7 +52,7 @@ const gmpGap = (x) => (x.gmpPct != null && x.listingGainPct != null ? round2(x.l
 
 const COLUMNS = [
   { key: 'name', label: 'IPO', type: 'text', value: (x) => x.name.toLowerCase(), cell: nameCell },
-  { key: 'dates', label: 'Dates', type: 'text', value: (x) => x.open || '', cell: (x) => `${day(x.open)} – ${day(x.close)}<br><span class="small">Lists ${day(x.listing)}</span>` },
+  { key: 'dates', label: 'Dates', type: 'text', value: (x) => x.open || '', cell: (x) => `<span class="nowrap">${day(x.open)} – ${day(x.close)}</span><br><span class="small nowrap">Lists ${day(x.listing)}</span>` },
   { key: 'price', label: 'Price ₹', labelListed: 'Issue → Listed ₹', num: true, value: (x) => x.priceHigh, cell: priceCell },
   { key: 'minInvest', label: 'Min. apply ₹', num: true, value: (x) => x.minInvest, cell: (x) => inr(x.minInvest) },
   { key: 'gmp', label: 'GMP', num: true, value: (x) => x.gmpPct, cell: gmpCell },

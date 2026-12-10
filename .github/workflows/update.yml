@@ -25,9 +25,6 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     env:
       IPO_DATA_DIR: ${{ github.workspace }}/data-wt
     steps:
@@ -71,5 +68,16 @@ jobs:
         with:
           path: site
 
+  # A separate job, as in GitHub's own Pages template. In the same job, deploy-pages sometimes
+  # looked for the artifact a moment after the upload and found none ("No artifacts named
+  # github-pages"). A new job starts only after the upload has fully finished.
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v4
