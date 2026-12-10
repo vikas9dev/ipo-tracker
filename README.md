@@ -1,5 +1,7 @@
 # IPO Tracker
 
+**Live site: https://vikas9dev.github.io/ipo-tracker/** (updates every 3 hours)
+
 A small site. It lists upcoming, open and recent Indian IPOs (mainboard and SME) with
 their GMP. Click a row to see the GMP history, issue details, financials, peers and two
 rule-based scores.
