@@ -20,6 +20,13 @@
       "gmpPct": 5.38,
       "sub": null,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
+      "gmp": 0.7,
+      "gmpPct": 5.38,
+      "sub": null,
+      "iwGmp": null
     }
   ],
   "atomberg-technologies": [
@@ -39,6 +46,13 @@
     },
     {
       "t": "2026-12-10T09:47:46.669Z",
+      "gmp": 35,
+      "gmpPct": 27.56,
+      "sub": null,
+      "iwGmp": null
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
       "gmp": 35,
       "gmpPct": 27.56,
       "sub": null,
@@ -66,6 +80,13 @@
       "gmpPct": 1.68,
       "sub": 0.11,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
+      "gmp": 3,
+      "gmpPct": 1.68,
+      "sub": 0.11,
+      "iwGmp": null
     }
   ],
   "lalbaba-engineering": [
@@ -88,6 +109,13 @@
       "gmp": 72,
       "gmpPct": 17.06,
       "sub": 0.17,
+      "iwGmp": null
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
+      "gmp": 72,
+      "gmpPct": 17.06,
+      "sub": 0.2,
       "iwGmp": null
     }
   ],
@@ -112,6 +140,13 @@
       "gmpPct": 14.81,
       "sub": 0.15,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
+      "gmp": 12,
+      "gmpPct": 14.81,
+      "sub": 0.16,
+      "iwGmp": null
     }
   ],
   "veritas-finance": [
@@ -131,6 +166,13 @@
     },
     {
       "t": "2026-12-10T09:47:46.669Z",
+      "gmp": 3,
+      "gmpPct": 0.85,
+      "sub": 0.02,
+      "iwGmp": null
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
       "gmp": 3,
       "gmpPct": 0.85,
       "sub": 0.02,
@@ -158,6 +200,13 @@
       "gmpPct": 1.89,
       "sub": 0.67,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
+      "gmp": 2,
+      "gmpPct": 1.89,
+      "sub": 0.68,
+      "iwGmp": null
     }
   ],
   "incred-holdings": [
@@ -180,6 +229,13 @@
       "gmp": 2,
       "gmpPct": 1.54,
       "sub": 0.51,
+      "iwGmp": null
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
+      "gmp": 2,
+      "gmpPct": 1.54,
+      "sub": 0.52,
       "iwGmp": null
     }
   ],
@@ -204,6 +260,13 @@
       "gmpPct": 0,
       "sub": 2.13,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
+      "gmp": 0,
+      "gmpPct": 0,
+      "sub": 2.47,
+      "iwGmp": null
     }
   ],
   "milestone-gears": [
@@ -226,6 +289,13 @@
       "gmp": 1,
       "gmpPct": 0.45,
       "sub": 0.41,
+      "iwGmp": 5
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
+      "gmp": 1,
+      "gmpPct": 0.45,
+      "sub": 0.44,
       "iwGmp": 5
     }
   ],
@@ -250,6 +320,13 @@
       "gmpPct": 8.75,
       "sub": 41.1,
       "iwGmp": 24
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
+      "gmp": 22,
+      "gmpPct": 9.17,
+      "sub": 50.26,
+      "iwGmp": 25
     }
   ],
   "cloud-interiors": [
@@ -269,6 +346,13 @@
     },
     {
       "t": "2026-12-10T09:47:46.669Z",
+      "gmp": 0,
+      "gmpPct": 0,
+      "sub": 21.14,
+      "iwGmp": 0
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
       "gmp": 0,
       "gmpPct": 0,
       "sub": 21.14,
@@ -296,6 +380,13 @@
       "gmpPct": 4.29,
       "sub": 7.69,
       "iwGmp": 3
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
+      "gmp": 3,
+      "gmpPct": 4.29,
+      "sub": 7.69,
+      "iwGmp": 3
     }
   ],
   "yogiraj-powertech": [
@@ -315,6 +406,13 @@
     },
     {
       "t": "2026-12-10T09:47:46.669Z",
+      "gmp": 1,
+      "gmpPct": 1.23,
+      "sub": 1.75,
+      "iwGmp": 1
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
       "gmp": 1,
       "gmpPct": 1.23,
       "sub": 1.75,
@@ -342,6 +440,13 @@
       "gmpPct": 0.33,
       "sub": 2.98,
       "iwGmp": 1
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
+      "gmp": 0.5,
+      "gmpPct": 0.33,
+      "sub": 2.98,
+      "iwGmp": 1
     }
   ],
   "tmc-transformers-india": [
@@ -363,6 +468,13 @@
       "t": "2026-12-10T09:47:46.669Z",
       "gmp": 6.5,
       "gmpPct": 1.01,
+      "sub": 3.5,
+      "iwGmp": 5
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
+      "gmp": 14,
+      "gmpPct": 2.18,
       "sub": 3.5,
       "iwGmp": 5
     }
@@ -388,6 +500,13 @@
       "gmpPct": 2.33,
       "sub": 1.97,
       "iwGmp": 4
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
+      "gmp": 14,
+      "gmpPct": 2.96,
+      "sub": 1.97,
+      "iwGmp": 4
     }
   ],
   "shree-balajee-tapes-packaging": [
@@ -407,6 +526,13 @@
     },
     {
       "t": "2026-12-10T09:47:46.669Z",
+      "gmp": 0,
+      "gmpPct": 0,
+      "sub": 2.61,
+      "iwGmp": 0
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
       "gmp": 0,
       "gmpPct": 0,
       "sub": 2.61,
@@ -434,6 +560,13 @@
       "gmpPct": 0,
       "sub": 0.96,
       "iwGmp": 0
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
+      "gmp": 0,
+      "gmpPct": 0,
+      "sub": 0.96,
+      "iwGmp": 0
     }
   ],
   "svatantra-microfin": [
@@ -450,6 +583,13 @@
       "gmpPct": null,
       "sub": null,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
+      "gmp": 0,
+      "gmpPct": null,
+      "sub": null,
+      "iwGmp": null
     }
   ],
   "govindah-nutrition": [
@@ -462,6 +602,13 @@
     },
     {
       "t": "2026-12-10T09:47:46.669Z",
+      "gmp": 0,
+      "gmpPct": 0,
+      "sub": null,
+      "iwGmp": null
+    },
+    {
+      "t": "2026-12-10T10:51:17.427Z",
       "gmp": 0,
       "gmpPct": 0,
       "sub": null,

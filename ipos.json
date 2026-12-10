@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T09:57:11.865Z",
+  "fetchedAt": "2026-12-10T10:51:17.427Z",
   "archiveFrom": "2026-11-01",
   "ipos": [
     {
@@ -415,7 +415,7 @@
       "iwSlug": "lalbaba-engineering",
       "cgUrl": "https://www.chittorgarh.com/ipo/lalbaba-engineering-ipo/2660/",
       "nseSymbol": "LALBABA",
-      "subNse": 0.17,
+      "subNse": 0.2,
       "subCat": {
         "qib": 0,
         "nii": 0.11,
@@ -574,7 +574,7 @@
       "iwSlug": "aditya-creative-ornaments",
       "cgUrl": "https://www.chittorgarh.com/ipo/aditya-creative-ornaments-ipo/3237/",
       "nseSymbol": "ACOL",
-      "subNse": 0.67,
+      "subNse": 0.68,
       "subCat": {
         "qib": 0.83,
         "nii": 0.64,
@@ -628,7 +628,7 @@
       "iwSlug": "incred-holdings",
       "cgUrl": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
       "nseSymbol": "INCRDFIN",
-      "subNse": 0.51,
+      "subNse": 0.52,
       "subCat": {
         "qib": 2.18,
         "nii": 0.06,
@@ -738,7 +738,7 @@
       "iwSlug": "milestone-gears",
       "cgUrl": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/",
       "nseSymbol": "MILEGEARS",
-      "subNse": 0.42,
+      "subNse": 0.44,
       "subCat": {
         "qib": 0.69,
         "nii": 0.08,
@@ -786,13 +786,13 @@
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
-      "iwGmp": 24,
-      "iwGmpPct": 10,
+      "iwGmp": 25,
+      "iwGmpPct": 10.42,
       "iwUrl": "https://ipowatch.in/mehta-hitech-industries-ipo-details/",
       "iwSlug": "mehta-hitech-industries",
       "cgUrl": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
       "nseSymbol": "MEHTAHITEC",
-      "subNse": 43.1,
+      "subNse": 50.26,
       "subCat": {
         "qib": 1.64,
         "nii": 42.48,
