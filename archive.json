@@ -1,25 +1,73 @@
 {
-  "fetchedAt": "2026-12-10T08:34:17.916Z",
+  "fetchedAt": "2026-12-11T05:57:53.143Z",
   "rows": [
+    {
+      "name": "Anjali Labtech",
+      "fullName": "Anjali Labtech Ltd.",
+      "cgUrl": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
+      "cgSlug": "anjali-labtech",
+      "segment": "mainboard",
+      "open": "2026-12-18",
+      "close": "2026-12-22",
+      "listing": null,
+      "priceLow": null,
+      "priceHigh": null,
+      "sizeCr": 1225,
+      "freshCr": 925,
+      "ofsCr": 300,
+      "listingAt": "BSE, NSE"
+    },
+    {
+      "name": "Appl Containers",
+      "fullName": "Appl Containers Ltd.",
+      "cgUrl": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
+      "cgSlug": "appl-containers",
+      "segment": "mainboard",
+      "open": "2026-12-17",
+      "close": "2026-12-21",
+      "listing": null,
+      "priceLow": 774,
+      "priceHigh": 819,
+      "sizeCr": 306.72,
+      "freshCr": 100.74,
+      "ofsCr": 205.98,
+      "listingAt": "BSE, NSE"
+    },
+    {
+      "name": "Sillverton Industries",
+      "fullName": "Sillverton Industries Ltd.",
+      "cgUrl": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
+      "cgSlug": "sillverton-industries",
+      "segment": "mainboard",
+      "open": "2026-12-16",
+      "close": "2026-12-18",
+      "listing": null,
+      "priceLow": 68,
+      "priceHigh": 72,
+      "sizeCr": 425,
+      "freshCr": 255.8,
+      "ofsCr": 169.2,
+      "listingAt": "BSE, NSE"
+    },
     {
       "name": "Svatantra Microfin",
       "fullName": "Svatantra Microfin Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
       "cgSlug": "svatantra-microfin",
       "segment": "mainboard",
-      "open": null,
-      "close": null,
+      "open": "2026-12-16",
+      "close": "2026-12-18",
       "listing": null,
-      "priceLow": null,
-      "priceHigh": null,
-      "sizeCr": 3000,
-      "freshCr": 1500,
-      "ofsCr": 1500,
+      "priceLow": 104,
+      "priceHigh": 110,
+      "sizeCr": 2116.21,
+      "freshCr": 1366.21,
+      "ofsCr": 750,
       "listingAt": "BSE, NSE"
     },
     {
       "name": "Oravel Stays",
-      "fullName": "Oravel Stays Ltd. (Oravel Stays (OYO) IPO)",
+      "fullName": "Oravel Stays Ltd. (Oravel Stays (OYO) IPO) O",
       "cgUrl": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
       "cgSlug": "oyo",
       "segment": "mainboard",
@@ -35,7 +83,7 @@
     },
     {
       "name": "Atomberg Technologies",
-      "fullName": "Atomberg Technologies Ltd.",
+      "fullName": "Atomberg Technologies Ltd. O",
       "cgUrl": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
       "cgSlug": "atomberg-technologies",
       "segment": "mainboard",
@@ -50,7 +98,7 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Lalbaba Engineering Ltd. O",
+      "name": "Lalbaba Engineering",
       "fullName": "Lalbaba Engineering Ltd. O",
       "cgUrl": "https://www.chittorgarh.com/ipo/lalbaba-engineering-ipo/2660/",
       "cgSlug": "lalbaba-engineering",
@@ -66,7 +114,7 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Social Worth Technologies Ltd. O",
+      "name": "Social Worth Technologies",
       "fullName": "Social Worth Technologies Ltd. O",
       "cgUrl": "https://www.chittorgarh.com/ipo/social-worth-technologies-ipo/3164/",
       "cgSlug": "social-worth-technologies",
@@ -82,8 +130,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Veritas Finance Ltd. O",
-      "fullName": "Veritas Finance Ltd. O",
+      "name": "Veritas Finance",
+      "fullName": "Veritas Finance Ltd. CT",
       "cgUrl": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/",
       "cgSlug": "veritas-finance",
       "segment": "mainboard",
@@ -98,8 +146,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "InCred Holdings Ltd. O",
-      "fullName": "InCred Holdings Ltd. O",
+      "name": "InCred Holdings",
+      "fullName": "InCred Holdings Ltd. CT",
       "cgUrl": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
       "cgSlug": "incred-holdings",
       "segment": "mainboard",
@@ -114,14 +162,14 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Milestone Gears Ltd. CT",
-      "fullName": "Milestone Gears Ltd. CT",
+      "name": "Milestone Gears",
+      "fullName": "Milestone Gears Ltd. P",
       "cgUrl": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/",
       "cgSlug": "milestone-gears",
       "segment": "mainboard",
       "open": "2026-12-08",
       "close": "2026-12-10",
-      "listing": null,
+      "listing": "2026-12-15",
       "priceLow": 211,
       "priceHigh": 222,
       "sizeCr": 975,
@@ -130,14 +178,14 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Mehta Hitech Industries Ltd. CT",
-      "fullName": "Mehta Hitech Industries Ltd. CT",
+      "name": "Mehta Hitech Industries",
+      "fullName": "Mehta Hitech Industries Ltd. P",
       "cgUrl": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
       "cgSlug": "mehta-hitech",
       "segment": "mainboard",
       "open": "2026-12-08",
       "close": "2026-12-10",
-      "listing": null,
+      "listing": "2026-12-15",
       "priceLow": 225,
       "priceHigh": 240,
       "sizeCr": 153.24,
@@ -146,7 +194,7 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Gujarat Victory Forging Ltd. P",
+      "name": "Gujarat Victory Forging",
       "fullName": "Gujarat Victory Forging Ltd. P",
       "cgUrl": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
       "cgSlug": "gujarat-victory-forging",
@@ -162,15 +210,15 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Integris Medtech Ltd. P",
-      "fullName": "Integris Medtech Ltd. P",
+      "name": "Integris Medtech",
+      "fullName": "Integris Medtech Ltd. LT",
       "cgUrl": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
       "cgSlug": "integris-medtech",
       "segment": "mainboard",
       "open": "2026-12-04",
       "close": "2026-12-08",
       "listing": "2026-12-11",
-      "priceLow": 450,
+      "priceLow": 473,
       "priceHigh": 473,
       "sizeCr": 1112.6,
       "freshCr": 600,
@@ -178,31 +226,31 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Travelstack Tech Ltd. P",
-      "fullName": "Travelstack Tech Ltd. P",
+      "name": "Travelstack Tech",
+      "fullName": "Travelstack Tech Ltd. LT",
       "cgUrl": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/",
       "cgSlug": "travelstack-tech",
       "segment": "mainboard",
       "open": "2026-12-04",
       "close": "2026-12-08",
       "listing": "2026-12-11",
-      "priceLow": 166,
+      "priceLow": 175,
       "priceHigh": 175,
-      "sizeCr": 662.65,
-      "freshCr": 200,
-      "ofsCr": 462.65,
+      "sizeCr": 646.37,
+      "freshCr": 198.71,
+      "ofsCr": 447.66,
       "listingAt": "BSE, NSE"
     },
     {
       "name": "TMC Transformers",
-      "fullName": "TMC Transformers (India) Ltd. P",
+      "fullName": "TMC Transformers (India) Ltd. LT",
       "cgUrl": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/",
       "cgSlug": "tmc-transformers-india",
       "segment": "mainboard",
       "open": "2026-12-04",
       "close": "2026-12-08",
       "listing": "2026-12-11",
-      "priceLow": 611,
+      "priceLow": 642,
       "priceHigh": 642,
       "sizeCr": 550,
       "freshCr": 550,
@@ -210,8 +258,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Encube Ethicals Ltd. LT",
-      "fullName": "Encube Ethicals Ltd. LT",
+      "name": "Encube Ethicals",
+      "fullName": "Encube Ethicals Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
       "cgSlug": "encube-ethicals",
       "segment": "mainboard",
@@ -754,54 +802,6 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Varmora Granito",
-      "fullName": "Varmora Granito Ltd.",
-      "cgUrl": "https://www.chittorgarh.com/ipo/varmora-granito-ipo/2563/",
-      "cgSlug": "varmora-granito",
-      "segment": "mainboard",
-      "open": "2026-09-22",
-      "close": "2026-09-24",
-      "listing": "2026-09-29",
-      "priceLow": 148,
-      "priceHigh": 148,
-      "sizeCr": 708.02,
-      "freshCr": 320,
-      "ofsCr": 388.02,
-      "listingAt": "BSE, NSE"
-    },
-    {
-      "name": "Sonaselection India",
-      "fullName": "Sonaselection India Ltd.",
-      "cgUrl": "https://www.chittorgarh.com/ipo/sonaselection-india-ipo/2805/",
-      "cgSlug": "sonaselection-india",
-      "segment": "mainboard",
-      "open": "2026-09-17",
-      "close": "2026-09-21",
-      "listing": "2026-09-24",
-      "priceLow": 99,
-      "priceHigh": 99,
-      "sizeCr": 141.57,
-      "freshCr": 141.57,
-      "ofsCr": null,
-      "listingAt": "BSE, NSE"
-    },
-    {
-      "name": "National Stock Exchange of India",
-      "fullName": "National Stock Exchange of India Ltd. (NSE IPO)",
-      "cgUrl": "https://www.chittorgarh.com/ipo/nse-ipo/3151/",
-      "cgSlug": "nse",
-      "segment": "mainboard",
-      "open": "2026-09-17",
-      "close": "2026-09-21",
-      "listing": "2026-09-24",
-      "priceLow": 1785,
-      "priceHigh": 1785,
-      "sizeCr": 22562.71,
-      "freshCr": null,
-      "ofsCr": 22562.71,
-      "listingAt": "BSE"
-    },
-    {
       "name": "Dasra Healthcare",
       "fullName": "Dasra Healthcare Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/",
@@ -834,6 +834,22 @@
       "listingAt": "BSE SME"
     },
     {
+      "name": "Paptech Corp",
+      "fullName": "Paptech Corp Ltd.",
+      "cgUrl": "https://www.chittorgarh.com/ipo/paptech-corp-ipo/3250/",
+      "cgSlug": "paptech-corp",
+      "segment": "sme",
+      "open": "2026-12-15",
+      "close": "2026-12-17",
+      "listing": null,
+      "priceLow": 95,
+      "priceHigh": 100,
+      "sizeCr": 37.92,
+      "freshCr": 37.92,
+      "ofsCr": null,
+      "listingAt": "BSE SME"
+    },
+    {
       "name": "Alps Digital Devices",
       "fullName": "Alps Digital Devices Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/alps-digital-devices-ipo/3362/",
@@ -851,7 +867,7 @@
     },
     {
       "name": "Govindah Nutrition",
-      "fullName": "Govindah Nutrition Ltd.",
+      "fullName": "Govindah Nutrition Ltd. O",
       "cgUrl": "https://www.chittorgarh.com/ipo/govindah-nutrition-ipo/2744/",
       "cgSlug": "govindah-nutrition",
       "segment": "sme",
@@ -866,8 +882,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Sobo Films Holdings Ltd. O",
-      "fullName": "Sobo Films Holdings Ltd. O",
+      "name": "Sobo Films Holdings",
+      "fullName": "Sobo Films Holdings Ltd. CT",
       "cgUrl": "https://www.chittorgarh.com/ipo/sobo-films-holdings-ipo/2717/",
       "cgSlug": "sobo-films-holdings",
       "segment": "sme",
@@ -882,8 +898,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Aditya Creative Ornaments Ltd. O",
-      "fullName": "Aditya Creative Ornaments Ltd. O",
+      "name": "Aditya Creative Ornaments",
+      "fullName": "Aditya Creative Ornaments Ltd. CT",
       "cgUrl": "https://www.chittorgarh.com/ipo/aditya-creative-ornaments-ipo/3237/",
       "cgSlug": "aditya-creative-ornaments",
       "segment": "sme",
@@ -898,14 +914,14 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Mother Agri Food Ltd. CT",
-      "fullName": "Mother Agri Food Ltd. CT",
+      "name": "Mother Agri Food",
+      "fullName": "Mother Agri Food Ltd. P",
       "cgUrl": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/",
       "cgSlug": "mother-agri-food",
       "segment": "sme",
       "open": "2026-12-08",
       "close": "2026-12-10",
-      "listing": null,
+      "listing": "2026-12-15",
       "priceLow": 40,
       "priceHigh": 42,
       "sizeCr": 25.24,
@@ -914,7 +930,7 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Shreyas Fabtech Ltd. P",
+      "name": "Shreyas Fabtech",
       "fullName": "Shreyas Fabtech Ltd. P",
       "cgUrl": "https://www.chittorgarh.com/ipo/shreyas-fabtech-ipo/2466/",
       "cgSlug": "shreyas-fabtech",
@@ -930,7 +946,7 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Yogiraj Powertech Ltd. P",
+      "name": "Yogiraj Powertech",
       "fullName": "Yogiraj Powertech Ltd. P",
       "cgUrl": "https://www.chittorgarh.com/ipo/yogiraj-powertech-ipo/2996/",
       "cgSlug": "yogiraj-powertech",
@@ -946,7 +962,7 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Cloud Interiors Ltd. P",
+      "name": "Cloud Interiors",
       "fullName": "Cloud Interiors Ltd. P",
       "cgUrl": "https://www.chittorgarh.com/ipo/cloud-interiors-ipo/3146/",
       "cgSlug": "cloud-interiors",
@@ -962,8 +978,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Shree Balajee Tapes & Packaging Ltd. P",
-      "fullName": "Shree Balajee Tapes & Packaging Ltd. P",
+      "name": "Shree Balajee Tapes & Packaging",
+      "fullName": "Shree Balajee Tapes & Packaging Ltd. LT",
       "cgUrl": "https://www.chittorgarh.com/ipo/shree-balajee-tapes-packaging-ipo/3232/",
       "cgSlug": "shree-balajee-tapes-packaging",
       "segment": "sme",
@@ -978,8 +994,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Vishwas Refoils & Consumer Ltd. LT",
-      "fullName": "Vishwas Refoils & Consumer Ltd. LT",
+      "name": "Vishwas Refoils & Consumer",
+      "fullName": "Vishwas Refoils & Consumer Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/vishwas-refoils-consumer-ipo/3230/",
       "cgSlug": "vishwas-refoils-consumer",
       "segment": "sme",
@@ -1584,22 +1600,6 @@
       "freshCr": 10.02,
       "ofsCr": null,
       "listingAt": "BSE SME"
-    },
-    {
-      "name": "Bench Mark Infotech Services",
-      "fullName": "Bench Mark Infotech Services Ltd.",
-      "cgUrl": "https://www.chittorgarh.com/ipo/bench-mark-infotech-services-ipo/3212/",
-      "cgSlug": "bench-mark-infotech-services",
-      "segment": "sme",
-      "open": "2026-09-25",
-      "close": "2026-09-29",
-      "listing": "2026-10-05",
-      "priceLow": 110,
-      "priceHigh": 110,
-      "sizeCr": 40.31,
-      "freshCr": 35.27,
-      "ofsCr": 5.04,
-      "listingAt": "NSE SME"
     }
   ]
 }
