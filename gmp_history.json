@@ -41,6 +41,13 @@
       "gmpPct": 3.46,
       "sub": 0.44,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 0.55,
+      "gmpPct": 4.23,
+      "sub": 0.44,
+      "iwGmp": null
     }
   ],
   "atomberg-technologies": [
@@ -85,6 +92,13 @@
       "gmpPct": 39.37,
       "sub": 1.28,
       "iwGmp": 41
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 63,
+      "gmpPct": 49.61,
+      "sub": 1.28,
+      "iwGmp": 45
     }
   ],
   "social-worth-technologies": [
@@ -129,6 +143,13 @@
       "gmpPct": 2.23,
       "sub": 0.13,
       "iwGmp": 2
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 4.5,
+      "gmpPct": 2.51,
+      "sub": 0.13,
+      "iwGmp": 3
     }
   ],
   "lalbaba-engineering": [
@@ -173,6 +194,13 @@
       "gmpPct": 18.96,
       "sub": 1.02,
       "iwGmp": 81
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 83,
+      "gmpPct": 19.67,
+      "sub": 1.02,
+      "iwGmp": 82
     }
   ],
   "sobo-films-holdings": [
@@ -217,6 +245,13 @@
       "gmpPct": 1.23,
       "sub": 1.44,
       "iwGmp": 8
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 1,
+      "gmpPct": 1.23,
+      "sub": 1.44,
+      "iwGmp": 1
     }
   ],
   "veritas-finance": [
@@ -261,6 +296,13 @@
       "gmpPct": 0.85,
       "sub": 1.1,
       "iwGmp": 2
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 0,
+      "gmpPct": 0,
+      "sub": 1.1,
+      "iwGmp": 0
     }
   ],
   "aditya-creative-ornaments": [
@@ -305,6 +347,13 @@
       "gmpPct": 0.47,
       "sub": 1.43,
       "iwGmp": 2
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 0.5,
+      "gmpPct": 0.47,
+      "sub": 1.43,
+      "iwGmp": 1.5
     }
   ],
   "incred-holdings": [
@@ -349,6 +398,13 @@
       "gmpPct": 0.65,
       "sub": 4.5,
       "iwGmp": 2
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 0.75,
+      "gmpPct": 0.58,
+      "sub": 4.5,
+      "iwGmp": 0.85
     }
   ],
   "mother-agri-food": [
@@ -389,6 +445,13 @@
     },
     {
       "t": "2026-12-11T23:43:21.051Z",
+      "gmp": 0,
+      "gmpPct": 0,
+      "sub": 3.79,
+      "iwGmp": 0
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
       "gmp": 0,
       "gmpPct": 0,
       "sub": 3.79,
@@ -437,6 +500,13 @@
       "gmpPct": 0.23,
       "sub": 1.06,
       "iwGmp": 1
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 2,
+      "gmpPct": 0.9,
+      "sub": 1.06,
+      "iwGmp": 0.5
     }
   ],
   "mehta-hitech": [
@@ -481,6 +551,13 @@
       "gmpPct": 10,
       "sub": 83.03,
       "iwGmp": 21
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 25.5,
+      "gmpPct": 10.62,
+      "sub": 83.03,
+      "iwGmp": 23
     }
   ],
   "cloud-interiors": [
@@ -521,6 +598,13 @@
     },
     {
       "t": "2026-12-11T23:43:21.051Z",
+      "gmp": 0,
+      "gmpPct": 0,
+      "sub": 21.14,
+      "iwGmp": 0
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
       "gmp": 0,
       "gmpPct": 0,
       "sub": 21.14,
@@ -569,6 +653,13 @@
       "gmpPct": 2.86,
       "sub": 7.69,
       "iwGmp": 3
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 3,
+      "gmpPct": 4.29,
+      "sub": 7.69,
+      "iwGmp": 2
     }
   ],
   "yogiraj-powertech": [
@@ -613,6 +704,13 @@
       "gmpPct": 1.23,
       "sub": 1.75,
       "iwGmp": 1
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 1,
+      "gmpPct": 1.23,
+      "sub": 1.75,
+      "iwGmp": 1
     }
   ],
   "gujarat-victory-forging": [
@@ -653,6 +751,13 @@
     },
     {
       "t": "2026-12-11T23:43:21.051Z",
+      "gmp": 0.5,
+      "gmpPct": 0.33,
+      "sub": 2.98,
+      "iwGmp": 0.5
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
       "gmp": 0.5,
       "gmpPct": 0.33,
       "sub": 2.98,
@@ -814,6 +919,13 @@
       "gmpPct": 5.45,
       "sub": null,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 5,
+      "gmpPct": 4.55,
+      "sub": null,
+      "iwGmp": null
     }
   ],
   "govindah-nutrition": [
@@ -851,6 +963,13 @@
       "gmpPct": 11.24,
       "sub": 0.3,
       "iwGmp": 9
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 20,
+      "gmpPct": 11.24,
+      "sub": 0.3,
+      "iwGmp": 18
     }
   ],
   "appl-containers": [
@@ -867,6 +986,13 @@
       "gmpPct": 0,
       "sub": null,
       "iwGmp": 0
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 18,
+      "gmpPct": 2.2,
+      "sub": null,
+      "iwGmp": null
     }
   ],
   "sillverton-industries": [
@@ -883,11 +1009,25 @@
       "gmpPct": 13.89,
       "sub": null,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 7,
+      "gmpPct": 9.72,
+      "sub": null,
+      "iwGmp": null
     }
   ],
   "hotel-polo-towers": [
     {
       "t": "2026-12-11T23:43:21.051Z",
+      "gmp": 0,
+      "gmpPct": null,
+      "sub": null,
+      "iwGmp": 0
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
       "gmp": 0,
       "gmpPct": null,
       "sub": null,
@@ -901,11 +1041,25 @@
       "gmpPct": null,
       "sub": null,
       "iwGmp": 0
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 0,
+      "gmpPct": null,
+      "sub": null,
+      "iwGmp": 0
     }
   ],
   "ndr-invit-trust-invit": [
     {
       "t": "2026-12-11T23:43:21.051Z",
+      "gmp": 0,
+      "gmpPct": null,
+      "sub": null,
+      "iwGmp": 0
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
       "gmp": 0,
       "gmpPct": null,
       "sub": null,
@@ -919,6 +1073,13 @@
       "gmpPct": 0,
       "sub": null,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 0,
+      "gmpPct": 0,
+      "sub": null,
+      "iwGmp": null
     }
   ],
   "dasra-healthcare": [
@@ -928,11 +1089,52 @@
       "gmpPct": 0,
       "sub": null,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 0,
+      "gmpPct": 0,
+      "sub": null,
+      "iwGmp": null
     }
   ],
   "meta-tech-ventures": [
     {
       "t": "2026-12-11T23:43:21.051Z",
+      "gmp": 0,
+      "gmpPct": 0,
+      "sub": null,
+      "iwGmp": null
+    },
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 0,
+      "gmpPct": 0,
+      "sub": null,
+      "iwGmp": null
+    }
+  ],
+  "carlsberg-india": [
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 60,
+      "gmpPct": null,
+      "sub": null,
+      "iwGmp": null
+    }
+  ],
+  "ujin-pharma": [
+    {
+      "t": "2026-12-12T14:54:13.069Z",
+      "gmp": 0,
+      "gmpPct": null,
+      "sub": null,
+      "iwGmp": 0
+    }
+  ],
+  "paptech-corp": [
+    {
+      "t": "2026-12-12T14:54:13.069Z",
       "gmp": 0,
       "gmpPct": 0,
       "sub": null,
