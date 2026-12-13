@@ -1,6 +1,6 @@
 {
   "social-worth-technologies": {
-    "fetchedAt": "2026-12-12T14:54:13.069Z",
+    "fetchedAt": "2026-12-13T05:59:41.833Z",
     "slug": "social-worth-technologies",
     "data": {
       "facts": {
@@ -250,7 +250,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-12T14:54:13.069Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://ipowatch.in/social-worth-technologies-ipo-gmp/",
       "points": [
         {
@@ -281,7 +281,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-12T14:54:13.069Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://www.chittorgarh.com/ipo/social-worth-technologies-ipo/3164/",
       "data": {
         "facts": {
@@ -362,7 +362,7 @@
     "final": false
   },
   "lalbaba-engineering": {
-    "fetchedAt": "2026-12-12T14:54:13.069Z",
+    "fetchedAt": "2026-12-13T05:59:41.833Z",
     "slug": "lalbaba-engineering",
     "data": {
       "facts": {
@@ -624,7 +624,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-12T14:54:13.069Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://ipowatch.in/lalbaba-engineering-ipo-gmp/",
       "points": [
         {
@@ -663,7 +663,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-12T14:54:13.069Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://www.chittorgarh.com/ipo/lalbaba-engineering-ipo/2660/",
       "data": {
         "facts": {
@@ -1860,7 +1860,7 @@
     "final": false
   },
   "mother-agri-food": {
-    "fetchedAt": "2026-12-11T23:43:21.051Z",
+    "fetchedAt": "2026-12-13T05:59:41.833Z",
     "slug": "mother-agri-food",
     "data": {
       "facts": {
@@ -2071,7 +2071,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-11T23:43:21.051Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://ipowatch.in/mother-agri-food-ipo-gmp/",
       "points": [
         {
@@ -2105,12 +2105,16 @@
         {
           "t": "2026-12-11T11:50:00.000Z",
           "gmp": 0
+        },
+        {
+          "t": "2026-12-12T11:30:00.000Z",
+          "gmp": 0
         }
       ],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-11T23:43:21.051Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/",
       "data": {
         "facts": {
@@ -2190,7 +2194,7 @@
     "final": false
   },
   "milestone-gears": {
-    "fetchedAt": "2026-12-11T23:43:21.051Z",
+    "fetchedAt": "2026-12-13T05:59:41.833Z",
     "slug": "milestone-gears",
     "data": {
       "facts": {
@@ -2437,7 +2441,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-11T23:43:21.051Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://ipowatch.in/milestone-gears-ipo-gmp/",
       "points": [
         {
@@ -2475,12 +2479,16 @@
         {
           "t": "2026-12-11T11:50:00.000Z",
           "gmp": 1
+        },
+        {
+          "t": "2026-12-12T11:30:00.000Z",
+          "gmp": 0.5
         }
       ],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-11T23:43:21.051Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/",
       "data": {
         "facts": {
@@ -2559,7 +2567,7 @@
     "final": false
   },
   "mehta-hitech": {
-    "fetchedAt": "2026-12-11T23:43:21.051Z",
+    "fetchedAt": "2026-12-13T05:59:41.833Z",
     "slug": "mehta-hitech-industries",
     "data": {
       "facts": {
@@ -2786,7 +2794,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-11T23:43:21.051Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://ipowatch.in/mehta-hitech-industries-ipo-gmp/",
       "points": [
         {
@@ -2824,12 +2832,16 @@
         {
           "t": "2026-12-11T11:50:00.000Z",
           "gmp": 21
+        },
+        {
+          "t": "2026-12-12T11:30:00.000Z",
+          "gmp": 23
         }
       ],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-11T23:43:21.051Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
       "data": {
         "facts": {
@@ -2909,7 +2921,7 @@
     "final": false
   },
   "svatantra-microfin": {
-    "fetchedAt": "2026-12-11T23:43:21.051Z",
+    "fetchedAt": "2026-12-13T05:59:41.833Z",
     "slug": "svatantra-microfin",
     "data": {
       "facts": {
@@ -3057,7 +3069,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-11T23:43:21.051Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://ipowatch.in/svatantra-microfin-ipo-gmp/",
       "points": [
         {
@@ -3071,12 +3083,16 @@
         {
           "t": "2026-12-11T11:53:00.000Z",
           "gmp": 0
+        },
+        {
+          "t": "2026-12-12T11:35:00.000Z",
+          "gmp": 6
         }
       ],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-11T23:43:21.051Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
       "data": {
         "facts": {
@@ -3148,7 +3164,7 @@
     "final": false
   },
   "alps-digital-devices": {
-    "fetchedAt": "2026-12-11T23:43:21.051Z",
+    "fetchedAt": "2026-12-13T05:59:41.833Z",
     "slug": "alps-digital-devices",
     "data": {
       "facts": {
@@ -3330,7 +3346,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-11T23:43:21.051Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://ipowatch.in/alps-digital-devices-ipo-gmp/",
       "points": [
         {
@@ -3340,12 +3356,16 @@
         {
           "t": "2026-12-11T11:53:00.000Z",
           "gmp": 0
+        },
+        {
+          "t": "2026-12-12T11:35:00.000Z",
+          "gmp": 0
         }
       ],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-11T23:43:21.051Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://www.chittorgarh.com/ipo/alps-digital-devices-ipo/3362/",
       "data": {
         "facts": {
@@ -3413,7 +3433,7 @@
     "final": false
   },
   "meta-tech-ventures": {
-    "fetchedAt": "2026-12-11T23:43:21.051Z",
+    "fetchedAt": "2026-12-13T05:59:41.833Z",
     "slug": "meta-tech-ventures",
     "data": {
       "facts": {
@@ -3571,7 +3591,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-11T23:43:21.051Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://ipowatch.in/meta-tech-ventures-ipo-gmp/",
       "points": [
         {
@@ -3581,12 +3601,16 @@
         {
           "t": "2026-12-11T11:53:00.000Z",
           "gmp": 0
+        },
+        {
+          "t": "2026-12-12T11:35:00.000Z",
+          "gmp": 0
         }
       ],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-11T23:43:21.051Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://www.chittorgarh.com/ipo/meta-tech-ventures-ipo/3209/",
       "data": {
         "facts": {
@@ -3643,7 +3667,7 @@
     "final": false
   },
   "dasra-healthcare": {
-    "fetchedAt": "2026-12-11T23:43:21.051Z",
+    "fetchedAt": "2026-12-13T05:59:41.833Z",
     "slug": "dasra-healthcare",
     "data": {
       "facts": {
@@ -3807,7 +3831,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-11T23:43:21.051Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://ipowatch.in/dasra-healthcare-ipo-gmp/",
       "points": [
         {
@@ -3817,12 +3841,16 @@
         {
           "t": "2026-12-11T11:53:00.000Z",
           "gmp": 0
+        },
+        {
+          "t": "2026-12-12T11:35:00.000Z",
+          "gmp": 0
         }
       ],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-11T23:43:21.051Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/",
       "data": {
         "facts": {
@@ -3890,7 +3918,7 @@
     "final": false
   },
   "oyo": {
-    "fetchedAt": "2026-12-12T14:54:13.069Z",
+    "fetchedAt": "2026-12-13T05:59:41.833Z",
     "slug": "oravel-stays",
     "data": {
       "facts": {
@@ -4130,7 +4158,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-12T14:54:13.069Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://ipowatch.in/oravel-stays-ipo-gmp/",
       "points": [
         {
@@ -4161,7 +4189,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-12T14:54:13.069Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
       "data": {
         "facts": {
@@ -4241,7 +4269,7 @@
     "final": false
   },
   "govindah-nutrition": {
-    "fetchedAt": "2026-12-12T14:54:13.069Z",
+    "fetchedAt": "2026-12-13T05:59:41.833Z",
     "slug": "govindah-nutrition",
     "data": {
       "facts": {
@@ -4454,7 +4482,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-12T14:54:13.069Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://ipowatch.in/govindah-nutrition-ipo-gmp/",
       "points": [
         {
@@ -4481,7 +4509,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-12T14:54:13.069Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://www.chittorgarh.com/ipo/govindah-nutrition-ipo/2744/",
       "data": {
         "facts": {
@@ -4556,7 +4584,7 @@
     "final": false
   },
   "atomberg-technologies": {
-    "fetchedAt": "2026-12-12T14:54:13.069Z",
+    "fetchedAt": "2026-12-13T05:59:41.833Z",
     "slug": "atomberg-technologies",
     "data": {
       "facts": {
@@ -4756,7 +4784,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-12T14:54:13.069Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://ipowatch.in/atomberg-technologies-ipo-gmp/",
       "points": [
         {
@@ -4787,7 +4815,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-12T14:54:13.069Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
       "data": {
         "facts": {
@@ -5777,7 +5805,7 @@
     "final": false
   },
   "gujarat-victory-forging": {
-    "fetchedAt": "2026-12-11T23:43:21.051Z",
+    "fetchedAt": "2026-12-13T05:59:41.833Z",
     "slug": "gujarat-victory-forgings",
     "data": {
       "facts": {
@@ -5992,7 +6020,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-11T23:43:21.051Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://ipowatch.in/gujarat-victory-forgings-ipo-gmp/",
       "points": [
         {
@@ -6034,12 +6062,16 @@
         {
           "t": "2026-12-11T11:50:00.000Z",
           "gmp": 0.5
+        },
+        {
+          "t": "2026-12-12T11:30:00.000Z",
+          "gmp": 0.5
         }
       ],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-11T23:43:21.051Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
       "data": {
         "facts": {
@@ -6047,6 +6079,7 @@
           "Listing Date": "Mon, Dec 14, 2026",
           "Face Value": "₹ 10 per share",
           "Price Band": "₹142 to ₹152",
+          "Issue Price": "₹152 per share",
           "Lot Size": "98 Shares",
           "Sale Type": "Fresh capital cum OFS",
           "Issue Type": "Bookbuilding IPO",
@@ -6123,7 +6156,7 @@
     "slug": "sobo-films",
     "url": "https://ipowatch.in/sobo-films-ipo-details/",
     "cg": {
-      "fetchedAt": "2026-12-11T05:57:53.143Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://www.chittorgarh.com/ipo/sobo-films-holdings-ipo/2717/",
       "data": {
         "facts": {
@@ -6144,9 +6177,9 @@
         },
         "listingDay": null,
         "subscription": {
-          "nii": 0.09,
-          "retail": 0.7,
-          "total": 0.39
+          "nii": 0.34,
+          "retail": 2.54,
+          "total": 1.44
         },
         "applications": [
           {
@@ -12932,7 +12965,7 @@
     }
   },
   "hotel-polo-towers": {
-    "fetchedAt": "2026-12-11T23:43:21.051Z",
+    "fetchedAt": "2026-12-13T05:59:41.833Z",
     "slug": "hotel-polo-towers",
     "url": "https://ipowatch.in/hotel-polo-towers-ipo-details/",
     "pageSlug": "hotel-polo-towers",
@@ -12943,8 +12976,8 @@
         "Price Band": "TBA",
         "Lot Size": "0 Shares",
         "Total Issue Size": "Approx 0.00 Cr 0 Equity Shares",
-        "Fresh Issue": "Approx 300.00 Cr 0 Equity Shares",
-        "Offer for Sale": "Approx 0.00 Cr 71,20,030 Equity Shares",
+        "Fresh Issue": "Approx 250.00 Cr 0 Equity Shares",
+        "Offer for Sale": "Approx 0.00 Cr 62,68,652 Equity Shares",
         "Retail Portion": "35%",
         "Sale Type": "Offer for sale, Fresh Issue",
         "Issue Type": "Bookbuilding IPO",
@@ -12976,57 +13009,66 @@
       "applications": [],
       "financials": {
         "periods": [
+          "30 JUN 2026",
+          "31 MAR 2026",
           "31 MAR 2025",
-          "31 MAR 2024",
-          "31 MAR 2023"
+          "31 MAR 2024"
         ],
         "rows": {
           "Assets": [
+            329.49,
+            307.23,
             269.38,
-            250.47,
-            229.58
+            250.47
           ],
           "Total Income": [
+            40.39,
+            137.14,
             123.62,
-            96.77,
-            87.53
+            96.77
           ],
           "Profit After Tax": [
+            9.58,
+            21.67,
             22.09,
-            12,
-            13.13
+            12
           ],
           "EBITDA": [
+            21.22,
+            57.75,
             55.14,
-            35.8,
-            35.06
+            35.8
           ],
           "NET Worth": [
+            null,
+            130.51,
             112.14,
-            101.77,
-            85.14
+            101.77
           ],
           "Reserves and Surplus": [
+            124,
+            115.6,
             111.72,
-            97.86,
-            85.14
+            97.86
           ],
           "Total Borrowing": [
+            72.57,
+            71.15,
             48.33,
-            56.77,
-            56.31
+            56.77
           ]
         }
       },
       "kpis": {
-        "asOf": "31 Mar 2025",
-        "ROE": "19.70%",
-        "ROCE": "15.90%",
-        "Return on Net Worth (RoNW)": "19.70%",
-        "PAT Margin": "17.87%",
-        "EBITDA Margin": "44.60%",
-        "Net Asset Value (NAV)": "₹19.38",
-        "Earning Per Share (EPS)": "₹3.47"
+        "asOf": "31 Mar 2026",
+        "ROE": "16.61%",
+        "ROCE": "15.00%",
+        "Debt/Equity Ratio": "0.55",
+        "Return on Net Worth (RoNW)": "16.61%",
+        "PAT Margin": "15.80%",
+        "EBITDA Margin": "42.11%",
+        "Net Asset Value (NAV)": "₹22.55",
+        "Earning Per Share (EPS)": "₹3.40"
       },
       "peers": [
         {
@@ -13091,7 +13133,7 @@
         "priceHigh": null,
         "lot": 0,
         "issueSizeCr": 0,
-        "freshCr": 300,
+        "freshCr": 250,
         "ofsCr": 0,
         "retailPortionPct": 35,
         "saleType": "Offer for sale, Fresh Issue",
@@ -13103,11 +13145,15 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-11T23:43:21.051Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://ipowatch.in/hotel-polo-towers-ipo-gmp/",
       "points": [
         {
           "t": "2026-12-11T11:55:00.000Z",
+          "gmp": 0
+        },
+        {
+          "t": "2026-12-12T11:26:00.000Z",
           "gmp": 0
         }
       ],
@@ -13148,7 +13194,7 @@
     }
   },
   "ndr-invit-trust-invit": {
-    "fetchedAt": "2026-12-11T23:43:21.051Z",
+    "fetchedAt": "2026-12-13T05:59:41.833Z",
     "slug": "ndr-invit-trust",
     "url": "https://ipowatch.in/ndr-invit-trust-ipo-details/",
     "pageSlug": "ndr-invit-trust",
@@ -13164,7 +13210,7 @@
         "Retail Portion": "75%",
         "Sale Type": "Offer for sale, Fresh Issue",
         "Issue Type": "Book-Building IPO",
-        "Listing Date": "28 Dec 2026",
+        "Listing Date": "31 Dec 2026",
         "Listing At": "BSE & NSE"
       },
       "reservation": [
@@ -13254,25 +13300,29 @@
         "retailPortionPct": 75,
         "saleType": "Offer for sale, Fresh Issue",
         "issueType": "Book-Building IPO",
-        "listingDate": "2026-12-28",
+        "listingDate": "2026-12-31",
         "listingAt": "BSE & NSE",
         "subscriptionX": 0
       }
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-11T23:43:21.051Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://ipowatch.in/ndr-invit-trust-ipo-gmp/",
       "points": [
         {
           "t": "2026-12-11T11:55:00.000Z",
+          "gmp": 0
+        },
+        {
+          "t": "2026-12-12T11:26:00.000Z",
           "gmp": 0
         }
       ],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-11T23:43:21.051Z",
+      "fetchedAt": "2026-12-13T05:59:41.833Z",
       "url": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
       "data": {
         "facts": {
