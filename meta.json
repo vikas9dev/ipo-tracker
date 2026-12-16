@@ -1,16 +1,14 @@
 {
-  "lastRun": "2026-12-16T05:59:59.529Z",
-  "lastOk": "2026-12-16T05:59:59.529Z",
+  "lastRun": "2026-12-16T17:23:18.080Z",
+  "lastOk": "2026-12-16T17:23:18.080Z",
   "ok": true,
-  "errors": {
-    "per-IPO pages": "could not load pages for: Neptune Holidays"
-  },
-  "archiveAt": "2026-12-15T12:04:57.519Z",
+  "errors": {},
+  "archiveAt": "2026-12-16T17:23:18.080Z",
   "counts": {
-    "ipos": 52,
-    "snapshots": 20,
-    "pagesFetched": 42,
-    "pagesFailed": 3,
-    "pagesPending": 42
+    "ipos": 56,
+    "snapshots": 24,
+    "pagesFetched": 45,
+    "pagesFailed": 0,
+    "pagesPending": 68
   }
 }
