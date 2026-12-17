@@ -1,6 +1,6 @@
 {
   "social-worth-technologies": {
-    "fetchedAt": "2026-12-15T12:04:57.519Z",
+    "fetchedAt": "2026-12-17T00:18:11.715Z",
     "slug": "social-worth-technologies",
     "data": {
       "facts": {
@@ -251,7 +251,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-15T12:04:57.519Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://ipowatch.in/social-worth-technologies-ipo-gmp/",
       "points": [
         {
@@ -285,34 +285,24 @@
         {
           "t": "2026-12-15T11:35:00.000Z",
           "gmp": 2
+        },
+        {
+          "t": "2026-12-16T11:46:00.000Z",
+          "gmp": 1.5
         }
       ],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-15T12:04:57.519Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://www.chittorgarh.com/ipo/social-worth-technologies-ipo/3164/",
       "data": {
         "facts": {
-          "IPO Date": "10 to 14 Dec, 2026",
-          "Listing Date": "Thu, Dec 17, 2026 T",
-          "Face Value": "₹ 5 per share",
-          "Price Band": "₹170 to ₹179",
-          "Lot Size": "83 Shares",
-          "Sale Type": "Fresh capital cum OFS",
-          "Issue Type": "Bookbuilding IPO",
-          "Listing At": "BSE, NSE",
-          "Employee Discount": "₹ 17.00",
-          "Total Issue Size": "7,92,63,290 shares (agg. up to ₹ 1,418.39 Cr)",
-          "Fresh Issue": "4,19,22,890 shares (agg. up to ₹ 750.00 Cr)",
-          "Offer for Sale": "3,73,40,400 shares of ₹ 5 (agg. up to ₹ 668.39 Cr)",
-          "Share Holding Pre Issue": "33,80,11,908 shares",
-          "Share Holding Post Issue": "37,99,34,798 shares",
           "Bid Date": "Wed, Dec 9, 2026",
           "Shares Offered": "2,37,04,912",
           "Anchor Portion (₹ Cr.)": "424.32",
-          "Anchor lock-in period end date for 50% shares (30 Days)": "Thu, Jan 14, 2027",
-          "Anchor lock-in period end date for remaining shares (90 Days)": "Mon, Mar 15, 2027"
+          "Anchor lock-in period end date for 50% shares (30 Days)": "Wed, Jan 13, 2027",
+          "Anchor lock-in period end date for remaining shares (90 Days)": "Sun, Mar 14, 2027"
         },
         "listingDay": null,
         "subscription": {
@@ -362,7 +352,7 @@
           "neutral": 1,
           "avoid": 0
         },
-        "lot": 83
+        "lot": null
       },
       "final": false
     },
@@ -371,7 +361,7 @@
     "final": false
   },
   "lalbaba-engineering": {
-    "fetchedAt": "2026-12-15T12:04:57.519Z",
+    "fetchedAt": "2026-12-17T00:18:11.715Z",
     "slug": "lalbaba-engineering",
     "data": {
       "facts": {
@@ -634,7 +624,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-15T12:04:57.519Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://ipowatch.in/lalbaba-engineering-ipo-gmp/",
       "points": [
         {
@@ -676,33 +666,24 @@
         {
           "t": "2026-12-15T11:35:00.000Z",
           "gmp": 92
+        },
+        {
+          "t": "2026-12-16T11:45:00.000Z",
+          "gmp": 102
         }
       ],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-15T12:04:57.519Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://www.chittorgarh.com/ipo/lalbaba-engineering-ipo/2660/",
       "data": {
         "facts": {
-          "IPO Date": "10 to 14 Dec, 2026",
-          "Listing Date": "Thu, Dec 17, 2026 T",
-          "Face Value": "₹ 5 per share",
-          "Price Band": "₹400 to ₹422",
-          "Lot Size": "35 Shares",
-          "Sale Type": "Fresh capital cum OFS",
-          "Issue Type": "Bookbuilding IPO",
-          "Listing At": "BSE, NSE",
-          "Total Issue Size": "2,29,14,687 shares (agg. up to ₹ 967.00 Cr)",
-          "Fresh Issue": "1,61,13,744 shares (agg. up to ₹ 680.00 Cr)",
-          "Offer for Sale": "68,00,943 shares of ₹ 5 (agg. up to ₹ 287.00 Cr)",
-          "Share Holding Pre Issue": "10,23,84,540 shares",
-          "Share Holding Post Issue": "11,84,98,284 shares",
           "Bid Date": "Wed, Dec 9, 2026",
           "Shares Offered": "68,74,405",
           "Anchor Portion (₹ Cr.)": "290.10",
-          "Anchor lock-in period end date for 50% shares (30 Days)": "Thu, Jan 14, 2027",
-          "Anchor lock-in period end date for remaining shares (90 Days)": "Mon, Mar 15, 2027"
+          "Anchor lock-in period end date for 50% shares (30 Days)": "Wed, Jan 13, 2027",
+          "Anchor lock-in period end date for remaining shares (90 Days)": "Sun, Mar 14, 2027"
         },
         "listingDay": null,
         "subscription": {
@@ -751,7 +732,7 @@
           "neutral": 1,
           "avoid": 1
         },
-        "lot": 35
+        "lot": null
       },
       "final": false
     },
@@ -1050,33 +1031,32 @@
       "final": true
     },
     "cg": {
-      "fetchedAt": "2026-12-16T05:59:59.529Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/",
       "data": {
         "facts": {
-          "Issue Date": "9 to 11 Dec, 2026",
-          "Listed on": "Wed, Dec 16, 2026",
-          "Face Value": "₹ 10 per share",
-          "Price Band": "₹333 to ₹351",
-          "Issue Price": "₹351 per share",
-          "Lot Size": "42 Shares",
-          "Sale Type": "Fresh capital cum OFS",
-          "Issue Type": "Bookbuilding IPO",
-          "Listing At": "BSE, NSE",
-          "Total Issue Size": "3,37,19,991 shares (agg. up to ₹ 1,183.57 Cr)",
-          "Fresh Issue": "2,56,41,025 shares (agg. up to ₹ 900.00 Cr)",
-          "Offer for Sale": "80,78,966 shares of ₹ 10 (agg. up to ₹ 283.57 Cr)",
-          "Share Holding Pre Issue": "13,12,84,209 shares",
-          "Share Holding Post Issue": "15,69,25,234 shares",
-          "BSE Script Code / NSE Symbol": "545062 / VERITASFIN",
-          "ISIN": "INE448U01011",
           "Bid Date": "Tue, Dec 8, 2026",
           "Shares Offered": "1,01,15,997",
           "Anchor Portion (₹ Cr.)": "355.07",
           "Anchor lock-in period end date for 50% shares (30 Days)": "Tue, Jan 12, 2027",
           "Anchor lock-in period end date for remaining shares (90 Days)": "Sat, Mar 13, 2027"
         },
-        "listingDay": null,
+        "listingDay": {
+          "bse": {
+            "issue": 351,
+            "open": 325,
+            "low": 308.5,
+            "high": 347.65,
+            "close": 313.25
+          },
+          "nse": {
+            "issue": 351,
+            "open": 325,
+            "low": 308.75,
+            "high": 348,
+            "close": 312.8
+          }
+        },
         "subscription": {
           "qib": 3.13,
           "nii": 0.55,
@@ -1123,9 +1103,9 @@
           "neutral": 3,
           "avoid": 0
         },
-        "lot": 42
+        "lot": null
       },
-      "final": false
+      "final": true
     },
     "url": "https://ipowatch.in/veritas-finance-ipo-details/",
     "pageSlug": "veritas-finance",
@@ -1429,34 +1409,25 @@
       "final": true
     },
     "cg": {
-      "fetchedAt": "2026-12-16T05:59:59.529Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://www.chittorgarh.com/ipo/aditya-creative-ornaments-ipo/3237/",
       "data": {
         "facts": {
-          "Issue Date": "9 to 11 Dec, 2026",
-          "Listed on": "Wed, Dec 16, 2026",
-          "Face Value": "₹ 10 per share",
-          "Price Band": "₹101 to ₹106",
-          "Issue Price": "₹106 per share",
-          "Lot Size": "1,200 Shares",
-          "Sale Type": "Fresh capital only",
-          "Issue Type": "Bookbuilding IPO",
-          "Listing At": "NSE SME",
-          "Total Issue Size": "51,96,000 shares (agg. up to ₹ 55.08 Cr)",
-          "Reserved for Market Maker": "2,64,000 shares (agg. up to ₹ 3 Cr) SKSE Securities Ltd.",
-          "Fresh Issue (Ex Market Maker)": "49,32,000 shares (agg. up to ₹ 52.28 Cr)",
-          "Net Offered to Public": "49,32,000 shares (agg. up to ₹ 52.28 Cr)",
-          "Share Holding Pre Issue": "1,27,80,000 shares",
-          "Share Holding Post Issue": "1,79,76,000 shares",
-          "NSE Symbol": "ACOL",
-          "ISIN": "INE1V0J01013",
           "Bid Date": "Tue, Dec 8, 2026",
           "Shares Offered": "5,91,600",
           "Anchor Portion (₹ Cr.)": "6.27",
           "Anchor lock-in period end date for 50% shares (30 Days)": "Wed, Jan 13, 2027",
           "Anchor lock-in period end date for remaining shares (90 Days)": "Sun, Mar 14, 2027"
         },
-        "listingDay": null,
+        "listingDay": {
+          "nse sme": {
+            "issue": 106,
+            "open": 105.9,
+            "low": 100.65,
+            "high": 106,
+            "close": 105.8
+          }
+        },
         "subscription": {
           "qib": 5.61,
           "nii": 1.39,
@@ -1503,9 +1474,9 @@
           "neutral": 0,
           "avoid": 0
         },
-        "lot": 1200
+        "lot": null
       },
-      "final": false
+      "final": true
     },
     "url": "https://ipowatch.in/aditya-creative-ornaments-ipo-details/",
     "pageSlug": "aditya-creative-ornaments",
@@ -1828,34 +1799,32 @@
       "final": true
     },
     "cg": {
-      "fetchedAt": "2026-12-16T05:59:59.529Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
       "data": {
         "facts": {
-          "Issue Date": "9 to 11 Dec, 2026",
-          "Listed on": "Wed, Dec 16, 2026",
-          "Face Value": "₹ 10 per share",
-          "Price Band": "₹123 to ₹130",
-          "Issue Price": "₹130 per share",
-          "Lot Size": "115 Shares",
-          "Sale Type": "Fresh capital cum OFS",
-          "Issue Type": "Bookbuilding IPO",
-          "Listing At": "BSE, NSE",
-          "Employee Discount": "₹ 12.00",
-          "Total Issue Size": "11,49,82,504 shares (agg. up to ₹ 1,494.05 Cr)",
-          "Fresh Issue": "5,77,47,941 shares (agg. up to ₹ 750.36 Cr)",
-          "Offer for Sale": "5,72,34,563 shares of ₹ 10 (agg. up to ₹ 743.69 Cr)",
-          "Share Holding Pre Issue": "67,10,61,002 shares",
-          "Share Holding Post Issue": "72,88,08,943 shares",
-          "BSE Script Code / NSE Symbol": "545063 / INCRDFIN",
-          "ISIN": "INE732W01014",
           "Bid Date": "Tue, Dec 8, 2026",
           "Shares Offered": "3,42,47,291",
           "Anchor Portion (₹ Cr.)": "445.21",
           "Anchor lock-in period end date for 50% shares (30 Days)": "Tue, Jan 12, 2027",
           "Anchor lock-in period end date for remaining shares (90 Days)": "Sat, Mar 13, 2027"
         },
-        "listingDay": null,
+        "listingDay": {
+          "bse": {
+            "issue": 130,
+            "open": 129,
+            "low": 126.75,
+            "high": 146.35,
+            "close": 139.7
+          },
+          "nse": {
+            "issue": 130,
+            "open": 129.8,
+            "low": 127,
+            "high": 146.25,
+            "close": 141.09
+          }
+        },
         "subscription": {
           "qib": 13.05,
           "nii": 1.82,
@@ -1903,9 +1872,9 @@
           "neutral": 3,
           "avoid": 0
         },
-        "lot": 115
+        "lot": null
       },
-      "final": false
+      "final": true
     },
     "url": "https://ipowatch.in/incred-holdings-ipo-details/",
     "pageSlug": "incred-holdings",
@@ -2265,7 +2234,7 @@
     "final": true
   },
   "milestone-gears": {
-    "fetchedAt": "2026-12-14T14:26:59.001Z",
+    "fetchedAt": "2026-12-17T00:18:11.715Z",
     "slug": "milestone-gears",
     "data": {
       "facts": {
@@ -2512,7 +2481,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-14T14:26:59.001Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://ipowatch.in/milestone-gears-ipo-gmp/",
       "points": [
         {
@@ -2558,35 +2527,41 @@
         {
           "t": "2026-12-14T12:03:00.000Z",
           "gmp": 8
+        },
+        {
+          "t": "2026-12-15T02:33:00.000Z",
+          "gmp": 6
         }
       ],
-      "final": false
+      "final": true
     },
     "cg": {
-      "fetchedAt": "2026-12-14T14:26:59.001Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/",
       "data": {
         "facts": {
-          "IPO Date": "8 to 10 Dec, 2026",
-          "Listing Date": "Tue, Dec 15, 2026 T",
-          "Face Value": "₹ 2 per share",
-          "Price Band": "₹211 to ₹222",
-          "Lot Size": "67 Shares",
-          "Sale Type": "Fresh capital cum OFS",
-          "Issue Type": "Bookbuilding IPO",
-          "Listing At": "BSE, NSE",
-          "Total Issue Size": "4,39,18,915 shares (agg. up to ₹ 975.00 Cr)",
-          "Fresh Issue": "3,60,36,036 shares (agg. up to ₹ 800.00 Cr)",
-          "Offer for Sale": "78,82,879 shares of ₹ 2 (agg. up to ₹ 175.00 Cr)",
-          "Share Holding Pre Issue": "9,00,00,000 shares",
-          "Share Holding Post Issue": "12,60,36,036 shares",
           "Bid Date": "Mon, Dec 7, 2026",
           "Shares Offered": "1,31,75,673",
           "Anchor Portion (₹ Cr.)": "292.50",
-          "Anchor lock-in period end date for 50% shares (30 Days)": "Sun, Jan 10, 2027",
-          "Anchor lock-in period end date for remaining shares (90 Days)": "Thu, Mar 11, 2027"
+          "Anchor lock-in period end date for 50% shares (30 Days)": "Sat, Jan 9, 2027",
+          "Anchor lock-in period end date for remaining shares (90 Days)": "Wed, Mar 10, 2027"
         },
-        "listingDay": null,
+        "listingDay": {
+          "bse": {
+            "issue": 222,
+            "open": 227,
+            "low": 222.6,
+            "high": 238.75,
+            "close": 230.15
+          },
+          "nse": {
+            "issue": 222,
+            "open": 227,
+            "low": 222,
+            "high": 238.77,
+            "close": 230.48
+          }
+        },
         "subscription": {
           "qib": 2.87,
           "nii": 0.31,
@@ -2633,16 +2608,16 @@
           "neutral": 3,
           "avoid": 0
         },
-        "lot": 67
+        "lot": null
       },
-      "final": false
+      "final": true
     },
     "url": "https://ipowatch.in/milestone-gears-ipo-details/",
     "pageSlug": "milestone-gears",
-    "final": false
+    "final": true
   },
   "mehta-hitech": {
-    "fetchedAt": "2026-12-14T14:26:59.001Z",
+    "fetchedAt": "2026-12-17T00:18:11.715Z",
     "slug": "mehta-hitech-industries",
     "data": {
       "facts": {
@@ -2869,7 +2844,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-14T14:26:59.001Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://ipowatch.in/mehta-hitech-industries-ipo-gmp/",
       "points": [
         {
@@ -2915,37 +2890,41 @@
         {
           "t": "2026-12-14T12:03:00.000Z",
           "gmp": 24
+        },
+        {
+          "t": "2026-12-15T02:33:00.000Z",
+          "gmp": 26
         }
       ],
-      "final": false
+      "final": true
     },
     "cg": {
-      "fetchedAt": "2026-12-14T14:26:59.001Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
       "data": {
         "facts": {
-          "IPO Date": "8 to 10 Dec, 2026",
-          "Listing Date": "Tue, Dec 15, 2026",
-          "Face Value": "₹ 10 per share",
-          "Price Band": "₹225 to ₹240",
-          "Lot Size": "60 Shares",
-          "Sale Type": "Fresh capital only",
-          "Issue Type": "Bookbuilding IPO",
-          "Listing At": "BSE, NSE",
-          "Employee Discount": "₹ 22.00",
-          "Total Issue Size": "63,96,000 shares (agg. up to ₹ 153.24 Cr)",
-          "Fresh Issue": "63,96,000 shares (agg. up to ₹ 153.24 Cr)",
-          "Share Holding Pre Issue": "1,76,55,657 shares",
-          "Share Holding Post Issue": "2,40,51,657 shares",
-          "BSE Script Code / NSE Symbol": "545055 / MEHTAHITEC",
-          "ISIN": "",
           "Bid Date": "Mon, Dec 7, 2026",
           "Shares Offered": "18,82,800",
           "Anchor Portion (₹ Cr.)": "45.19",
           "Anchor lock-in period end date for 50% shares (30 Days)": "Sat, Jan 9, 2027",
           "Anchor lock-in period end date for remaining shares (90 Days)": "Wed, Mar 10, 2027"
         },
-        "listingDay": null,
+        "listingDay": {
+          "bse": {
+            "issue": 240,
+            "open": 270,
+            "low": 256.8,
+            "high": 278,
+            "close": 268.7
+          },
+          "nse": {
+            "issue": 240,
+            "open": 270,
+            "low": 257.75,
+            "high": 275,
+            "close": 268.9
+          }
+        },
         "subscription": {
           "qib": 65.14,
           "nii": 227.9,
@@ -2993,16 +2972,16 @@
           "neutral": 2,
           "avoid": 1
         },
-        "lot": 60
+        "lot": null
       },
-      "final": false
+      "final": true
     },
     "url": "https://ipowatch.in/mehta-hitech-industries-ipo-details/",
     "pageSlug": "mehta-hitech-industries",
-    "final": false
+    "final": true
   },
   "svatantra-microfin": {
-    "fetchedAt": "2026-12-16T17:23:18.080Z",
+    "fetchedAt": "2026-12-17T00:18:11.715Z",
     "slug": "svatantra-microfin",
     "data": {
       "facts": {
@@ -3235,7 +3214,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-16T17:23:18.080Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://ipowatch.in/svatantra-microfin-ipo-gmp/",
       "points": [
         {
@@ -3270,7 +3249,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-16T17:23:18.080Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
       "data": {
         "facts": {
@@ -3325,7 +3304,7 @@
         "reviews": {
           "subscribe": 8,
           "mayApply": 0,
-          "neutral": 1,
+          "neutral": 2,
           "avoid": 0
         },
         "lot": null
@@ -3337,7 +3316,7 @@
     "final": false
   },
   "alps-digital-devices": {
-    "fetchedAt": "2026-12-16T17:23:18.080Z",
+    "fetchedAt": "2026-12-17T00:18:11.715Z",
     "slug": "alps-digital-devices",
     "data": {
       "facts": {
@@ -3557,7 +3536,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-16T17:23:18.080Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://ipowatch.in/alps-digital-devices-ipo-gmp/",
       "points": [
         {
@@ -3588,7 +3567,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-16T17:23:18.080Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://www.chittorgarh.com/ipo/alps-digital-devices-ipo/3362/",
       "data": {
         "facts": {
@@ -3654,7 +3633,7 @@
     "final": false
   },
   "meta-tech-ventures": {
-    "fetchedAt": "2026-12-16T17:23:18.080Z",
+    "fetchedAt": "2026-12-17T00:18:11.715Z",
     "slug": "meta-tech-ventures",
     "data": {
       "facts": {
@@ -3813,7 +3792,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-16T17:23:18.080Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://ipowatch.in/meta-tech-ventures-ipo-gmp/",
       "points": [
         {
@@ -3844,7 +3823,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-16T17:23:18.080Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://www.chittorgarh.com/ipo/meta-tech-ventures-ipo/3209/",
       "data": {
         "facts": {},
@@ -3889,7 +3868,7 @@
     "final": false
   },
   "dasra-healthcare": {
-    "fetchedAt": "2026-12-16T17:23:18.080Z",
+    "fetchedAt": "2026-12-17T00:18:11.715Z",
     "slug": "dasra-healthcare",
     "data": {
       "facts": {
@@ -4094,7 +4073,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-16T17:23:18.080Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://ipowatch.in/dasra-healthcare-ipo-gmp/",
       "points": [
         {
@@ -4125,7 +4104,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-16T17:23:18.080Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/",
       "data": {
         "facts": {},
@@ -4185,7 +4164,7 @@
     "final": false
   },
   "oyo": {
-    "fetchedAt": "2026-12-15T12:04:57.519Z",
+    "fetchedAt": "2026-12-17T00:18:11.715Z",
     "slug": "oravel-stays",
     "data": {
       "facts": {
@@ -4201,7 +4180,7 @@
         "Issue Type": "Bookbuilding IPO",
         "Listing Date": "18 Dec 2026",
         "Listing At": "BSE & NSE",
-        "Total Subscription Amount": "₹3,475.13 Cr"
+        "Total Subscription Amount": "₹3,482.32 Cr"
       },
       "reservation": [
         {
@@ -4425,7 +4404,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-15T12:04:57.519Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://ipowatch.in/oravel-stays-ipo-gmp/",
       "points": [
         {
@@ -4459,28 +4438,19 @@
         {
           "t": "2026-12-15T11:35:00.000Z",
           "gmp": 0.3
+        },
+        {
+          "t": "2026-12-16T11:46:00.000Z",
+          "gmp": 0.3
         }
       ],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-15T12:04:57.519Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
       "data": {
         "facts": {
-          "IPO Date": "11 to 15 Dec, 2026",
-          "Listing Date": "Fri, Dec 18, 2026 T",
-          "Face Value": "₹ 1 per share",
-          "Price Band": "₹12 to ₹13",
-          "Lot Size": "1,153 Shares",
-          "Sale Type": "Fresh capital only",
-          "Issue Type": "Bookbuilding IPO",
-          "Listing At": "BSE, NSE",
-          "Employee Discount": "₹ 1.00",
-          "Total Issue Size": "2,57,69,87,179 shares (agg. up to ₹ 3,350.00 Cr)",
-          "Fresh Issue": "2,57,69,87,179 shares (agg. up to ₹ 3,350.00 Cr)",
-          "Share Holding Pre Issue": "15,08,22,75,063 shares",
-          "Share Holding Post Issue": "17,65,92,62,242 shares",
           "Bid Date": "Thu, Dec 10, 2026",
           "Shares Offered": "1,15,92,69,231",
           "Anchor Portion (₹ Cr.)": "1,507.05",
@@ -4489,13 +4459,13 @@
         },
         "listingDay": null,
         "subscription": {
-          "qib": 1.45,
-          "nii": 0.8,
-          "bnii": 0.63,
-          "snii": 1.12,
-          "retail": 2.15,
-          "employee": 11.74,
-          "total": 1.4
+          "qib": 1.71,
+          "nii": 1.58,
+          "bnii": 1.36,
+          "snii": 2.04,
+          "retail": 2.88,
+          "employee": 14.26,
+          "total": 1.89
         },
         "applications": [
           {
@@ -4535,7 +4505,7 @@
           "neutral": 0,
           "avoid": 2
         },
-        "lot": 1153
+        "lot": null
       },
       "final": false
     },
@@ -4544,7 +4514,7 @@
     "final": false
   },
   "govindah-nutrition": {
-    "fetchedAt": "2026-12-15T12:04:57.519Z",
+    "fetchedAt": "2026-12-17T00:18:11.715Z",
     "slug": "govindah-nutrition",
     "data": {
       "facts": {
@@ -4560,7 +4530,7 @@
         "Issue Type": "Book-Building IPO",
         "Listing Date": "18 Dec 2026",
         "Listing At": "BSE",
-        "Total Subscription Amount": "₹153.12 Cr"
+        "Total Subscription Amount": "₹153.18 Cr"
       },
       "reservation": [
         {
@@ -4758,7 +4728,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-15T12:04:57.519Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://ipowatch.in/govindah-nutrition-ipo-gmp/",
       "points": [
         {
@@ -4788,38 +4758,27 @@
         {
           "t": "2026-12-15T11:35:00.000Z",
           "gmp": 30
+        },
+        {
+          "t": "2026-12-16T11:45:00.000Z",
+          "gmp": 1
         }
       ],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-15T12:04:57.519Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://www.chittorgarh.com/ipo/govindah-nutrition-ipo/2744/",
       "data": {
-        "facts": {
-          "IPO Date": "11 to 15 Dec, 2026",
-          "Listing Date": "Fri, Dec 18, 2026 T",
-          "Face Value": "₹ 10 per share",
-          "Price Band": "₹169 to ₹178",
-          "Lot Size": "800 Shares",
-          "Sale Type": "Fresh capital only",
-          "Issue Type": "Bookbuilding IPO",
-          "Listing At": "BSE SME",
-          "Total Issue Size": "40,49,600 shares (agg. up to ₹ 72.08 Cr)",
-          "Reserved for Market Maker": "2,04,000 shares (agg. up to ₹ 4 Cr) Giriraj Stock Broking Pvt.Ltd.",
-          "Fresh Issue (Ex Market Maker)": "38,45,600 shares (agg. up to ₹ 68.45 Cr)",
-          "Net Offered to Public": "38,45,600 shares (agg. up to ₹ 68.45 Cr)",
-          "Share Holding Pre Issue": "1,12,41,098 shares",
-          "Share Holding Post Issue": "1,52,90,698 shares"
-        },
+        "facts": {},
         "listingDay": null,
         "subscription": {
-          "qib": 2.88,
-          "nii": 1.88,
-          "bnii": 1.74,
-          "snii": 2.16,
-          "retail": 1.47,
-          "total": 1.59
+          "qib": 3.88,
+          "nii": 2.12,
+          "bnii": 1.91,
+          "snii": 2.53,
+          "retail": 2.18,
+          "total": 2.18
         },
         "applications": [
           {
@@ -4859,7 +4818,7 @@
           "neutral": 0,
           "avoid": 0
         },
-        "lot": 800
+        "lot": null
       },
       "final": false
     },
@@ -4868,7 +4827,7 @@
     "final": false
   },
   "atomberg-technologies": {
-    "fetchedAt": "2026-12-15T12:04:57.519Z",
+    "fetchedAt": "2026-12-17T00:18:11.715Z",
     "slug": "atomberg-technologies",
     "data": {
       "facts": {
@@ -4884,7 +4843,7 @@
         "Issue Type": "Book-Building IPO",
         "Listing Date": "18 Dec 2026",
         "Listing At": "BSE & NSE",
-        "Total Subscription Amount": "₹97,161.23 Cr"
+        "Total Subscription Amount": "₹97,194.21 Cr"
       },
       "reservation": [
         {
@@ -5064,11 +5023,11 @@
         "issueType": "Book-Building IPO",
         "listingDate": "2026-12-18",
         "listingAt": "BSE & NSE",
-        "subscriptionX": 132.52
+        "subscriptionX": 132.57
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-15T12:04:57.519Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://ipowatch.in/atomberg-technologies-ipo-gmp/",
       "points": [
         {
@@ -5102,29 +5061,19 @@
         {
           "t": "2026-12-15T11:35:00.000Z",
           "gmp": 53
+        },
+        {
+          "t": "2026-12-16T11:46:00.000Z",
+          "gmp": 56
         }
       ],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-15T12:04:57.519Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
       "data": {
         "facts": {
-          "IPO Date": "11 to 15 Dec, 2026",
-          "Listing Date": "Fri, Dec 18, 2026 T",
-          "Face Value": "₹ 10 per share",
-          "Price Band": "₹120 to ₹127",
-          "Lot Size": "118 Shares",
-          "Sale Type": "Fresh capital cum OFS",
-          "Issue Type": "Bookbuilding IPO",
-          "Listing At": "BSE, NSE",
-          "Employee Discount": "₹ 9.00",
-          "Total Issue Size": "10,46,90,222 shares (agg. up to ₹ 1,329.26 Cr)",
-          "Fresh Issue": "3,34,64,566 shares (agg. up to ₹ 424.69 Cr)",
-          "Offer for Sale": "7,12,25,656 shares of ₹ 10 (agg. up to ₹ 904.57 Cr)",
-          "Share Holding Pre Issue": "51,52,51,381 shares",
-          "Share Holding Post Issue": "54,87,15,947 shares",
           "Bid Date": "Thu, Dec 10, 2026",
           "Shares Offered": "4,69,61,517",
           "Anchor Portion (₹ Cr.)": "596.41",
@@ -5133,13 +5082,13 @@
         },
         "listingDay": null,
         "subscription": {
-          "qib": 32.02,
-          "nii": 121.14,
-          "bnii": 133.04,
-          "snii": 97.34,
-          "retail": 66.37,
-          "employee": 18.78,
-          "total": 62.32
+          "qib": 143.64,
+          "nii": 146.42,
+          "bnii": 160.69,
+          "snii": 117.88,
+          "retail": 82.54,
+          "employee": 22.68,
+          "total": 132.64
         },
         "applications": [
           {
@@ -5179,7 +5128,7 @@
           "neutral": 5,
           "avoid": 0
         },
-        "lot": 118
+        "lot": null
       },
       "final": false
     },
@@ -6050,26 +5999,19 @@
       "final": true
     },
     "cg": {
-      "fetchedAt": "2026-12-10T08:34:17.916Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://www.chittorgarh.com/ipo/yogiraj-powertech-ipo/2996/",
       "data": {
-        "facts": {
-          "IPO Date": "7 to 9 Dec, 2026",
-          "Listing Date": "Mon, Dec 14, 2026 T",
-          "Face Value": "₹ 10 per share",
-          "Issue Price": "₹81 per share",
-          "Lot Size": "1,600 Shares",
-          "Sale Type": "Fresh capital only",
-          "Issue Type": "Fixed Price IPO",
-          "Listing At": "NSE SME",
-          "Total Issue Size": "65,10,400 shares (agg. up to ₹ 52.73 Cr)",
-          "Reserved for Market Maker": "3,34,400 shares (agg. up to ₹ 3 Cr) Giriraj Stock Broking Pvt.Ltd.",
-          "Fresh Issue (Ex Market Maker)": "61,76,000 shares (agg. up to ₹ 50.03 Cr)",
-          "Net Offered to Public": "61,76,000 shares (agg. up to ₹ 50.03 Cr)",
-          "Share Holding Pre Issue": "1,55,59,500 shares",
-          "Share Holding Post Issue": "2,20,69,900 shares"
+        "facts": {},
+        "listingDay": {
+          "nse sme": {
+            "issue": 81,
+            "open": 81,
+            "low": 76.95,
+            "high": 81,
+            "close": 76.95
+          }
         },
-        "listingDay": null,
         "subscription": {
           "nii": 0.56,
           "retail": 2.93,
@@ -6101,9 +6043,9 @@
           "neutral": 0,
           "avoid": 0
         },
-        "lot": 1600
+        "lot": null
       },
-      "final": false
+      "final": true
     },
     "url": "https://ipowatch.in/yogiraj-powertech-ipo-details/",
     "pageSlug": "yogiraj-powertech",
@@ -10940,7 +10882,7 @@
     }
   },
   "sillverton-industries": {
-    "fetchedAt": "2026-12-16T17:23:18.080Z",
+    "fetchedAt": "2026-12-17T00:18:11.715Z",
     "slug": "sillverton-industries",
     "url": "https://ipowatch.in/sillverton-industries-ipo-details/",
     "pageSlug": "sillverton-industries",
@@ -11190,7 +11132,7 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-16T17:23:18.080Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://ipowatch.in/sillverton-industries-ipo-gmp/",
       "points": [
         {
@@ -11217,7 +11159,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-16T17:23:18.080Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
       "data": {
         "facts": {
@@ -11280,7 +11222,7 @@
     }
   },
   "paptech-corp": {
-    "fetchedAt": "2026-12-16T17:23:18.080Z",
+    "fetchedAt": "2026-12-17T00:18:11.715Z",
     "slug": "paptech-corp",
     "url": "https://ipowatch.in/paptech-corp-ipo-details/",
     "pageSlug": "paptech-corp",
@@ -11481,7 +11423,7 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-16T17:23:18.080Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://ipowatch.in/paptech-corp-ipo-gmp/",
       "points": [
         {
@@ -11508,7 +11450,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-16T17:23:18.080Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://www.chittorgarh.com/ipo/paptech-corp-ipo/3250/",
       "data": {
         "facts": {},
@@ -12066,23 +12008,10 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-15T12:04:57.519Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
       "data": {
         "facts": {
-          "IPO Date": "17 to 21 Dec, 2026",
-          "Listing Date": "Thu, Dec 24, 2026 T",
-          "Face Value": "₹ 2 per share",
-          "Price Band": "₹255 to ₹268",
-          "Lot Size": "55 Shares",
-          "Sale Type": "Fresh capital cum OFS",
-          "Issue Type": "Bookbuilding IPO",
-          "Listing At": "BSE, NSE",
-          "Total Issue Size": "1,55,97,010 shares (agg. up to ₹ 418.00 Cr)",
-          "Fresh Issue": "93,28,358 shares (agg. up to ₹ 250.00 Cr)",
-          "Offer for Sale": "62,68,652 shares of ₹ 2 (agg. up to ₹ 168.00 Cr)",
-          "Share Holding Pre Issue": "5,78,73,000 shares",
-          "Share Holding Post Issue": "6,72,01,358 shares",
           "Investor Category": "Shares",
           "QIB": "Not more than 50% of the Net Offer",
           "Retail": "Not less than 35% of the Net Offer",
@@ -12125,10 +12054,10 @@
         "reviews": {
           "subscribe": 0,
           "mayApply": 0,
-          "neutral": 0,
+          "neutral": 1,
           "avoid": 0
         },
-        "lot": 55
+        "lot": null
       },
       "final": false
     }
@@ -13391,23 +13320,10 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-15T12:04:57.519Z",
+      "fetchedAt": "2026-12-17T00:18:11.715Z",
       "url": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
       "data": {
         "facts": {
-          "IPO Date": "17 to 21 Dec, 2026",
-          "Listing Date": "Thu, Dec 24, 2026 T",
-          "Face Value": "₹ 10 per share",
-          "Price Band": "₹114 to ₹120",
-          "Lot Size": "1,200 Shares",
-          "Sale Type": "Fresh capital only",
-          "Issue Type": "Bookbuilding IPO",
-          "Listing At": "NSE SME",
-          "Total Issue Size": "58,33,200 shares (agg. up to ₹ 70.00 Cr)",
-          "Reserved for Market Maker": "2,92,800 shares (agg. up to ₹ 4 Cr) Allwin Securities Ltd.",
-          "Fresh Issue (Ex Market Maker)": "58,33,200 shares (agg. up to ₹ 70.00 Cr)",
-          "Share Holding Pre Issue": "1,48,32,000 shares",
-          "Share Holding Post Issue": "2,06,65,200 shares",
           "Investor Category": "Shares",
           "QIB": "Not more than 1% of the Net Issue",
           "Retail": "Not less than 74% of the Net Issue",
@@ -13453,7 +13369,7 @@
           "neutral": 0,
           "avoid": 0
         },
-        "lot": 1200
+        "lot": null
       },
       "final": false
     }
