@@ -2981,7 +2981,7 @@
     "final": true
   },
   "svatantra-microfin": {
-    "fetchedAt": "2026-12-17T00:18:11.715Z",
+    "fetchedAt": "2026-12-17T10:01:44.887Z",
     "slug": "svatantra-microfin",
     "data": {
       "facts": {
@@ -2997,7 +2997,7 @@
         "Issue Type": "Book-Building IPO",
         "Listing Date": "23 Dec 2026",
         "Listing At": "BSE & NSE",
-        "Total Subscription Amount": "₹388.25 Cr"
+        "Total Subscription Amount": "₹703.72 Cr"
       },
       "reservation": [
         {
@@ -3210,46 +3210,17 @@
         "issueType": "Book-Building IPO",
         "listingDate": "2026-12-23",
         "listingAt": "BSE & NSE",
-        "subscriptionX": 0.26
+        "subscriptionX": 0.47
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://ipowatch.in/svatantra-microfin-ipo-gmp/",
-      "points": [
-        {
-          "t": "2026-12-09T11:15:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-10T11:30:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-11T11:53:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-12T11:35:00.000Z",
-          "gmp": 6
-        },
-        {
-          "t": "2026-12-14T12:00:00.000Z",
-          "gmp": 8
-        },
-        {
-          "t": "2026-12-15T11:35:00.000Z",
-          "gmp": 5
-        },
-        {
-          "t": "2026-12-16T11:45:00.000Z",
-          "gmp": 2
-        }
-      ],
+      "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
       "data": {
         "facts": {
@@ -3261,13 +3232,13 @@
         },
         "listingDay": null,
         "subscription": {
-          "qib": 1.13,
-          "nii": 0.05,
-          "bnii": 0.03,
-          "snii": 0.1,
-          "retail": 0.12,
-          "employee": 0.4,
-          "total": 0.4
+          "qib": 1.14,
+          "nii": 0.12,
+          "bnii": 0.08,
+          "snii": 0.21,
+          "retail": 0.25,
+          "employee": 0.66,
+          "total": 0.48
         },
         "applications": [
           {
@@ -3304,7 +3275,7 @@
         "reviews": {
           "subscribe": 8,
           "mayApply": 0,
-          "neutral": 2,
+          "neutral": 1,
           "avoid": 0
         },
         "lot": null
@@ -3316,7 +3287,7 @@
     "final": false
   },
   "alps-digital-devices": {
-    "fetchedAt": "2026-12-17T00:18:11.715Z",
+    "fetchedAt": "2026-12-17T10:01:44.887Z",
     "slug": "alps-digital-devices",
     "data": {
       "facts": {
@@ -3332,7 +3303,7 @@
         "Issue Type": "Bookbuilding IPO",
         "Listing Date": "22 Dec 2026",
         "Listing At": "NSE",
-        "Total Subscription Amount": "₹58.21 Cr"
+        "Total Subscription Amount": "₹336.51 Cr"
       },
       "reservation": [
         {
@@ -3532,42 +3503,17 @@
         "issueType": "Bookbuilding IPO",
         "listingDate": "2026-12-22",
         "listingAt": "NSE",
-        "subscriptionX": 1.54
+        "subscriptionX": 8.91
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://ipowatch.in/alps-digital-devices-ipo-gmp/",
-      "points": [
-        {
-          "t": "2026-12-10T11:31:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-11T11:53:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-12T11:35:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-14T12:00:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-15T11:35:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-16T11:46:00.000Z",
-          "gmp": 0
-        }
-      ],
+      "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://www.chittorgarh.com/ipo/alps-digital-devices-ipo/3362/",
       "data": {
         "facts": {
@@ -3579,12 +3525,12 @@
         },
         "listingDay": null,
         "subscription": {
-          "qib": 4.5,
-          "nii": 0.24,
-          "bnii": 0.25,
-          "snii": 0.2,
-          "retail": 0.32,
-          "total": 1.5
+          "qib": 15,
+          "nii": 14.21,
+          "bnii": 17.51,
+          "snii": 7.64,
+          "retail": 5.13,
+          "total": 9.9
         },
         "applications": [
           {
@@ -3633,7 +3579,7 @@
     "final": false
   },
   "meta-tech-ventures": {
-    "fetchedAt": "2026-12-17T00:18:11.715Z",
+    "fetchedAt": "2026-12-17T10:01:44.887Z",
     "slug": "meta-tech-ventures",
     "data": {
       "facts": {
@@ -3649,7 +3595,7 @@
         "Issue Type": "Fixed-Price IPO",
         "Listing Date": "22 Dec 2026",
         "Listing At": "BSE",
-        "Total Subscription Amount": "₹48.10 Cr"
+        "Total Subscription Amount": "₹658.92 Cr"
       },
       "reservation": [
         {
@@ -3788,50 +3734,25 @@
         "issueType": "Fixed-Price IPO",
         "listingDate": "2026-12-22",
         "listingAt": "BSE",
-        "subscriptionX": 3.13
+        "subscriptionX": 42.89
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://ipowatch.in/meta-tech-ventures-ipo-gmp/",
-      "points": [
-        {
-          "t": "2026-12-10T11:31:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-11T11:53:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-12T11:35:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-14T12:00:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-15T11:38:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-16T11:45:00.000Z",
-          "gmp": 8
-        }
-      ],
+      "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://www.chittorgarh.com/ipo/meta-tech-ventures-ipo/3209/",
       "data": {
         "facts": {},
         "listingDay": null,
         "subscription": {
-          "nii": 5.28,
-          "retail": 4.08,
-          "total": 4.68
+          "nii": 47.65,
+          "retail": 52.53,
+          "total": 50.11
         },
         "applications": [
           {
@@ -3868,7 +3789,7 @@
     "final": false
   },
   "dasra-healthcare": {
-    "fetchedAt": "2026-12-17T00:18:11.715Z",
+    "fetchedAt": "2026-12-17T10:01:44.887Z",
     "slug": "dasra-healthcare",
     "data": {
       "facts": {
@@ -3884,7 +3805,7 @@
         "Issue Type": "Book-Building IPO",
         "Listing Date": "22 Dec 2026",
         "Listing At": "NSE",
-        "Total Subscription Amount": "₹31.10 Cr"
+        "Total Subscription Amount": "₹126.20 Cr"
       },
       "reservation": [
         {
@@ -4069,53 +3990,28 @@
         "issueType": "Book-Building IPO",
         "listingDate": "2026-12-22",
         "listingAt": "NSE",
-        "subscriptionX": 0.45
+        "subscriptionX": 1.83
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://ipowatch.in/dasra-healthcare-ipo-gmp/",
-      "points": [
-        {
-          "t": "2026-12-10T11:32:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-11T11:53:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-12T11:35:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-14T12:00:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-15T11:42:00.000Z",
-          "gmp": 25
-        },
-        {
-          "t": "2026-12-16T11:45:00.000Z",
-          "gmp": 25
-        }
-      ],
+      "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/",
       "data": {
         "facts": {},
         "listingDay": null,
         "subscription": {
           "qib": 3.76,
-          "nii": 0.83,
-          "bnii": 0.69,
-          "snii": 1.1,
-          "retail": 0.24,
-          "total": 0.43
+          "nii": 1.99,
+          "bnii": 1.9,
+          "snii": 2.18,
+          "retail": 1.75,
+          "total": 1.83
         },
         "applications": [
           {
@@ -6464,7 +6360,7 @@
       },
       "final": false
     },
-    "fetchedAt": "2026-12-16T05:59:59.529Z",
+    "fetchedAt": "2026-12-17T10:01:44.887Z",
     "pageSlug": "sobo-films",
     "data": {
       "facts": {
@@ -6623,54 +6519,9 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-16T05:59:59.529Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://ipowatch.in/sobo-films-ipo-gmp/",
-      "points": [
-        {
-          "t": "2026-12-04T11:35:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-05T07:30:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-07T11:30:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-08T11:30:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-09T11:08:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-10T11:36:00.000Z",
-          "gmp": 12
-        },
-        {
-          "t": "2026-12-11T11:50:00.000Z",
-          "gmp": 8
-        },
-        {
-          "t": "2026-12-12T11:30:00.000Z",
-          "gmp": 1
-        },
-        {
-          "t": "2026-12-14T12:02:00.000Z",
-          "gmp": 1
-        },
-        {
-          "t": "2026-12-15T11:35:00.000Z",
-          "gmp": 1
-        },
-        {
-          "t": "2026-12-16T02:24:00.000Z",
-          "gmp": 1
-        }
-      ],
+      "points": [],
       "final": false
     }
   },
@@ -7451,219 +7302,8 @@
     }
   },
   "shree-balajee-tapes-packaging": {
-    "fetchedAt": "2026-12-11T05:57:53.143Z",
     "slug": "shree-balajee-tapes-packaging",
     "url": "https://ipowatch.in/shree-balajee-tapes-packaging-ipo-details/",
-    "data": {
-      "facts": {
-        "IPO Date": "04 Dec 2026 to 08 Dec 2026",
-        "Face Value": "₹10 Per Share",
-        "Price Band": "₹114.00",
-        "Lot Size": "1200 Shares",
-        "Total Issue Size": "Approx 16.54 Cr 14,50,800 Equity Shares",
-        "Fresh Issue": "Approx 16.54 Cr 14,50,800 Equity Shares",
-        "Offer for Sale": "Approx 0.00 Cr 0 Equity Shares",
-        "Retail Portion": "50%",
-        "Sale Type": "Fresh Issue",
-        "Issue Type": "Fixed Price Issue",
-        "Listing Date": "11 Dec 2026",
-        "Listing At": "NSE",
-        "Total Subscription Amount": "₹41.75 Cr"
-      },
-      "reservation": [
-        {
-          "category": "NII",
-          "shares": 686400,
-          "pct": 50
-        },
-        {
-          "category": "Retail",
-          "shares": 691200,
-          "pct": 50
-        },
-        {
-          "category": "Market Maker",
-          "shares": 73200,
-          "pct": 0
-        },
-        {
-          "category": "Total",
-          "shares": 1450800,
-          "pct": 100
-        }
-      ],
-      "applications": [
-        {
-          "type": "Individual investors (Retail) (Min)",
-          "lots": 2,
-          "shares": 2400,
-          "amount": 273600
-        },
-        {
-          "type": "Individual investors (Retail) (Max)",
-          "lots": 2,
-          "shares": 2400,
-          "amount": 273600
-        },
-        {
-          "type": "S-HNI (Min)",
-          "lots": 3,
-          "shares": 3600,
-          "amount": 410400
-        }
-      ],
-      "financials": {
-        "periods": [
-          "30 SEPT 2026",
-          "31 MAR 2026",
-          "31 MAR 2025",
-          "31 MAR 2024"
-        ],
-        "rows": {
-          "Assets": [
-            22.97,
-            13.68,
-            8.22,
-            7.83
-          ],
-          "Total Income": [
-            8.24,
-            14.17,
-            11.62,
-            8.29
-          ],
-          "Profit After Tax": [
-            2.01,
-            2.8,
-            1.29,
-            0.79
-          ],
-          "EBITDA": [
-            2.98,
-            3.92,
-            2.4,
-            1.35
-          ],
-          "NET Worth": [
-            8.82,
-            6.82,
-            4.02,
-            3.29
-          ],
-          "Reserves and Surplus": [
-            4.81,
-            2.8,
-            null,
-            null
-          ],
-          "Total Borrowing": [
-            6.59,
-            2.62,
-            1.47,
-            1.98
-          ]
-        }
-      },
-      "kpis": {
-        "asOf": "31 Mar 2026",
-        "ROE": "51.57%",
-        "ROCE": "42.15%",
-        "Debt/Equity Ratio": "0.38",
-        "Return on Net Worth (RoNW)": "51.57%",
-        "PAT Margin": "19.95%",
-        "EBITDA Margin": "28.00%",
-        "Net Asset Value (NAV)": "₹16.95",
-        "Earning Per Share (EPS)": "₹6.95",
-        "Price/Earning P/E Ratio": "16.4x"
-      },
-      "peers": [
-        {
-          "name": "Sonal Adhesive Limited",
-          "eps": 0.71,
-          "pe": 57.75,
-          "nav": 17.8,
-          "ronw": 4.08,
-          "incomeCr": 4.32
-        },
-        {
-          "name": "Srivasavi Adhesive Limited",
-          "eps": 2.68,
-          "pe": 31.34,
-          "nav": 35.64,
-          "ronw": 7.83,
-          "incomeCr": 3.8
-        }
-      ],
-      "anchors": null,
-      "shareholding": {
-        "prePromoterPct": 98.37,
-        "postPromoterPct": 72.3
-      },
-      "summary": {
-        "open": "2026-12-04",
-        "close": "2026-12-08",
-        "faceValue": 10,
-        "priceLow": 114,
-        "priceHigh": 114,
-        "lot": 1200,
-        "issueSizeCr": 16.54,
-        "freshCr": 16.54,
-        "ofsCr": 0,
-        "retailPortionPct": 50,
-        "saleType": "Fresh Issue",
-        "issueType": "Fixed Price Issue",
-        "listingDate": "2026-12-11",
-        "listingAt": "NSE",
-        "subscriptionX": 2.66
-      }
-    },
-    "gmpPage": {
-      "fetchedAt": "2026-12-11T05:57:53.143Z",
-      "url": "https://ipowatch.in/shree-balajee-tapes-packaging-ipo-gmp/",
-      "points": [
-        {
-          "t": "2026-12-01T11:34:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-02T12:07:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-03T11:48:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-04T11:35:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-05T07:30:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-07T11:35:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-08T11:30:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-09T11:05:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-10T11:44:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-11T02:14:00.000Z",
-          "gmp": 0
-        }
-      ],
-      "final": true
-    },
     "cg": {
       "fetchedAt": "2026-12-11T05:57:53.143Z",
       "url": "https://www.chittorgarh.com/ipo/shree-balajee-tapes-packaging-ipo/3232/",
@@ -10620,7 +10260,7 @@
     }
   },
   "appl-containers": {
-    "fetchedAt": "2026-12-16T17:23:18.080Z",
+    "fetchedAt": "2026-12-17T10:01:44.887Z",
     "slug": "appl-containers",
     "url": "https://ipowatch.in/appl-containers-ipo-details/",
     "pageSlug": "appl-containers",
@@ -10637,27 +10277,48 @@
         "Sale Type": "Offer for sale, Fresh Issue",
         "Issue Type": "Book-Building IPO",
         "Listing Date": "24 Dec 2026",
-        "Listing At": "BSE & NSE"
+        "Listing At": "BSE & NSE",
+        "Total Subscription Amount": "₹683.87 Cr"
       },
       "reservation": [
         {
           "category": "QIB",
-          "shares": null,
+          "shares": 1872500,
           "pct": 50
         },
         {
+          "category": "- Anchor",
+          "shares": 1123500,
+          "pct": 30
+        },
+        {
+          "category": "- QIB (Ex. Anchor)",
+          "shares": 749000,
+          "pct": 20
+        },
+        {
           "category": "NII",
-          "shares": null,
+          "shares": 561750,
           "pct": 15
         },
         {
+          "category": "- bNII > ₹10L",
+          "shares": 374500,
+          "pct": 10
+        },
+        {
+          "category": "- sNII < ₹10L",
+          "shares": 187250,
+          "pct": 5
+        },
+        {
           "category": "Retail",
-          "shares": null,
+          "shares": 1310750,
           "pct": 35
         },
         {
           "category": "Total",
-          "shares": null,
+          "shares": 3745000,
           "pct": 100
         }
       ],
@@ -10775,7 +10436,32 @@
           "incomeCr": 2915.7
         }
       ],
-      "anchors": null,
+      "anchors": {
+        "count": 8,
+        "totalCr": 113103.98,
+        "top": [
+          {
+            "name": "Rajasthan Global Securities Private Limited",
+            "cr": 35
+          },
+          {
+            "name": "Tiger Strategies Fund-I",
+            "cr": 1500.15
+          },
+          {
+            "name": "Viney Growth Fund",
+            "cr": 10.5
+          },
+          {
+            "name": "India Max Investment Fund Limited",
+            "cr": 10
+          },
+          {
+            "name": "STEPTRADE REVOLUTION FUND",
+            "cr": 58024.51
+          }
+        ]
+      },
       "shareholding": {
         "prePromoterPct": 96.12,
         "postPromoterPct": 71.4
@@ -10795,49 +10481,36 @@
         "issueType": "Book-Building IPO",
         "listingDate": "2026-12-24",
         "listingAt": "BSE & NSE",
-        "subscriptionX": 0
+        "subscriptionX": 3.19
       }
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-16T17:23:18.080Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://ipowatch.in/appl-containers-ipo-gmp/",
-      "points": [
-        {
-          "t": "2026-12-11T11:53:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-12T11:26:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-14T11:58:00.000Z",
-          "gmp": 17
-        },
-        {
-          "t": "2026-12-15T11:40:00.000Z",
-          "gmp": 24
-        },
-        {
-          "t": "2026-12-16T11:45:00.000Z",
-          "gmp": 24
-        }
-      ],
+      "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-16T17:23:18.080Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
       "data": {
         "facts": {
-          "Investor Category": "Shares",
-          "QIB": "Not more than 50% of the Offer Size",
-          "Retail": "Not less than 35% of the Offer",
-          "NII": "Not less than 15% of the Offer"
+          "Bid Date": "Wed, Dec 16, 2026",
+          "Shares Offered": "11,23,500",
+          "Anchor Portion (₹ Cr.)": "92.01",
+          "Anchor lock-in period end date for 50% shares (30 Days)": "Thu, Jan 21, 2027",
+          "Anchor lock-in period end date for remaining shares (90 Days)": "Mon, Mar 22, 2027"
         },
         "listingDay": null,
-        "subscription": null,
+        "subscription": {
+          "qib": 3.5,
+          "nii": 0.02,
+          "bnii": 0.02,
+          "snii": 0.03,
+          "retail": 0.07,
+          "total": 1.04
+        },
         "applications": [
           {
             "type": "Retail (Min)",
@@ -10873,8 +10546,8 @@
         "reviews": {
           "subscribe": 0,
           "mayApply": 0,
-          "neutral": 0,
-          "avoid": 0
+          "neutral": 1,
+          "avoid": 1
         },
         "lot": null
       },
@@ -10882,7 +10555,7 @@
     }
   },
   "sillverton-industries": {
-    "fetchedAt": "2026-12-17T00:18:11.715Z",
+    "fetchedAt": "2026-12-17T10:01:44.887Z",
     "slug": "sillverton-industries",
     "url": "https://ipowatch.in/sillverton-industries-ipo-details/",
     "pageSlug": "sillverton-industries",
@@ -10900,7 +10573,7 @@
         "Issue Type": "Book-Building IPO",
         "Listing Date": "23 Dec 2026",
         "Listing At": "BSE & NSE",
-        "Total Subscription Amount": "₹228.23 Cr"
+        "Total Subscription Amount": "₹543.46 Cr"
       },
       "reservation": [
         {
@@ -11127,39 +10800,18 @@
         "issueType": "Book-Building IPO",
         "listingDate": "2026-12-23",
         "listingAt": "BSE & NSE",
-        "subscriptionX": 0.77
+        "subscriptionX": 1.83
       }
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://ipowatch.in/sillverton-industries-ipo-gmp/",
-      "points": [
-        {
-          "t": "2026-12-11T11:53:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-12T11:26:00.000Z",
-          "gmp": 8
-        },
-        {
-          "t": "2026-12-14T11:59:00.000Z",
-          "gmp": 7
-        },
-        {
-          "t": "2026-12-15T11:38:00.000Z",
-          "gmp": 7
-        },
-        {
-          "t": "2026-12-16T11:45:00.000Z",
-          "gmp": 10
-        }
-      ],
+      "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
       "data": {
         "facts": {
@@ -11171,12 +10823,12 @@
         },
         "listingDay": null,
         "subscription": {
-          "qib": 0.75,
-          "nii": 2.56,
-          "bnii": 3.37,
-          "snii": 0.93,
-          "retail": 0.65,
-          "total": 1.09
+          "qib": 0.93,
+          "nii": 3.4,
+          "bnii": 4.04,
+          "snii": 2.12,
+          "retail": 1.68,
+          "total": 1.83
         },
         "applications": [
           {
@@ -11222,7 +10874,7 @@
     }
   },
   "paptech-corp": {
-    "fetchedAt": "2026-12-17T00:18:11.715Z",
+    "fetchedAt": "2026-12-17T10:01:44.887Z",
     "slug": "paptech-corp",
     "url": "https://ipowatch.in/paptech-corp-ipo-details/",
     "pageSlug": "paptech-corp",
@@ -11240,7 +10892,7 @@
         "Issue Type": "Book-Building IPO",
         "Listing Date": "22 Dec 2026",
         "Listing At": "BSE",
-        "Total Subscription Amount": "₹31.30 Cr"
+        "Total Subscription Amount": "₹43.44 Cr"
       },
       "reservation": [
         {
@@ -11418,50 +11070,29 @@
         "issueType": "Book-Building IPO",
         "listingDate": "2026-12-22",
         "listingAt": "BSE",
-        "subscriptionX": 0.83
+        "subscriptionX": 1.15
       }
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://ipowatch.in/paptech-corp-ipo-gmp/",
-      "points": [
-        {
-          "t": "2026-12-11T11:53:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-12T11:35:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-14T12:00:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-15T11:35:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-16T11:46:00.000Z",
-          "gmp": 0
-        }
-      ],
+      "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://www.chittorgarh.com/ipo/paptech-corp-ipo/3250/",
       "data": {
         "facts": {},
         "listingDay": null,
         "subscription": {
           "qib": 1.06,
-          "nii": 1.62,
-          "bnii": 2.35,
-          "snii": 0.15,
-          "retail": 0.16,
-          "total": 0.9
+          "nii": 1.91,
+          "bnii": 2.77,
+          "snii": 0.21,
+          "retail": 0.3,
+          "total": 1.1
         },
         "applications": [
           {
@@ -11769,7 +11400,7 @@
     }
   },
   "hotel-polo-towers": {
-    "fetchedAt": "2026-12-16T05:59:59.529Z",
+    "fetchedAt": "2026-12-17T10:01:44.887Z",
     "slug": "hotel-polo-towers",
     "url": "https://ipowatch.in/hotel-polo-towers-ipo-details/",
     "pageSlug": "hotel-polo-towers",
@@ -11786,27 +11417,48 @@
         "Sale Type": "Offer for sale, Fresh Issue",
         "Issue Type": "Bookbuilding IPO",
         "Listing Date": "24 Dec 2026",
-        "Listing At": "BSE & NSE"
+        "Listing At": "BSE & NSE",
+        "Total Subscription Amount": "₹14.90 Cr"
       },
       "reservation": [
         {
           "category": "QIB",
-          "shares": null,
+          "shares": 7798505,
           "pct": 50
         },
         {
+          "category": "- Anchor",
+          "shares": 4679102,
+          "pct": 30
+        },
+        {
+          "category": "- QIB (Ex. Anchor)",
+          "shares": 3119403,
+          "pct": 20
+        },
+        {
           "category": "NII",
-          "shares": null,
+          "shares": 2339552,
           "pct": 15
         },
         {
+          "category": "- bNII > ₹10L",
+          "shares": 1559701,
+          "pct": 10
+        },
+        {
+          "category": "- sNII < ₹10L",
+          "shares": 779851,
+          "pct": 5
+        },
+        {
           "category": "Retail",
-          "shares": null,
+          "shares": 5458954,
           "pct": 35
         },
         {
           "category": "Total",
-          "shares": null,
+          "shares": 15597011,
           "pct": 100
         }
       ],
@@ -11956,7 +11608,32 @@
           "incomeCr": null
         }
       ],
-      "anchors": null,
+      "anchors": {
+        "count": 14,
+        "totalCr": 125.41,
+        "top": [
+          {
+            "name": "ICICI PRUDENTIAL MUTUAL FUND - ICICI PRUDENTIAL CONTRA FUND",
+            "cr": 11
+          },
+          {
+            "name": "ISIF HYBRID LONG - SHORT FUND",
+            "cr": 11
+          },
+          {
+            "name": "ICICI PRUDENTIAL BALANCED HYBRID FUND",
+            "cr": 3
+          },
+          {
+            "name": "BARING PRIVATE EQUITY INDIA FUND 6",
+            "cr": 18
+          },
+          {
+            "name": "BENGAL FINANCE AND INVESTMENT PVT LTD",
+            "cr": 15
+          }
+        ]
+      },
       "shareholding": {
         "prePromoterPct": 100,
         "postPromoterPct": 76.79
@@ -11976,49 +11653,36 @@
         "issueType": "Bookbuilding IPO",
         "listingDate": "2026-12-24",
         "listingAt": "BSE & NSE",
-        "subscriptionX": 0
+        "subscriptionX": 0.05
       }
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-16T05:59:59.529Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://ipowatch.in/hotel-polo-towers-ipo-gmp/",
-      "points": [
-        {
-          "t": "2026-12-11T11:55:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-12T11:26:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-14T11:58:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-15T11:40:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-16T02:30:00.000Z",
-          "gmp": 0
-        }
-      ],
+      "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
       "data": {
         "facts": {
-          "Investor Category": "Shares",
-          "QIB": "Not more than 50% of the Net Offer",
-          "Retail": "Not less than 35% of the Net Offer",
-          "NII": "Not less than 15% of the Net Offer"
+          "Bid Date": "Wed, Dec 16, 2026",
+          "Shares Offered": "46,79,102",
+          "Anchor Portion (₹ Cr.)": "125.40",
+          "Anchor lock-in period end date for 50% shares (30 Days)": "Thu, Jan 21, 2027",
+          "Anchor lock-in period end date for remaining shares (90 Days)": "Mon, Mar 22, 2027"
         },
         "listingDay": null,
-        "subscription": null,
+        "subscription": {
+          "qib": 0,
+          "nii": 0.15,
+          "bnii": 0.22,
+          "snii": 0.01,
+          "retail": 0.02,
+          "total": 0.04
+        },
         "applications": [
           {
             "type": "Retail (Min)",
@@ -12054,7 +11718,7 @@
         "reviews": {
           "subscribe": 0,
           "mayApply": 0,
-          "neutral": 1,
+          "neutral": 0,
           "avoid": 0
         },
         "lot": null
@@ -12063,7 +11727,7 @@
     }
   },
   "ndr-invit-trust-invit": {
-    "fetchedAt": "2026-12-16T05:59:59.529Z",
+    "fetchedAt": "2026-12-17T10:01:44.887Z",
     "slug": "ndr-invit-trust",
     "url": "https://ipowatch.in/ndr-invit-trust-ipo-details/",
     "pageSlug": "ndr-invit-trust",
@@ -12176,30 +11840,9 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-16T05:59:59.529Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://ipowatch.in/ndr-invit-trust-ipo-gmp/",
-      "points": [
-        {
-          "t": "2026-12-11T11:55:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-12T11:26:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-14T11:55:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-15T11:40:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-16T02:32:00.000Z",
-          "gmp": 0
-        }
-      ],
+      "points": [],
       "final": false
     },
     "cg": {
@@ -12246,7 +11889,7 @@
     }
   },
   "carlsberg-india": {
-    "fetchedAt": "2026-12-16T17:23:18.080Z",
+    "fetchedAt": "2026-12-17T10:01:44.887Z",
     "slug": "carlsberg-india",
     "url": "https://ipowatch.in/carlsberg-india-ipo-details/",
     "pageSlug": "carlsberg-india",
@@ -12261,29 +11904,50 @@
         "Offer for Sale": "Approx 3672.80 Cr 8,64,18,887 Equity Shares",
         "Retail Portion": "35%",
         "Sale Type": "Offer for sale",
-        "Issue Type": "Bookbuilding IPO",
+        "Issue Type": "Book-Building IPO",
         "Listing Date": "24 Dec 2026",
-        "Listing At": "BSE & NSE"
+        "Listing At": "BSE & NSE",
+        "Total Subscription Amount": "₹1,559.66 Cr"
       },
       "reservation": [
         {
           "category": "QIB",
-          "shares": null,
+          "shares": 19510722,
           "pct": 50
         },
         {
+          "category": "- Anchor",
+          "shares": 2226945,
+          "pct": 0
+        },
+        {
+          "category": "- QIB (Ex. Anchor)",
+          "shares": 17283777,
+          "pct": 0
+        },
+        {
           "category": "NII",
-          "shares": null,
+          "shares": 12962834,
           "pct": 15
         },
         {
+          "category": "- bNII > ₹10L",
+          "shares": 8641890,
+          "pct": 0
+        },
+        {
+          "category": "- sNII < ₹10L",
+          "shares": 4320944,
+          "pct": 0
+        },
+        {
           "category": "Retail",
-          "shares": null,
+          "shares": 30246611,
           "pct": 35
         },
         {
           "category": "Total",
-          "shares": null,
+          "shares": 62720167,
           "pct": 100
         }
       ],
@@ -12417,7 +12081,32 @@
           "incomeCr": 17463.49
         }
       ],
-      "anchors": null,
+      "anchors": {
+        "count": 98,
+        "totalCr": 1110.48,
+        "top": [
+          {
+            "name": "SBI CONSUMPTION OPPORTUNITIES FUND",
+            "cr": 13
+          },
+          {
+            "name": "SBI CONSERVATIVE HYBRID FUND",
+            "cr": 30
+          },
+          {
+            "name": "MAGNUM HYBRID LONG SHORT FUND",
+            "cr": 10
+          },
+          {
+            "name": "HDFC MUTUAL FUND - HDFC CONSUMPTION FUND",
+            "cr": 10.02
+          },
+          {
+            "name": "HDFC MUTUAL FUND - HDFC MULTI CAP FUND",
+            "cr": 10.02
+          }
+        ]
+      },
       "shareholding": {
         "prePromoterPct": 100,
         "postPromoterPct": 85
@@ -12434,64 +12123,39 @@
         "ofsCr": 3672.8,
         "retailPortionPct": 35,
         "saleType": "Offer for sale",
-        "issueType": "Bookbuilding IPO",
+        "issueType": "Book-Building IPO",
         "listingDate": "2026-12-24",
         "listingAt": "BSE & NSE",
-        "subscriptionX": 0
+        "subscriptionX": 0.61
       }
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-16T17:23:18.080Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://ipowatch.in/carlsberg-india-ipo-gmp/",
-      "points": [
-        {
-          "t": "2026-12-08T11:30:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-09T11:15:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-10T02:11:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-11T02:19:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-13T12:30:00.000Z",
-          "gmp": 125
-        },
-        {
-          "t": "2026-12-14T11:59:00.000Z",
-          "gmp": 120
-        },
-        {
-          "t": "2026-12-15T11:38:00.000Z",
-          "gmp": 100
-        },
-        {
-          "t": "2026-12-16T11:49:00.000Z",
-          "gmp": 101
-        }
-      ],
+      "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-16T17:23:18.080Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
       "data": {
         "facts": {
-          "Investor Category": "Shares",
-          "QIB": "Not more than 50% of the Offer",
-          "Retail": "Not less than 35% of the Net Offer",
-          "NII": "Not less than 15% of the Net Offer"
+          "Bid Date": "Wed, Dec 16, 2026",
+          "Shares Offered": "2,59,25,665",
+          "Anchor Portion (₹ Cr.)": "1,101.84",
+          "Anchor lock-in period end date for 50% shares (30 Days)": "Thu, Jan 21, 2027",
+          "Anchor lock-in period end date for remaining shares (90 Days)": "Mon, Mar 22, 2027"
         },
         "listingDay": null,
-        "subscription": null,
+        "subscription": {
+          "qib": 0,
+          "nii": 0.51,
+          "bnii": 0.38,
+          "snii": 0.77,
+          "retail": 0.43,
+          "total": 0.32
+        },
         "applications": [
           {
             "type": "Retail (Min)",
@@ -12536,7 +12200,7 @@
     }
   },
   "ujin-pharma": {
-    "fetchedAt": "2026-12-16T17:23:18.080Z",
+    "fetchedAt": "2026-12-17T10:01:44.887Z",
     "slug": "ujin-pharma",
     "url": "https://ipowatch.in/ujin-pharma-ipo-details/",
     "pageSlug": "ujin-pharma",
@@ -12553,27 +12217,48 @@
         "Sale Type": "Fresh Issue, Offer for sale",
         "Issue Type": "Book-Building IPO",
         "Listing Date": "24 Dec 2026",
-        "Listing At": "BSE & NSE"
+        "Listing At": "BSE & NSE",
+        "Total Subscription Amount": "₹71.21 Cr"
       },
       "reservation": [
         {
           "category": "QIB",
-          "shares": null,
+          "shares": 9575700,
           "pct": 50
         },
         {
+          "category": "- Anchor",
+          "shares": 5745420,
+          "pct": 30
+        },
+        {
+          "category": "- QIB (Ex. Anchor)",
+          "shares": 3830280,
+          "pct": 20
+        },
+        {
           "category": "NII",
-          "shares": null,
+          "shares": 2872710,
           "pct": 15
         },
         {
+          "category": "- bNII > ₹10L",
+          "shares": 1915140,
+          "pct": 10
+        },
+        {
+          "category": "- sNII < ₹10L",
+          "shares": 957570,
+          "pct": 5
+        },
+        {
           "category": "Retail",
-          "shares": null,
+          "shares": 6702990,
           "pct": 35
         },
         {
           "category": "Total",
-          "shares": null,
+          "shares": 19151400,
           "pct": 100
         }
       ],
@@ -12748,45 +12433,36 @@
         "issueType": "Book-Building IPO",
         "listingDate": "2026-12-24",
         "listingAt": "BSE & NSE",
-        "subscriptionX": 0
+        "subscriptionX": 0.35
       }
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-16T17:23:18.080Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://ipowatch.in/ujin-pharma-ipo-gmp/",
-      "points": [
-        {
-          "t": "2026-12-12T11:26:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-14T11:59:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-15T11:38:00.000Z",
-          "gmp": 5
-        },
-        {
-          "t": "2026-12-16T11:45:00.000Z",
-          "gmp": 5
-        }
-      ],
+      "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-16T17:23:18.080Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/",
       "data": {
         "facts": {
-          "Investor Category": "Shares",
-          "QIB": "Not more than 50% of the Net Offer",
-          "Retail": "Not less than 35% of the Net Offer",
-          "NII": "Not less than 15% of the Net Offer"
+          "Bid Date": "Wed, Dec 16, 2026",
+          "Shares Offered": "57,45,420",
+          "Anchor Portion (₹ Cr.)": "87.90",
+          "Anchor lock-in period end date for 50% shares (30 Days)": "Thu, Jan 21, 2027",
+          "Anchor lock-in period end date for remaining shares (90 Days)": "Mon, Mar 22, 2027"
         },
         "listingDay": null,
-        "subscription": null,
+        "subscription": {
+          "qib": 0.17,
+          "nii": 1.02,
+          "bnii": 1.47,
+          "snii": 0.11,
+          "retail": 0.16,
+          "total": 0.35
+        },
         "applications": [
           {
             "type": "Retail (Min)",
@@ -12831,7 +12507,7 @@
     }
   },
   "apar-advertisers": {
-    "fetchedAt": "2026-12-16T05:59:59.529Z",
+    "fetchedAt": "2026-12-17T10:01:44.887Z",
     "slug": "apar-advertisers",
     "url": "https://ipowatch.in/apar-advertisers-ipo-details/",
     "pageSlug": "apar-advertisers",
@@ -13044,22 +12720,9 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-16T05:59:59.529Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://ipowatch.in/apar-advertisers-ipo-gmp/",
-      "points": [
-        {
-          "t": "2026-12-14T11:58:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-15T11:40:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-16T02:31:00.000Z",
-          "gmp": 0
-        }
-      ],
+      "points": [],
       "final": false
     },
     "cg": {
@@ -13113,7 +12776,7 @@
     }
   },
   "harit-industries": {
-    "fetchedAt": "2026-12-16T05:59:59.529Z",
+    "fetchedAt": "2026-12-17T10:01:44.887Z",
     "slug": "harit-industries",
     "url": "https://ipowatch.in/harit-industries-ipo-details/",
     "pageSlug": "harit-industries",
@@ -13126,32 +12789,53 @@
         "Total Issue Size": "Approx 70.00 Cr 58,33,200 Equity Shares",
         "Fresh Issue": "Approx 70.00 Cr 58,33,200 Equity Shares",
         "Offer for Sale": "Approx 0.00 Cr 0 Equity Shares",
-        "Retail Portion": "74%",
+        "Retail Portion": "74.03%",
         "Sale Type": "Fresh Issue",
         "Issue Type": "Book-Building IPO",
         "Listing Date": "24 Dec 2026",
-        "Listing At": "NSE"
+        "Listing At": "NSE",
+        "Total Subscription Amount": "₹67.71 Cr"
       },
       "reservation": [
         {
           "category": "QIB",
-          "shares": null,
-          "pct": 1
+          "shares": 54000,
+          "pct": 0.97
+        },
+        {
+          "category": "- QIB (Ex. Anchor)",
+          "shares": 54000,
+          "pct": 0
         },
         {
           "category": "NII",
-          "shares": null,
-          "pct": 25
+          "shares": 1384800,
+          "pct": 24.99
+        },
+        {
+          "category": "- bNII > ₹10L",
+          "shares": 922800,
+          "pct": 0
+        },
+        {
+          "category": "- sNII < ₹10L",
+          "shares": 462000,
+          "pct": 0
         },
         {
           "category": "Retail",
-          "shares": null,
-          "pct": 74
+          "shares": 4101600,
+          "pct": 74.03
+        },
+        {
+          "category": "Market Maker",
+          "shares": 292800,
+          "pct": 0
         },
         {
           "category": "Total",
-          "shares": null,
-          "pct": 100
+          "shares": 5833200,
+          "pct": 99.99
         }
       ],
       "applications": [
@@ -13291,46 +12975,35 @@
         "issueSizeCr": 70,
         "freshCr": 70,
         "ofsCr": 0,
-        "retailPortionPct": 74,
+        "retailPortionPct": 74.03,
         "saleType": "Fresh Issue",
         "issueType": "Book-Building IPO",
         "listingDate": "2026-12-24",
         "listingAt": "NSE",
-        "subscriptionX": 0
+        "subscriptionX": 1.02
       }
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-16T05:59:59.529Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://ipowatch.in/harit-industries-ipo-gmp/",
-      "points": [
-        {
-          "t": "2026-12-14T11:59:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-15T11:40:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-16T02:30:00.000Z",
-          "gmp": 0
-        }
-      ],
+      "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
       "url": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
       "data": {
-        "facts": {
-          "Investor Category": "Shares",
-          "QIB": "Not more than 1% of the Net Issue",
-          "Retail": "Not less than 74% of the Net Issue",
-          "NII": "Not less than 25% of the Net Issue"
-        },
+        "facts": {},
         "listingDay": null,
-        "subscription": null,
+        "subscription": {
+          "qib": 12.93,
+          "nii": 3.48,
+          "bnii": 5.05,
+          "snii": 0.34,
+          "retail": 0.06,
+          "total": 1.04
+        },
         "applications": [
           {
             "type": "Individual investors (IND) (Min)",
@@ -13375,12 +13048,13 @@
     }
   },
   "neptune-holidays": {
-    "fetchedAt": "2026-12-16T05:59:59.529Z",
-    "error": "404 not found",
+    "fetchedAt": "2026-12-17T10:01:44.887Z",
     "slug": "neptune-holidays",
     "gmpPage": {
-      "fetchedAt": "2026-12-16T05:59:59.529Z",
-      "error": "404 not found"
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
+      "url": "https://ipowatch.in/neptune-holidays-ipo-gmp/",
+      "points": [],
+      "final": false
     },
     "cg": {
       "fetchedAt": "2026-12-16T17:23:18.080Z",
@@ -13430,10 +13104,214 @@
         "lot": null
       },
       "final": false
-    }
+    },
+    "url": "https://ipowatch.in/neptune-holidays-ipo-details/",
+    "pageSlug": "neptune-holidays",
+    "data": {
+      "facts": {
+        "IPO Date": "21 Dec 2026 to 23 Dec 2026",
+        "Face Value": "₹10 Per Share",
+        "Price Band": "₹68.00 - ₹72.00",
+        "Lot Size": "1600 Shares",
+        "Total Issue Size": "Approx 33.18 Cr 46,08,000 Equity Shares",
+        "Fresh Issue": "Approx 26.68 Cr 37,05,600 Equity Shares",
+        "Offer for Sale": "Approx 6.50 Cr 9,02,400 Equity Shares",
+        "Retail Portion": "73.96%",
+        "Sale Type": "Fresh Issue, Offer for sale",
+        "Issue Type": "Book-Building IPO",
+        "Listing Date": "29 Dec 2026",
+        "Listing At": "BSE"
+      },
+      "reservation": [
+        {
+          "category": "QIB",
+          "shares": 44800,
+          "pct": 1.06
+        },
+        {
+          "category": "- QIB (Ex. Anchor)",
+          "shares": 44800,
+          "pct": 0
+        },
+        {
+          "category": "NII",
+          "shares": 1059200,
+          "pct": 24.98
+        },
+        {
+          "category": "- bNII > ₹10L",
+          "shares": 705600,
+          "pct": 0
+        },
+        {
+          "category": "- sNII < ₹10L",
+          "shares": 353600,
+          "pct": 0
+        },
+        {
+          "category": "Retail",
+          "shares": 3136000,
+          "pct": 73.96
+        },
+        {
+          "category": "Market Maker",
+          "shares": 368000,
+          "pct": 0
+        },
+        {
+          "category": "Total",
+          "shares": 4608000,
+          "pct": 100
+        }
+      ],
+      "applications": [
+        {
+          "type": "Individual investors (Retail) (Min)",
+          "lots": 2,
+          "shares": 3200,
+          "amount": 230400
+        },
+        {
+          "type": "Individual investors (Retail) (Max)",
+          "lots": 2,
+          "shares": 3200,
+          "amount": 230400
+        },
+        {
+          "type": "S-HNI (Min)",
+          "lots": 3,
+          "shares": 4800,
+          "amount": 345600
+        },
+        {
+          "type": "S-HNI (Max)",
+          "lots": 8,
+          "shares": 12800,
+          "amount": 921600
+        },
+        {
+          "type": "B-HNI (Min)",
+          "lots": 9,
+          "shares": 14400,
+          "amount": 1036800
+        }
+      ],
+      "financials": {
+        "periods": [
+          "30 JUN 2026",
+          "31 MAR 2026",
+          "31 MAR 2025",
+          "31 MAR 2024"
+        ],
+        "rows": {
+          "Assets": [
+            96.73,
+            68.09,
+            68.62,
+            63.76
+          ],
+          "Total Income": [
+            57.88,
+            121.21,
+            129.7,
+            110.36
+          ],
+          "Profit After Tax": [
+            4.87,
+            0.97,
+            6.14,
+            8.11
+          ],
+          "EBITDA": [
+            7.06,
+            4.75,
+            11.39,
+            12.74
+          ],
+          "NET Worth": [
+            null,
+            9.7,
+            9.52,
+            6.91
+          ],
+          "Reserves and Surplus": [
+            null,
+            null,
+            null,
+            null
+          ],
+          "Total Borrowing": [
+            null,
+            16.49,
+            13.13,
+            8.21
+          ]
+        }
+      },
+      "kpis": {
+        "asOf": "31 Mar 2026",
+        "ROE": "3.46%",
+        "ROCE": "8.29%",
+        "Debt/Equity Ratio": "0.71",
+        "Return on Net Worth (RoNW)": "3.35%",
+        "PAT Margin": "0.82%",
+        "EBITDA Margin": "4.03%",
+        "Net Asset Value (NAV)": "₹22.30",
+        "Earning Per Share (EPS)": "₹0.76"
+      },
+      "peers": [
+        {
+          "name": "Thomas Cook (India) Limited",
+          "eps": 4.7,
+          "pe": 29.05,
+          "nav": 54.13,
+          "ronw": 8.66,
+          "incomeCr": null
+        },
+        {
+          "name": "Le Travenues Technology Limited",
+          "eps": 1.75,
+          "pe": 98.2,
+          "nav": 46.71,
+          "ronw": 3.49,
+          "incomeCr": null
+        },
+        {
+          "name": "Easy Trip Planners Limited",
+          "eps": 4.7,
+          "pe": 29.05,
+          "nav": 54.13,
+          "ronw": 8.66,
+          "incomeCr": null
+        }
+      ],
+      "anchors": null,
+      "shareholding": {
+        "prePromoterPct": 100,
+        "postPromoterPct": 71.55
+      },
+      "summary": {
+        "open": "2026-12-21",
+        "close": "2026-12-23",
+        "faceValue": 10,
+        "priceLow": 68,
+        "priceHigh": 72,
+        "lot": 1600,
+        "issueSizeCr": 33.18,
+        "freshCr": 26.68,
+        "ofsCr": 6.5,
+        "retailPortionPct": 73.96,
+        "saleType": "Fresh Issue, Offer for sale",
+        "issueType": "Book-Building IPO",
+        "listingDate": "2026-12-29",
+        "listingAt": "BSE",
+        "subscriptionX": 0
+      }
+    },
+    "final": false
   },
   "ecofuel-systems-india": {
-    "fetchedAt": "2026-12-16T05:59:59.529Z",
+    "fetchedAt": "2026-12-17T10:01:44.887Z",
     "slug": "ecofuel-systems",
     "url": "https://ipowatch.in/ecofuel-systems-ipo-details/",
     "pageSlug": "ecofuel-systems",
@@ -13455,22 +13333,42 @@
       "reservation": [
         {
           "category": "QIB",
-          "shares": null,
+          "shares": 58800,
           "pct": 1.03
         },
         {
+          "category": "- QIB (Ex. Anchor)",
+          "shares": 58800,
+          "pct": 0
+        },
+        {
           "category": "NII",
-          "shares": null,
+          "shares": 1994400,
           "pct": 34.98
         },
         {
+          "category": "- bNII > ₹10L",
+          "shares": 1329600,
+          "pct": 0
+        },
+        {
+          "category": "- sNII < ₹10L",
+          "shares": 664800,
+          "pct": 0
+        },
+        {
           "category": "Retail",
-          "shares": null,
+          "shares": 3648000,
           "pct": 63.99
         },
         {
+          "category": "Market Maker",
+          "shares": 301200,
+          "pct": 0
+        },
+        {
           "category": "Total",
-          "shares": null,
+          "shares": 6002400,
           "pct": 100
         }
       ],
@@ -13508,60 +13406,58 @@
       ],
       "financials": {
         "periods": [
-          "30 SEPT 2024",
-          "31 MAR 2024",
-          "31 MAR 2023",
-          "31 MAR 2022"
+          "30 SEPT 2026",
+          "31 MAR 2025",
+          "31 MAR 2024"
         ],
         "rows": {
           "Assets": [
-            85.56,
-            91.41,
-            77.43,
-            72.27
+            124.58,
+            127.41,
+            91.17
           ],
           "Total Income": [
-            48.97,
-            76.3,
-            47.98,
-            166.46
+            74.9,
+            95.81,
+            76.3
           ],
           "Profit After Tax": [
-            6.49,
-            7.6,
-            1.76,
-            7.26
+            7.54,
+            12.36,
+            7.36
           ],
           "EBITDA": [
-            9.43,
-            12.31,
-            4.66,
-            11.67
+            11.52,
+            18.74,
+            11.75
           ],
           "NET Worth": [
-            65.53,
-            59.05,
-            51.4,
-            49.6
+            91.08,
+            83.49,
+            58.81
+          ],
+          "Reserves and Surplus": [
+            null,
+            null,
+            null
           ],
           "Total Borrowing": [
-            4.7,
-            19.13,
-            18.77,
-            13.29
+            13.17,
+            27.53,
+            18.99
           ]
         }
       },
       "kpis": {
-        "asOf": "31 Mar 2024",
-        "ROE": "13.76%",
-        "ROCE": "15.03%",
-        "Debt/Equity Ratio": "0.32",
-        "Return on Net Worth (RoNW)": "12.87%",
-        "PAT Margin": "10.08%",
-        "EBITDA Margin": "16.34%",
-        "Net Asset Value (NAV)": "₹1.96",
-        "Earning Per Share (EPS)": "₹4.83"
+        "asOf": "31 Mar 2026",
+        "ROE": "14.80%",
+        "ROCE": "17.19%",
+        "Debt/Equity Ratio": "1.47",
+        "Return on Net Worth (RoNW)": "14.80%",
+        "PAT Margin": "13.00%",
+        "EBITDA Margin": "19.71%",
+        "Net Asset Value (NAV)": "₹53.02",
+        "Earning Per Share (EPS)": "₹7.85"
       },
       "peers": [],
       "anchors": null,
@@ -13589,8 +13485,10 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-16T05:59:59.529Z",
-      "error": "404 not found"
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
+      "url": "https://ipowatch.in/ecofuel-systems-ipo-gmp/",
+      "points": [],
+      "final": false
     },
     "cg": {
       "fetchedAt": "2026-12-16T17:23:18.080Z",
@@ -14516,6 +14414,181 @@
         },
         "lot": null
       },
+      "final": false
+    }
+  },
+  "maharaja-polyfab": {
+    "fetchedAt": "2026-12-17T10:01:44.887Z",
+    "slug": "maharaja-polyfab",
+    "url": "https://ipowatch.in/maharaja-polyfab-ipo-details/",
+    "pageSlug": "maharaja-polyfab",
+    "data": {
+      "facts": {
+        "IPO Date": "22 Dec 2026 to 24 Dec 2026",
+        "Face Value": "₹10 Per Share",
+        "Price Band": "₹84.00",
+        "Lot Size": "1600 Shares",
+        "Total Issue Size": "Approx 47.47 Cr 56,51,200 Equity Shares",
+        "Fresh Issue": "Approx 38.06 Cr 45,31,200 Equity Shares",
+        "Offer for Sale": "Approx 9.41 Cr 11,20,000 Equity Shares",
+        "Retail Portion": "50%",
+        "Sale Type": "Offer for sale, Fresh Issue",
+        "Issue Type": "Fixed-Price IPO",
+        "Listing Date": "30 Dec 2026",
+        "Listing At": "BSE"
+      },
+      "reservation": [
+        {
+          "category": "NII",
+          "shares": 2560000,
+          "pct": 50
+        },
+        {
+          "category": "Retail",
+          "shares": 2547200,
+          "pct": 50
+        },
+        {
+          "category": "Market Maker",
+          "shares": 544000,
+          "pct": 0
+        },
+        {
+          "category": "Total",
+          "shares": 5651200,
+          "pct": 100
+        }
+      ],
+      "applications": [
+        {
+          "type": "Individual investors (Retail) (Min)",
+          "lots": 2,
+          "shares": 3200,
+          "amount": 268800
+        },
+        {
+          "type": "Individual investors (Retail) (Max)",
+          "lots": 2,
+          "shares": 3200,
+          "amount": 268800
+        },
+        {
+          "type": "S-HNI (Min)",
+          "lots": 3,
+          "shares": 4800,
+          "amount": 403200
+        }
+      ],
+      "financials": {
+        "periods": [
+          "31 MAR 2026",
+          "31 MAR 2025",
+          "31 MAR 2024"
+        ],
+        "rows": {
+          "Assets": [
+            62.37,
+            42.66,
+            22.78
+          ],
+          "Total Income": [
+            56.36,
+            23.56,
+            18.6
+          ],
+          "Profit After Tax": [
+            10.66,
+            2.87,
+            0.82
+          ],
+          "EBITDA": [
+            20.09,
+            9.07,
+            4.71
+          ],
+          "NET Worth": [
+            21.06,
+            8.9,
+            3.53
+          ],
+          "Reserves and Surplus": [
+            13.91,
+            2.4,
+            -0.47
+          ],
+          "Total Borrowing": [
+            33.22,
+            27.29,
+            15.27
+          ]
+        }
+      },
+      "kpis": {
+        "asOf": "31 Mar 2026",
+        "ROE": "71.15%",
+        "ROCE": "31.52%",
+        "Debt/Equity Ratio": "1.58",
+        "Return on Net Worth (RoNW)": "50.62%",
+        "PAT Margin": "18.98%",
+        "EBITDA Margin": "35.76%",
+        "Net Asset Value (NAV)": "₹14.73",
+        "Earning Per Share (EPS)": "₹7.45",
+        "Price/Earning P/E Ratio": "11.28x"
+      },
+      "peers": [
+        {
+          "name": "RDB Rasayans Limited",
+          "eps": 19.17,
+          "pe": 8.79,
+          "nav": 13.95,
+          "ronw": 13.74,
+          "incomeCr": null
+        },
+        {
+          "name": "Mega flex Plastics Limited",
+          "eps": 6,
+          "pe": 16,
+          "nav": 5.15,
+          "ronw": 11.64,
+          "incomeCr": null
+        },
+        {
+          "name": "Aeroflex Industries Limited",
+          "eps": 4.26,
+          "pe": 132.38,
+          "nav": 3.91,
+          "ronw": 1.16,
+          "incomeCr": null
+        }
+      ],
+      "anchors": null,
+      "shareholding": {
+        "prePromoterPct": 87.25,
+        "postPromoterPct": 60.31
+      },
+      "summary": {
+        "open": "2026-12-22",
+        "close": "2026-12-24",
+        "faceValue": 10,
+        "priceLow": 84,
+        "priceHigh": 84,
+        "lot": 1600,
+        "issueSizeCr": 47.47,
+        "freshCr": 38.06,
+        "ofsCr": 9.41,
+        "retailPortionPct": 50,
+        "saleType": "Offer for sale, Fresh Issue",
+        "issueType": "Fixed-Price IPO",
+        "listingDate": "2026-12-30",
+        "listingAt": "BSE",
+        "subscriptionX": 0
+      }
+    },
+    "final": false,
+    "gmpPage": {
+      "fetchedAt": "2026-12-17T10:01:44.887Z",
+      "url": "https://ipowatch.in/maharaja-polyfab-ipo-gmp/",
+      "points": [],
       "final": false
     }
   }
