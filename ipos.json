@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T12:58:07.009Z",
+  "fetchedAt": "2026-12-18T19:49:53.135Z",
   "archiveFrom": "2026-11-01",
   "ipos": [
     {
@@ -20,7 +20,7 @@
       "allotment": "2026-12-31",
       "listing": "2027-01-04",
       "gmp": 7,
-      "gmpPct": 2.5,
+      "gmpPct": 0,
       "gmpLow": null,
       "gmpHigh": 8,
       "gmpAtOpen": null,
@@ -35,7 +35,7 @@
       "gmpFrom": "ipowatch",
       "source": "investorgain",
       "iwGmp": 7,
-      "iwGmpPct": 2.5,
+      "iwGmpPct": 0,
       "iwUrl": "https://ipowatch.in/transline-technologies-ipo-details/",
       "iwSlug": "transline-technologies",
       "cgUrl": "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/",
@@ -46,7 +46,8 @@
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 4
     },
     {
       "id": "maharaja-polyfab",
@@ -75,7 +76,7 @@
       "rating": 1,
       "sub": null,
       "anchor": false,
-      "updated": "18-Dec 17:33",
+      "updated": "18-Dec 22:58",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -120,7 +121,7 @@
       "rating": 2,
       "sub": null,
       "anchor": true,
-      "updated": "18-Dec 17:37",
+      "updated": "18-Dec 23:02",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -136,7 +137,8 @@
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 2
     },
     {
       "id": "sagar-defence-engineering",
@@ -155,17 +157,17 @@
       "close": "2026-12-24",
       "allotment": "2026-12-28",
       "listing": "2026-12-30",
-      "gmp": 12,
-      "gmpPct": 12.24,
+      "gmp": 7.5,
+      "gmpPct": 7.65,
       "gmpLow": null,
       "gmpHigh": 27,
       "gmpAtOpen": null,
       "gmpAtClose": null,
       "gmpAtListing": null,
-      "rating": 3,
+      "rating": 2,
       "sub": null,
       "anchor": true,
-      "updated": "18-Dec 17:37",
+      "updated": "18-Dec 23:02",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -177,11 +179,12 @@
       "nseSymbol": null,
       "subNse": null,
       "brokerReviews": {
-        "subscribe": 0,
+        "subscribe": 2,
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 2
     },
     {
       "id": "supreet-chemicals",
@@ -200,17 +203,17 @@
       "close": "2026-12-24",
       "allotment": "2026-12-28",
       "listing": "2026-12-30",
-      "gmp": 6,
-      "gmpPct": 4.23,
+      "gmp": 7.5,
+      "gmpPct": 5.28,
       "gmpLow": null,
-      "gmpHigh": 6.5,
+      "gmpHigh": 7.5,
       "gmpAtOpen": null,
       "gmpAtClose": null,
       "gmpAtListing": null,
-      "rating": 1,
+      "rating": 2,
       "sub": null,
       "anchor": true,
-      "updated": "18-Dec 17:37",
+      "updated": "18-Dec 23:02",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -222,11 +225,12 @@
       "nseSymbol": null,
       "subNse": null,
       "brokerReviews": {
-        "subscribe": 0,
+        "subscribe": 2,
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 2
     },
     {
       "id": "ecofuel-systems-india",
@@ -255,7 +259,7 @@
       "rating": 1,
       "sub": null,
       "anchor": false,
-      "updated": "18-Dec 17:37",
+      "updated": "18-Dec 23:01",
       "listingPrice": null,
       "listingGainPct": null,
       "gmpFrom": "ipowatch",
@@ -302,7 +306,7 @@
       "rating": 1,
       "sub": null,
       "anchor": false,
-      "updated": "18-Dec 17:34",
+      "updated": "18-Dec 23:01",
       "listingPrice": null,
       "listingGainPct": null,
       "gmpFrom": "ipowatch",
@@ -349,7 +353,7 @@
       "rating": 1,
       "sub": 1.67,
       "anchor": true,
-      "updated": "18-Dec 17:37",
+      "updated": "18-Dec 23:02",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -362,11 +366,11 @@
       "subNse": null,
       "subCat": {
         "qib": 1.68,
-        "nii": 1.27,
-        "bnii": 1.36,
+        "nii": 1.67,
+        "bnii": 1.96,
         "snii": 1.08,
-        "retail": 1.23,
-        "total": 1.37
+        "retail": 1.67,
+        "total": 1.67
       },
       "brokerReviews": {
         "subscribe": 0,
@@ -403,7 +407,7 @@
       "rating": 1,
       "sub": 0.01,
       "anchor": true,
-      "updated": "18-Dec 17:28",
+      "updated": "18-Dec 22:58",
       "listingPrice": null,
       "listingGainPct": null,
       "gmpFrom": "ipowatch",
@@ -450,7 +454,7 @@
       "rating": 5,
       "sub": 3.09,
       "anchor": true,
-      "updated": "18-Dec 17:37",
+      "updated": "18-Dec 23:02",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -463,14 +467,14 @@
       "subNse": 1.92,
       "subCat": {
         "qib": 0.01,
-        "nii": 6.87,
-        "bnii": 5.27,
-        "snii": 10.06,
-        "retail": 3.03,
-        "total": 2.99
+        "nii": 7.12,
+        "bnii": 5.5,
+        "snii": 10.37,
+        "retail": 3.12,
+        "total": 3.09
       },
       "brokerReviews": {
-        "subscribe": 2,
+        "subscribe": 3,
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
@@ -494,8 +498,8 @@
       "close": "2026-12-21",
       "allotment": "2026-12-22",
       "listing": "2026-12-24",
-      "gmp": 95,
-      "gmpPct": 22.35,
+      "gmp": 90,
+      "gmpPct": 21.18,
       "gmpLow": null,
       "gmpHigh": 120,
       "gmpAtOpen": null,
@@ -504,7 +508,7 @@
       "rating": 4,
       "sub": 2.32,
       "anchor": true,
-      "updated": "18-Dec 17:37",
+      "updated": "18-Dec 23:02",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -517,11 +521,11 @@
       "subNse": 1.68,
       "subCat": {
         "qib": 0.28,
-        "nii": 4.3,
-        "bnii": 3.9,
-        "snii": 5.09,
-        "retail": 1.91,
-        "total": 1.95
+        "nii": 5.44,
+        "bnii": 5.11,
+        "snii": 6.11,
+        "retail": 2.15,
+        "total": 2.32
       },
       "brokerReviews": {
         "subscribe": 3,
@@ -558,7 +562,7 @@
       "rating": 1,
       "sub": 0.09,
       "anchor": true,
-      "updated": "18-Dec 17:30",
+      "updated": "18-Dec 22:59",
       "listingPrice": null,
       "listingGainPct": null,
       "gmpFrom": "ipowatch",
@@ -572,9 +576,9 @@
       "subNse": 0.06,
       "subCat": {
         "qib": 0,
-        "nii": 0.24,
+        "nii": 0.25,
         "bnii": 0.35,
-        "snii": 0.03,
+        "snii": 0.04,
         "retail": 0.07,
         "total": 0.09
       },
@@ -603,17 +607,17 @@
       "close": "2026-12-21",
       "allotment": "2026-12-22",
       "listing": "2026-12-24",
-      "gmp": 5,
-      "gmpPct": 4.17,
+      "gmp": 1,
+      "gmpPct": 0.83,
       "gmpLow": null,
-      "gmpHigh": 5,
+      "gmpHigh": 1,
       "gmpAtOpen": null,
       "gmpAtClose": null,
       "gmpAtListing": null,
       "rating": 1,
       "sub": 1.63,
       "anchor": false,
-      "updated": "18-Dec 17:37",
+      "updated": "18-Dec 23:02",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -625,12 +629,12 @@
       "nseSymbol": "HARITIND",
       "subNse": 1.51,
       "subCat": {
-        "qib": 12.93,
-        "nii": 4.99,
-        "bnii": 7.07,
-        "snii": 0.84,
+        "qib": 19,
+        "nii": 5.3,
+        "bnii": 7.43,
+        "snii": 1.05,
         "retail": 0.15,
-        "total": 1.48
+        "total": 1.63
       },
       "brokerReviews": {
         "subscribe": 0,
@@ -667,7 +671,7 @@
       "rating": 1,
       "sub": 1.42,
       "anchor": true,
-      "updated": "18-Dec 17:37",
+      "updated": "18-Dec 23:02",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -680,11 +684,11 @@
       "subNse": 1.15,
       "subCat": {
         "qib": 2.76,
-        "nii": 1.61,
-        "bnii": 2.17,
-        "snii": 0.49,
-        "retail": 0.4,
-        "total": 1.33
+        "nii": 1.86,
+        "bnii": 2.43,
+        "snii": 0.7,
+        "retail": 0.46,
+        "total": 1.42
       },
       "brokerReviews": {
         "subscribe": 0,
@@ -721,7 +725,7 @@
       "rating": 1,
       "sub": 3.73,
       "anchor": true,
-      "updated": "18-Dec 17:37",
+      "updated": "18-Dec 23:02",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -734,11 +738,11 @@
       "subNse": 1.45,
       "subCat": {
         "qib": 10.71,
-        "nii": 0.57,
-        "bnii": 0.42,
-        "snii": 0.88,
-        "retail": 0.94,
-        "total": 3.65
+        "nii": 0.71,
+        "bnii": 0.54,
+        "snii": 1.05,
+        "retail": 1.04,
+        "total": 3.73
       },
       "brokerReviews": {
         "subscribe": 0,
@@ -755,8 +759,8 @@
       "name": "Sillverton Industries",
       "segment": "mainboard",
       "exchange": "BSE & NSE",
-      "status": "open",
-      "closingToday": true,
+      "status": "closed",
+      "closingToday": false,
       "priceHigh": 72,
       "priceLow": 72,
       "sizeCr": 425,
@@ -775,7 +779,7 @@
       "rating": 1,
       "sub": 7.66,
       "anchor": true,
-      "updated": "18-Dec 17:37",
+      "updated": "18-Dec 23:02",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -784,8 +788,8 @@
       "iwUrl": "https://ipowatch.in/sillverton-industries-ipo-details/",
       "iwSlug": "sillverton-industries",
       "cgUrl": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
-      "nseSymbol": "SILLVERTON",
-      "subNse": 5.32,
+      "nseSymbol": null,
+      "subNse": null,
       "subCat": {
         "qib": 1.81,
         "nii": 12.76,
@@ -809,8 +813,8 @@
       "name": "Svatantra Microfin",
       "segment": "mainboard",
       "exchange": "BSE & NSE",
-      "status": "open",
-      "closingToday": true,
+      "status": "closed",
+      "closingToday": false,
       "priceHigh": 110,
       "priceLow": 110,
       "sizeCr": 2115,
@@ -819,8 +823,8 @@
       "close": "2026-12-18",
       "allotment": "2026-12-21",
       "listing": "2026-12-23",
-      "gmp": 1.7,
-      "gmpPct": 1.59,
+      "gmp": 1.5,
+      "gmpPct": 1.36,
       "gmpLow": null,
       "gmpHigh": 9,
       "gmpAtOpen": null,
@@ -829,7 +833,7 @@
       "rating": 1,
       "sub": 2.45,
       "anchor": true,
-      "updated": "18-Dec 17:37",
+      "updated": "18-Dec 23:02",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -838,8 +842,8 @@
       "iwUrl": "https://ipowatch.in/svatantra-microfin-ipo-details/",
       "iwSlug": "svatantra-microfin",
       "cgUrl": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
-      "nseSymbol": "SVATANTRA",
-      "subNse": 1,
+      "nseSymbol": null,
+      "subNse": null,
       "subCat": {
         "qib": 4.67,
         "nii": 1.53,
@@ -874,17 +878,17 @@
       "close": "2026-12-17",
       "allotment": "2026-12-18",
       "listing": "2026-12-22",
-      "gmp": 8,
-      "gmpPct": 10.39,
+      "gmp": 4,
+      "gmpPct": 5.19,
       "gmpLow": null,
       "gmpHigh": 8,
       "gmpAtOpen": null,
       "gmpAtClose": null,
       "gmpAtListing": null,
-      "rating": 3,
+      "rating": 2,
       "sub": 64.52,
       "anchor": false,
-      "updated": "18-Dec 17:37",
+      "updated": "18-Dec 23:02",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -935,7 +939,7 @@
       "rating": 1,
       "sub": 2.12,
       "anchor": false,
-      "updated": "18-Dec 17:37",
+      "updated": "18-Dec 23:02",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -989,7 +993,7 @@
       "rating": 1,
       "sub": 1.14,
       "anchor": false,
-      "updated": "18-Dec 17:35",
+      "updated": "18-Dec 22:53",
       "listingPrice": null,
       "listingGainPct": null,
       "gmpFrom": "ipowatch",
@@ -1044,7 +1048,7 @@
       "rating": 1,
       "sub": 21.92,
       "anchor": true,
-      "updated": "18-Dec 17:37",
+      "updated": "18-Dec 23:02",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -1056,19 +1060,20 @@
       "nseSymbol": null,
       "subNse": null,
       "subCat": {
-        "qib": 15,
-        "nii": 14.21,
-        "bnii": 17.51,
-        "snii": 7.64,
-        "retail": 5.13,
-        "total": 9.9
+        "qib": 24.72,
+        "nii": 33.96,
+        "bnii": 40.92,
+        "snii": 20.16,
+        "retail": 15.15,
+        "total": 21.92
       },
       "brokerReviews": {
         "subscribe": 0,
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 7
     },
     {
       "id": "sobo-films-holdings",
@@ -1118,7 +1123,8 @@
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 12
     },
     {
       "id": "govindah-nutrition",
@@ -1227,6 +1233,8 @@
         "neutral": 4,
         "avoid": 0
       },
+      "listingClose": 178.07,
+      "listingCloseGainPct": 40.21,
       "gmpHistoryPoints": 10
     },
     {
