@@ -167,3 +167,72 @@ test('chittorgarh list and IPO page', async () => {
   assert.deepEqual(d.subscription, { qib: 4.95, nii: 0.66, bnii: 0.62, retail: 0.48, total: 1.52 });
   assert.deepEqual(d.reviews, { subscribe: 10, mayApply: 2, neutral: 2, avoid: 0 });
 });
+
+// --- Layouts since 17 Dec 2026: GMP only in the page's embedded Next.js data ---------------
+
+/** Wrap a payload the way a Next.js page embeds it. */
+const flight = (payload) => `<script>self.__next_f.push([1,${JSON.stringify(payload)}])</script>`;
+
+test('investorgain without a GMP column: GMP from the embedded GMP %', async () => {
+  const { gmpFromPct } = await import('../lib/parse.mjs');
+  const row = (name, id, price) => `<tr><td data-label="Name"><div><a href="/gmp/${name}-ipo/${id}/" title="${name}">${name}</a> <span class="badge rounded-pill bg-secondary">IPO</span><span class="badge rounded-pill bg-success">O</span></div></td>
+    <td data-label="Price (₹)"><div>${price}</div></td><td data-label="Open"><div>18-Dec</div></td></tr>`;
+  const rows = [
+    { '~id': 2424, '~max_gmp1': '310', '~gmp_percent_calc': '57.51', Name: '<a href=\\"/gmp/a-ipo/2424/\\">A</a>' },
+    { '~id': 2500, '~max_gmp1': '0', '~gmp_percent_calc': '0.00' },
+    { '~id': 2501, '~max_gmp1': '8', '~gmp_percent_calc': '0.00' },
+  ];
+  const html = `<table>${row('anjali', 2424, '539')}${row('maharaja', 2500, '84')}${row('transline', 2501, '280')}</table>
+    ${flight(`5:["$","div",null,{"rows":${JSON.stringify(rows)}}]`)}`;
+  const [a, m, t] = parseInvestorgain(html, NOW);
+  assert.deepEqual([a.gmp, a.gmpPct, a.gmpHigh, a.gmpLow], [310, 57.51, 310, null]);
+  assert.deepEqual([m.gmp, m.gmpPct, m.gmpHigh], [null, null, null], 'both zero: not quoted yet');
+  assert.deepEqual([t.gmp, t.gmpPct, t.gmpHigh], [0, 0, 8], 'quoted before, ₹0 today');
+  assert.equal(gmpFromPct(0.77, 13), 0.1);
+  assert.equal(gmpFromPct(4.58, 142), 6.5);
+  assert.equal(gmpFromPct(5, null), null);
+});
+
+test('ipowatch GMP list from the embedded IPO list', () => {
+  const ipos = [
+    { slug: 'anjali-labtech-ipo-details', name: 'Anjali Labtech ', type: 'Mainboard', issueStatus: 'Open', premiumPct: 56.22, gmp: 303, gmpGL: 1, gmpDisplay: '₹303.00' },
+    { slug: 'ndr-invit-trust-ipo-details', name: 'NDR InvIT Trust', type: 'Mainboard', issueStatus: 'Open', premiumPct: 0, gmp: 0, gmpGL: 1, gmpDisplay: '₹0.00' },
+    { slug: 'maharaja-polyfab-ipo-details', name: 'Maharaja Polyfab', type: 'BSE SME', issueStatus: 'Upcoming', premiumPct: 0, gmp: 0, gmpGL: null, gmpDisplay: '—' },
+  ];
+  const html = `<table><tr><th>IPO NAME</th><th>PRICE BAND</th></tr><tr><td>Anjali Labtech</td><td>₹539</td></tr></table>
+    ${flight(`7:["$","$L1",null,{"initialIpos":${JSON.stringify(ipos)},"x":[1]}]`)}`;
+  assert.deepEqual(
+    parseIpowatchGmp(html).map((x) => [x.name, x.slug, x.gmp, x.gmpPct, x.status]),
+    [
+      ['Anjali Labtech', 'anjali-labtech', 303, 56.22, 'Open'],
+      ['NDR InvIT Trust', 'ndr-invit-trust', 0, 0, 'Open'],
+      ['Maharaja Polyfab', 'maharaja-polyfab', null, null, 'Upcoming'],
+    ],
+  );
+});
+
+test('ipowatch GMP history from the embedded data: IST dates, oldest first', async () => {
+  const { parseIpowatchGmpHistory } = await import('../lib/parse.mjs');
+  const hist = [
+    { gmp: 303, date: '2026-12-17T08:01:00', ipoPrice: 539 },
+    { gmp: -2, date: '2026-12-16T17:20:00', ipoPrice: 539 },
+  ];
+  const html = flight(`9:{"detail":[{"a":"]"}],"gmpHistory":${JSON.stringify(hist)},"timeline":[]}`);
+  assert.deepEqual(parseIpowatchGmpHistory(html), [
+    { t: '2026-12-16T11:50:00.000Z', gmp: -2 },
+    { t: '2026-12-17T02:31:00.000Z', gmp: 303 },
+  ]);
+  assert.deepEqual(parseIpowatchGmpHistory(flight('{"gmpHistory":[]}')), []);
+});
+
+test('gmpCheck: missing GMP everywhere is an error, not a quiet success', async () => {
+  const { gmpCheck } = await import('../lib/fetcher.mjs');
+  const none = gmpCheck([{ gmp: null }, { gmp: null }], [{ gmp: null }]);
+  assert.equal(none.none, true);
+  assert.deepEqual(Object.keys(none.errors).sort(), ['investorgain-gmp', 'ipowatch-gmp']);
+  const igOnlyMissing = gmpCheck([{ gmp: 5, gmpFrom: 'ipowatch' }, { gmp: null }], [{ gmp: 5 }]);
+  assert.equal(igOnlyMissing.none, false);
+  assert.deepEqual(Object.keys(igOnlyMissing.errors), ['investorgain-gmp']);
+  assert.deepEqual(gmpCheck([{ gmp: 1 }], []), { errors: {}, none: false });
+  assert.deepEqual(gmpCheck([], []), { errors: {}, none: false });
+});
