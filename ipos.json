@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T08:21:07.447Z",
+  "fetchedAt": "2026-12-18T12:58:07.009Z",
   "archiveFrom": "2026-11-01",
   "ipos": [
     {
@@ -75,7 +75,7 @@
       "rating": 1,
       "sub": null,
       "anchor": false,
-      "updated": "18-Dec 12:53",
+      "updated": "18-Dec 17:33",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -110,20 +110,19 @@
       "close": "2026-12-24",
       "allotment": "2026-12-28",
       "listing": "2026-12-30",
-      "gmp": 0,
-      "gmpPct": 0,
+      "gmp": 7,
+      "gmpPct": 5.15,
       "gmpLow": null,
-      "gmpHigh": null,
+      "gmpHigh": 7,
       "gmpAtOpen": null,
       "gmpAtClose": null,
       "gmpAtListing": null,
-      "rating": 1,
+      "rating": 2,
       "sub": null,
       "anchor": true,
-      "updated": "18-Dec 12:57",
+      "updated": "18-Dec 17:37",
       "listingPrice": null,
       "listingGainPct": null,
-      "gmpFrom": "ipowatch",
       "source": "investorgain",
       "iwGmp": 0,
       "iwGmpPct": 0,
@@ -156,17 +155,17 @@
       "close": "2026-12-24",
       "allotment": "2026-12-28",
       "listing": "2026-12-30",
-      "gmp": 22,
-      "gmpPct": 22.45,
+      "gmp": 12,
+      "gmpPct": 12.24,
       "gmpLow": null,
       "gmpHigh": 27,
       "gmpAtOpen": null,
       "gmpAtClose": null,
       "gmpAtListing": null,
-      "rating": 4,
+      "rating": 3,
       "sub": null,
       "anchor": true,
-      "updated": "18-Dec 13:02",
+      "updated": "18-Dec 17:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -201,8 +200,8 @@
       "close": "2026-12-24",
       "allotment": "2026-12-28",
       "listing": "2026-12-30",
-      "gmp": 6.5,
-      "gmpPct": 4.58,
+      "gmp": 6,
+      "gmpPct": 4.23,
       "gmpLow": null,
       "gmpHigh": 6.5,
       "gmpAtOpen": null,
@@ -211,7 +210,7 @@
       "rating": 1,
       "sub": null,
       "anchor": true,
-      "updated": "18-Dec 13:02",
+      "updated": "18-Dec 17:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -256,7 +255,7 @@
       "rating": 1,
       "sub": null,
       "anchor": false,
-      "updated": "18-Dec 12:59",
+      "updated": "18-Dec 17:37",
       "listingPrice": null,
       "listingGainPct": null,
       "gmpFrom": "ipowatch",
@@ -273,7 +272,8 @@
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 2
     },
     {
       "id": "neptune-holidays",
@@ -302,7 +302,7 @@
       "rating": 1,
       "sub": null,
       "anchor": false,
-      "updated": "18-Dec 13:01",
+      "updated": "18-Dec 17:34",
       "listingPrice": null,
       "listingGainPct": null,
       "gmpFrom": "ipowatch",
@@ -319,7 +319,8 @@
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 2
     },
     {
       "id": "apar-advertisers",
@@ -338,20 +339,19 @@
       "close": "2026-12-22",
       "allotment": "2026-12-23",
       "listing": "2026-12-28",
-      "gmp": 0,
-      "gmpPct": 0,
+      "gmp": 2.5,
+      "gmpPct": 3.33,
       "gmpLow": null,
-      "gmpHigh": null,
+      "gmpHigh": 2.5,
       "gmpAtOpen": null,
       "gmpAtClose": null,
       "gmpAtListing": null,
       "rating": 1,
-      "sub": 0.95,
+      "sub": 1.67,
       "anchor": true,
-      "updated": "18-Dec 13:00",
+      "updated": "18-Dec 17:37",
       "listingPrice": null,
       "listingGainPct": null,
-      "gmpFrom": "ipowatch",
       "source": "investorgain",
       "iwGmp": 0,
       "iwGmpPct": 0,
@@ -361,19 +361,20 @@
       "nseSymbol": null,
       "subNse": null,
       "subCat": {
-        "qib": 0,
-        "nii": 0.04,
-        "bnii": 0,
-        "snii": 0.11,
-        "retail": 0.2,
-        "total": 0.11
+        "qib": 1.68,
+        "nii": 1.27,
+        "bnii": 1.36,
+        "snii": 1.08,
+        "retail": 1.23,
+        "total": 1.37
       },
       "brokerReviews": {
         "subscribe": 0,
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 4
     },
     {
       "id": "ndr-invit-trust-invit",
@@ -402,7 +403,7 @@
       "rating": 1,
       "sub": 0.01,
       "anchor": true,
-      "updated": "18-Dec 12:59",
+      "updated": "18-Dec 17:28",
       "listingPrice": null,
       "listingGainPct": null,
       "gmpFrom": "ipowatch",
@@ -413,13 +414,14 @@
       "iwSlug": "ndr-invit-trust",
       "cgUrl": null,
       "nseSymbol": "NDRINVIT",
-      "subNse": 0.02,
+      "subNse": 0.03,
       "brokerReviews": {
         "subscribe": 0,
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 6
     },
     {
       "id": "anjali-labtech",
@@ -438,17 +440,17 @@
       "close": "2026-12-22",
       "allotment": "2026-12-23",
       "listing": "2026-12-28",
-      "gmp": 310,
-      "gmpPct": 57.51,
+      "gmp": 275,
+      "gmpPct": 51.02,
       "gmpLow": null,
-      "gmpHigh": 310,
+      "gmpHigh": 307,
       "gmpAtOpen": null,
       "gmpAtClose": null,
       "gmpAtListing": null,
       "rating": 5,
-      "sub": 1.59,
+      "sub": 3.09,
       "anchor": true,
-      "updated": "18-Dec 13:02",
+      "updated": "18-Dec 17:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -458,21 +460,22 @@
       "iwSlug": "anjali-labtech",
       "cgUrl": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
       "nseSymbol": "ANJALILAB",
-      "subNse": 1.15,
+      "subNse": 1.92,
       "subCat": {
-        "qib": 0,
-        "nii": 0.14,
-        "bnii": 0.14,
-        "snii": 0.14,
-        "retail": 0.04,
-        "total": 0.05
+        "qib": 0.01,
+        "nii": 6.87,
+        "bnii": 5.27,
+        "snii": 10.06,
+        "retail": 3.03,
+        "total": 2.99
       },
       "brokerReviews": {
-        "subscribe": 1,
+        "subscribe": 2,
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 8
     },
     {
       "id": "carlsberg-india",
@@ -491,17 +494,17 @@
       "close": "2026-12-21",
       "allotment": "2026-12-22",
       "listing": "2026-12-24",
-      "gmp": 104,
-      "gmpPct": 24.47,
+      "gmp": 95,
+      "gmpPct": 22.35,
       "gmpLow": null,
       "gmpHigh": 120,
       "gmpAtOpen": null,
       "gmpAtClose": null,
       "gmpAtListing": null,
       "rating": 4,
-      "sub": 1.55,
+      "sub": 2.32,
       "anchor": true,
-      "updated": "18-Dec 13:02",
+      "updated": "18-Dec 17:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -511,21 +514,22 @@
       "iwSlug": "carlsberg-india",
       "cgUrl": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
       "nseSymbol": "CARLINDIA",
-      "subNse": 1.22,
+      "subNse": 1.68,
       "subCat": {
-        "qib": 0.22,
-        "nii": 2.26,
-        "bnii": 1.97,
-        "snii": 2.83,
-        "retail": 1.21,
-        "total": 1.15
+        "qib": 0.28,
+        "nii": 4.3,
+        "bnii": 3.9,
+        "snii": 5.09,
+        "retail": 1.91,
+        "total": 1.95
       },
       "brokerReviews": {
         "subscribe": 3,
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 9
     },
     {
       "id": "hotel-polo-towers",
@@ -552,9 +556,9 @@
       "gmpAtClose": null,
       "gmpAtListing": null,
       "rating": 1,
-      "sub": 0.08,
+      "sub": 0.09,
       "anchor": true,
-      "updated": "18-Dec 12:56",
+      "updated": "18-Dec 17:30",
       "listingPrice": null,
       "listingGainPct": null,
       "gmpFrom": "ipowatch",
@@ -568,18 +572,19 @@
       "subNse": 0.06,
       "subCat": {
         "qib": 0,
-        "nii": 0.16,
-        "bnii": 0.23,
-        "snii": 0.02,
-        "retail": 0.06,
-        "total": 0.06
+        "nii": 0.24,
+        "bnii": 0.35,
+        "snii": 0.03,
+        "retail": 0.07,
+        "total": 0.09
       },
       "brokerReviews": {
         "subscribe": 0,
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 6
     },
     {
       "id": "harit-industries",
@@ -598,20 +603,19 @@
       "close": "2026-12-21",
       "allotment": "2026-12-22",
       "listing": "2026-12-24",
-      "gmp": 0,
-      "gmpPct": 0,
+      "gmp": 5,
+      "gmpPct": 4.17,
       "gmpLow": null,
-      "gmpHigh": null,
+      "gmpHigh": 5,
       "gmpAtOpen": null,
       "gmpAtClose": null,
       "gmpAtListing": null,
       "rating": 1,
-      "sub": 1.37,
+      "sub": 1.63,
       "anchor": false,
-      "updated": "18-Dec 12:53",
+      "updated": "18-Dec 17:37",
       "listingPrice": null,
       "listingGainPct": null,
-      "gmpFrom": "ipowatch",
       "source": "investorgain",
       "iwGmp": 0,
       "iwGmpPct": 0,
@@ -619,21 +623,22 @@
       "iwSlug": "harit-industries",
       "cgUrl": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
       "nseSymbol": "HARITIND",
-      "subNse": 1.29,
+      "subNse": 1.51,
       "subCat": {
         "qib": 12.93,
-        "nii": 4.47,
-        "bnii": 6.49,
-        "snii": 0.43,
-        "retail": 0.11,
-        "total": 1.32
+        "nii": 4.99,
+        "bnii": 7.07,
+        "snii": 0.84,
+        "retail": 0.15,
+        "total": 1.48
       },
       "brokerReviews": {
         "subscribe": 0,
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 4
     },
     {
       "id": "ujin-pharma",
@@ -660,9 +665,9 @@
       "gmpAtClose": null,
       "gmpAtListing": null,
       "rating": 1,
-      "sub": 1.29,
+      "sub": 1.42,
       "anchor": true,
-      "updated": "18-Dec 13:02",
+      "updated": "18-Dec 17:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -672,21 +677,22 @@
       "iwSlug": "ujin-pharma",
       "cgUrl": "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/",
       "nseSymbol": "UJINPHARMA",
-      "subNse": 1.07,
+      "subNse": 1.15,
       "subCat": {
-        "qib": 0.17,
-        "nii": 1.43,
-        "bnii": 2.02,
-        "snii": 0.27,
-        "retail": 0.28,
-        "total": 0.49
+        "qib": 2.76,
+        "nii": 1.61,
+        "bnii": 2.17,
+        "snii": 0.49,
+        "retail": 0.4,
+        "total": 1.33
       },
       "brokerReviews": {
         "subscribe": 0,
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 5
     },
     {
       "id": "appl-containers",
@@ -713,9 +719,9 @@
       "gmpAtClose": null,
       "gmpAtListing": null,
       "rating": 1,
-      "sub": 3.54,
+      "sub": 3.73,
       "anchor": true,
-      "updated": "18-Dec 13:02",
+      "updated": "18-Dec 17:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -725,21 +731,22 @@
       "iwSlug": "appl-containers",
       "cgUrl": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
       "nseSymbol": "APPLCONTNR",
-      "subNse": 1.35,
+      "subNse": 1.45,
       "subCat": {
         "qib": 10.71,
-        "nii": 0.36,
-        "bnii": 0.27,
-        "snii": 0.53,
-        "retail": 0.56,
-        "total": 3.42
+        "nii": 0.57,
+        "bnii": 0.42,
+        "snii": 0.88,
+        "retail": 0.94,
+        "total": 3.65
       },
       "brokerReviews": {
         "subscribe": 0,
         "mayApply": 0,
         "neutral": 0,
         "avoid": 1
-      }
+      },
+      "gmpHistoryPoints": 6
     },
     {
       "id": "sillverton-industries",
@@ -758,17 +765,17 @@
       "close": "2026-12-18",
       "allotment": "2026-12-21",
       "listing": "2026-12-23",
-      "gmp": 3,
-      "gmpPct": 4.17,
+      "gmp": 2,
+      "gmpPct": 2.78,
       "gmpLow": null,
       "gmpHigh": 10,
       "gmpAtOpen": null,
       "gmpAtClose": null,
       "gmpAtListing": null,
       "rating": 1,
-      "sub": 3.87,
+      "sub": 7.66,
       "anchor": true,
-      "updated": "18-Dec 13:02",
+      "updated": "18-Dec 17:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -778,21 +785,22 @@
       "iwSlug": "sillverton-industries",
       "cgUrl": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
       "nseSymbol": "SILLVERTON",
-      "subNse": 3.09,
+      "subNse": 5.32,
       "subCat": {
-        "qib": 1.64,
-        "nii": 5.08,
-        "bnii": 5.67,
-        "snii": 3.89,
-        "retail": 2.69,
-        "total": 2.9
+        "qib": 1.81,
+        "nii": 12.76,
+        "bnii": 13.78,
+        "snii": 10.73,
+        "retail": 4.94,
+        "total": 5.72
       },
       "brokerReviews": {
         "subscribe": 6,
         "mayApply": 0,
         "neutral": 3,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 6
     },
     {
       "id": "svatantra-microfin",
@@ -811,17 +819,17 @@
       "close": "2026-12-18",
       "allotment": "2026-12-21",
       "listing": "2026-12-23",
-      "gmp": 1,
-      "gmpPct": 0.91,
+      "gmp": 1.7,
+      "gmpPct": 1.59,
       "gmpLow": null,
       "gmpHigh": 9,
       "gmpAtOpen": null,
       "gmpAtClose": null,
       "gmpAtListing": null,
       "rating": 1,
-      "sub": 1.09,
+      "sub": 2.45,
       "anchor": true,
-      "updated": "18-Dec 13:02",
+      "updated": "18-Dec 17:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -831,22 +839,23 @@
       "iwSlug": "svatantra-microfin",
       "cgUrl": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
       "nseSymbol": "SVATANTRA",
-      "subNse": 0.31,
+      "subNse": 1,
       "subCat": {
-        "qib": 1.5,
-        "nii": 0.24,
-        "bnii": 0.17,
-        "snii": 0.39,
-        "retail": 0.35,
-        "employee": 0.88,
-        "total": 0.66
+        "qib": 4.67,
+        "nii": 1.53,
+        "bnii": 1.5,
+        "snii": 1.59,
+        "retail": 0.73,
+        "employee": 1.26,
+        "total": 2.02
       },
       "brokerReviews": {
         "subscribe": 8,
         "mayApply": 0,
         "neutral": 1,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 8
     },
     {
       "id": "meta-tech-ventures",
@@ -875,7 +884,7 @@
       "rating": 3,
       "sub": 64.52,
       "anchor": false,
-      "updated": "18-Dec 13:02",
+      "updated": "18-Dec 17:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -887,16 +896,17 @@
       "nseSymbol": null,
       "subNse": null,
       "subCat": {
-        "nii": 47.65,
-        "retail": 52.53,
-        "total": 50.11
+        "nii": 58.6,
+        "retail": 70.44,
+        "total": 64.52
       },
       "brokerReviews": {
         "subscribe": 1,
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 7
     },
     {
       "id": "dasra-healthcare",
@@ -925,7 +935,7 @@
       "rating": 1,
       "sub": 2.12,
       "anchor": false,
-      "updated": "18-Dec 13:02",
+      "updated": "18-Dec 17:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -938,18 +948,19 @@
       "subNse": null,
       "subCat": {
         "qib": 3.76,
-        "nii": 1.99,
-        "bnii": 1.9,
-        "snii": 2.18,
-        "retail": 1.75,
-        "total": 1.83
+        "nii": 2.13,
+        "bnii": 1.97,
+        "snii": 2.44,
+        "retail": 2.1,
+        "total": 2.12
       },
       "brokerReviews": {
         "subscribe": 0,
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 7
     },
     {
       "id": "paptech-corp",
@@ -978,7 +989,7 @@
       "rating": 1,
       "sub": 1.14,
       "anchor": false,
-      "updated": "18-Dec 12:58",
+      "updated": "18-Dec 17:35",
       "listingPrice": null,
       "listingGainPct": null,
       "gmpFrom": "ipowatch",
@@ -992,18 +1003,19 @@
       "subNse": null,
       "subCat": {
         "qib": 1.06,
-        "nii": 1.91,
-        "bnii": 2.77,
-        "snii": 0.21,
-        "retail": 0.3,
-        "total": 1.1
+        "nii": 1.97,
+        "bnii": 2.81,
+        "snii": 0.27,
+        "retail": 0.33,
+        "total": 1.14
       },
       "brokerReviews": {
         "subscribe": 0,
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "gmpHistoryPoints": 6
     },
     {
       "id": "alps-digital-devices",
@@ -1032,7 +1044,7 @@
       "rating": 1,
       "sub": 21.92,
       "anchor": true,
-      "updated": "18-Dec 13:02",
+      "updated": "18-Dec 17:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
