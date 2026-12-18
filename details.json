@@ -2929,7 +2929,7 @@
     "final": true
   },
   "svatantra-microfin": {
-    "fetchedAt": "2026-12-17T17:57:27.228Z",
+    "fetchedAt": "2026-12-18T05:34:27.658Z",
     "slug": "svatantra-microfin",
     "data": {
       "facts": {
@@ -3162,13 +3162,13 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-17T17:57:27.228Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://ipowatch.in/svatantra-microfin-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-17T17:57:27.228Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
       "data": {
         "facts": {
@@ -3180,13 +3180,13 @@
         },
         "listingDay": null,
         "subscription": {
-          "qib": 1.14,
-          "nii": 0.16,
-          "bnii": 0.11,
-          "snii": 0.26,
-          "retail": 0.27,
-          "employee": 0.72,
-          "total": 0.5
+          "qib": 1.5,
+          "nii": 0.24,
+          "bnii": 0.17,
+          "snii": 0.39,
+          "retail": 0.35,
+          "employee": 0.88,
+          "total": 0.66
         },
         "applications": [
           {
@@ -4008,7 +4008,7 @@
     "final": false
   },
   "oyo": {
-    "fetchedAt": "2026-12-17T00:18:11.715Z",
+    "fetchedAt": "2026-12-18T05:34:27.658Z",
     "slug": "oravel-stays",
     "data": {
       "facts": {
@@ -4248,58 +4248,21 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://ipowatch.in/oravel-stays-ipo-gmp/",
-      "points": [
-        {
-          "t": "2026-12-07T11:30:00.000Z",
-          "gmp": 0.5
-        },
-        {
-          "t": "2026-12-08T11:30:00.000Z",
-          "gmp": 0.65
-        },
-        {
-          "t": "2026-12-09T11:15:00.000Z",
-          "gmp": 0.3
-        },
-        {
-          "t": "2026-12-10T11:32:00.000Z",
-          "gmp": 0.7
-        },
-        {
-          "t": "2026-12-11T11:52:00.000Z",
-          "gmp": 0.5
-        },
-        {
-          "t": "2026-12-12T11:35:00.000Z",
-          "gmp": 0.6
-        },
-        {
-          "t": "2026-12-14T12:02:00.000Z",
-          "gmp": 0.5
-        },
-        {
-          "t": "2026-12-15T11:35:00.000Z",
-          "gmp": 0.3
-        },
-        {
-          "t": "2026-12-16T11:46:00.000Z",
-          "gmp": 0.3
-        }
-      ],
-      "final": false
+      "points": [],
+      "final": true
     },
     "cg": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
       "data": {
         "facts": {
           "Bid Date": "Thu, Dec 10, 2026",
           "Shares Offered": "1,15,92,69,231",
           "Anchor Portion (₹ Cr.)": "1,507.05",
-          "Anchor lock-in period end date for 50% shares (30 Days)": "Fri, Jan 15, 2027",
-          "Anchor lock-in period end date for remaining shares (90 Days)": "Tue, Mar 16, 2027"
+          "Anchor lock-in period end date for 50% shares (30 Days)": "Thu, Jan 14, 2027",
+          "Anchor lock-in period end date for remaining shares (90 Days)": "Mon, Mar 15, 2027"
         },
         "listingDay": null,
         "subscription": {
@@ -4347,7 +4310,7 @@
           "subscribe": 7,
           "mayApply": 0,
           "neutral": 0,
-          "avoid": 2
+          "avoid": 1
         },
         "lot": null
       },
@@ -4355,10 +4318,10 @@
     },
     "url": "https://ipowatch.in/oravel-stays-ipo-details/",
     "pageSlug": "oravel-stays",
-    "final": false
+    "final": true
   },
   "govindah-nutrition": {
-    "fetchedAt": "2026-12-17T00:18:11.715Z",
+    "fetchedAt": "2026-12-18T05:34:27.658Z",
     "slug": "govindah-nutrition",
     "data": {
       "facts": {
@@ -4572,46 +4535,13 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://ipowatch.in/govindah-nutrition-ipo-gmp/",
-      "points": [
-        {
-          "t": "2026-12-08T09:05:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-09T11:15:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-10T11:33:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-11T11:52:00.000Z",
-          "gmp": 9
-        },
-        {
-          "t": "2026-12-12T11:35:00.000Z",
-          "gmp": 18
-        },
-        {
-          "t": "2026-12-14T12:00:00.000Z",
-          "gmp": 33
-        },
-        {
-          "t": "2026-12-15T11:35:00.000Z",
-          "gmp": 30
-        },
-        {
-          "t": "2026-12-16T11:45:00.000Z",
-          "gmp": 1
-        }
-      ],
-      "final": false
+      "points": [],
+      "final": true
     },
     "cg": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://www.chittorgarh.com/ipo/govindah-nutrition-ipo/2744/",
       "data": {
         "facts": {},
@@ -4668,10 +4598,10 @@
     },
     "url": "https://ipowatch.in/govindah-nutrition-ipo-details/",
     "pageSlug": "govindah-nutrition",
-    "final": false
+    "final": true
   },
   "atomberg-technologies": {
-    "fetchedAt": "2026-12-17T00:18:11.715Z",
+    "fetchedAt": "2026-12-18T05:34:27.658Z",
     "slug": "atomberg-technologies",
     "data": {
       "facts": {
@@ -4871,58 +4801,21 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://ipowatch.in/atomberg-technologies-ipo-gmp/",
-      "points": [
-        {
-          "t": "2026-12-07T11:35:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-08T11:30:00.000Z",
-          "gmp": 0
-        },
-        {
-          "t": "2026-12-09T11:15:00.000Z",
-          "gmp": 26
-        },
-        {
-          "t": "2026-12-10T12:30:00.000Z",
-          "gmp": 42
-        },
-        {
-          "t": "2026-12-11T11:52:00.000Z",
-          "gmp": 41
-        },
-        {
-          "t": "2026-12-12T11:30:00.000Z",
-          "gmp": 45
-        },
-        {
-          "t": "2026-12-14T12:02:00.000Z",
-          "gmp": 62
-        },
-        {
-          "t": "2026-12-15T11:35:00.000Z",
-          "gmp": 53
-        },
-        {
-          "t": "2026-12-16T11:46:00.000Z",
-          "gmp": 56
-        }
-      ],
-      "final": false
+      "points": [],
+      "final": true
     },
     "cg": {
-      "fetchedAt": "2026-12-17T00:18:11.715Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
       "data": {
         "facts": {
           "Bid Date": "Thu, Dec 10, 2026",
           "Shares Offered": "4,69,61,517",
           "Anchor Portion (₹ Cr.)": "596.41",
-          "Anchor lock-in period end date for 50% shares (30 Days)": "Fri, Jan 15, 2027",
-          "Anchor lock-in period end date for remaining shares (90 Days)": "Tue, Mar 16, 2027"
+          "Anchor lock-in period end date for 50% shares (30 Days)": "Thu, Jan 14, 2027",
+          "Anchor lock-in period end date for remaining shares (90 Days)": "Mon, Mar 15, 2027"
         },
         "listingDay": null,
         "subscription": {
@@ -4969,7 +4862,7 @@
         "reviews": {
           "subscribe": 4,
           "mayApply": 0,
-          "neutral": 5,
+          "neutral": 4,
           "avoid": 0
         },
         "lot": null
@@ -4978,7 +4871,7 @@
     },
     "url": "https://ipowatch.in/atomberg-technologies-ipo-details/",
     "pageSlug": "atomberg-technologies",
-    "final": false
+    "final": true
   },
   "cloud-interiors": {
     "fetchedAt": "2026-12-17T22:13:29.306Z",
@@ -11971,6 +11864,12 @@
         "listingAt": "NSE",
         "subscriptionX": 1.9
       }
+    },
+    "gmpPage": {
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
+      "url": "https://ipowatch.in/vedant-poly-fabs-ipo-ipo-gmp/",
+      "points": [],
+      "final": true
     }
   },
   "maxwell-engineering-solutions": {
@@ -12666,7 +12565,7 @@
     }
   },
   "appl-containers": {
-    "fetchedAt": "2026-12-17T17:57:27.228Z",
+    "fetchedAt": "2026-12-18T05:34:27.658Z",
     "slug": "appl-containers",
     "url": "https://ipowatch.in/appl-containers-ipo-details/",
     "pageSlug": "appl-containers",
@@ -12892,13 +12791,13 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-17T17:57:27.228Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://ipowatch.in/appl-containers-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-17T17:57:27.228Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
       "data": {
         "facts": {
@@ -12911,11 +12810,11 @@
         "listingDay": null,
         "subscription": {
           "qib": 10.71,
-          "nii": 0.21,
-          "bnii": 0.17,
-          "snii": 0.29,
-          "retail": 0.31,
-          "total": 3.26
+          "nii": 0.36,
+          "bnii": 0.27,
+          "snii": 0.53,
+          "retail": 0.56,
+          "total": 3.42
         },
         "applications": [
           {
@@ -12961,7 +12860,7 @@
     }
   },
   "sillverton-industries": {
-    "fetchedAt": "2026-12-17T17:57:27.228Z",
+    "fetchedAt": "2026-12-18T05:34:27.658Z",
     "slug": "sillverton-industries",
     "url": "https://ipowatch.in/sillverton-industries-ipo-details/",
     "pageSlug": "sillverton-industries",
@@ -13211,13 +13110,13 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-17T17:57:27.228Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://ipowatch.in/sillverton-industries-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-17T17:57:27.228Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
       "data": {
         "facts": {
@@ -13230,11 +13129,11 @@
         "listingDay": null,
         "subscription": {
           "qib": 1.64,
-          "nii": 3.92,
-          "bnii": 4.53,
-          "snii": 2.69,
-          "retail": 1.93,
-          "total": 2.27
+          "nii": 5.08,
+          "bnii": 5.67,
+          "snii": 3.89,
+          "retail": 2.69,
+          "total": 2.9
         },
         "applications": [
           {
@@ -13544,7 +13443,7 @@
     }
   },
   "anjali-labtech": {
-    "fetchedAt": "2026-12-17T17:57:27.228Z",
+    "fetchedAt": "2026-12-18T05:34:27.658Z",
     "slug": "anjali-labtech",
     "url": "https://ipowatch.in/anjali-labtech-ipo-details/",
     "pageSlug": "anjali-labtech",
@@ -13566,22 +13465,42 @@
       "reservation": [
         {
           "category": "QIB",
-          "shares": null,
+          "shares": 10419322,
           "pct": 50
         },
         {
+          "category": "- Anchor",
+          "shares": 6122447,
+          "pct": 0
+        },
+        {
+          "category": "- QIB (Ex. Anchor)",
+          "shares": 4296875,
+          "pct": 0
+        },
+        {
           "category": "NII",
-          "shares": null,
+          "shares": 3222656,
           "pct": 15
         },
         {
+          "category": "- bNII > ₹10L",
+          "shares": 2040817,
+          "pct": 0
+        },
+        {
+          "category": "- sNII < ₹10L",
+          "shares": 1020408,
+          "pct": 0
+        },
+        {
           "category": "Retail",
-          "shares": null,
+          "shares": 7519531,
           "pct": 35
         },
         {
           "category": "Total",
-          "shares": null,
+          "shares": 21161509,
           "pct": 100
         }
       ],
@@ -13691,7 +13610,32 @@
           "incomeCr": null
         }
       ],
-      "anchors": null,
+      "anchors": {
+        "count": 31,
+        "totalCr": 310,
+        "top": [
+          {
+            "name": "SBI RESURGENT INDIA OPPORTUNITIES SCHEME",
+            "cr": 14
+          },
+          {
+            "name": "SBI CONSUMPTION OPPORTUNITIES FUND",
+            "cr": 8
+          },
+          {
+            "name": "SBI QUALITY FUND",
+            "cr": 8
+          },
+          {
+            "name": "MAGNUM HYBRID LONG SHORT FUND",
+            "cr": 8
+          },
+          {
+            "name": "SBI CHILDREN'S FUND - SAVINGS PLAN",
+            "cr": 2
+          }
+        ]
+      },
       "shareholding": {
         "prePromoterPct": 99.53,
         "postPromoterPct": 87.37
@@ -13716,23 +13660,25 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-17T17:57:27.228Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://ipowatch.in/anjali-labtech-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-17T17:57:27.228Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
       "data": {
-        "facts": {
-          "Investor Category": "Shares",
-          "QIB": "Not more than 50% of the Offe",
-          "Retail": "Not less than 35% of the Offer",
-          "NII": "Not less than 15% of the Offer"
-        },
+        "facts": {},
         "listingDay": null,
-        "subscription": null,
+        "subscription": {
+          "qib": 0,
+          "nii": 0.14,
+          "bnii": 0.14,
+          "snii": 0.14,
+          "retail": 0.04,
+          "total": 0.05
+        },
         "applications": [
           {
             "type": "Retail (Min)",
@@ -13777,7 +13723,7 @@
     }
   },
   "hotel-polo-towers": {
-    "fetchedAt": "2026-12-17T17:57:27.228Z",
+    "fetchedAt": "2026-12-18T05:34:27.658Z",
     "slug": "hotel-polo-towers",
     "url": "https://ipowatch.in/hotel-polo-towers-ipo-details/",
     "pageSlug": "hotel-polo-towers",
@@ -14035,13 +13981,13 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-17T17:57:27.228Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://ipowatch.in/hotel-polo-towers-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-17T17:57:27.228Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
       "data": {
         "facts": {
@@ -14055,10 +14001,10 @@
         "subscription": {
           "qib": 0,
           "nii": 0.16,
-          "bnii": 0.22,
+          "bnii": 0.23,
           "snii": 0.02,
-          "retail": 0.04,
-          "total": 0.05
+          "retail": 0.06,
+          "total": 0.06
         },
         "applications": [
           {
@@ -14104,7 +14050,7 @@
     }
   },
   "ndr-invit-trust-invit": {
-    "fetchedAt": "2026-12-17T10:01:44.887Z",
+    "fetchedAt": "2026-12-18T05:34:27.658Z",
     "slug": "ndr-invit-trust",
     "url": "https://ipowatch.in/ndr-invit-trust-ipo-details/",
     "pageSlug": "ndr-invit-trust",
@@ -14192,7 +14138,32 @@
           "incomeCr": null
         }
       ],
-      "anchors": null,
+      "anchors": {
+        "count": 20,
+        "totalCr": 337.5,
+        "top": [
+          {
+            "name": "HDFC MUTUAL FUND - HDFC AGGRESSIVE HYBRID FUND",
+            "cr": 22
+          },
+          {
+            "name": "KOTAK EQUITY SAVINGS FUND",
+            "cr": 65
+          },
+          {
+            "name": "WHITEOAK CAPITAL REIT & INVIT ALTERNATES FUND I",
+            "cr": 11
+          },
+          {
+            "name": "WHITEOAK CAPITAL EQUITY TRUST - WHITEOAK CAPITAL REIT & INVIT ALTERNATES FUND 2",
+            "cr": 29
+          },
+          {
+            "name": "DSP MULTI ASSET ALLOCATION FUND",
+            "cr": 37.5
+          }
+        ]
+      },
       "shareholding": {
         "prePromoterPct": 0,
         "postPromoterPct": 0
@@ -14217,7 +14188,7 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-17T10:01:44.887Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://ipowatch.in/ndr-invit-trust-ipo-gmp/",
       "points": [],
       "final": false
@@ -14266,7 +14237,7 @@
     }
   },
   "carlsberg-india": {
-    "fetchedAt": "2026-12-17T17:57:27.228Z",
+    "fetchedAt": "2026-12-18T05:34:27.658Z",
     "slug": "carlsberg-india",
     "url": "https://ipowatch.in/carlsberg-india-ipo-details/",
     "pageSlug": "carlsberg-india",
@@ -14508,13 +14479,13 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-17T17:57:27.228Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://ipowatch.in/carlsberg-india-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-17T17:57:27.228Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
       "data": {
         "facts": {
@@ -14527,11 +14498,11 @@
         "listingDay": null,
         "subscription": {
           "qib": 0.22,
-          "nii": 1.46,
-          "bnii": 1.24,
-          "snii": 1.91,
-          "retail": 0.86,
-          "total": 0.8
+          "nii": 2.26,
+          "bnii": 1.97,
+          "snii": 2.83,
+          "retail": 1.21,
+          "total": 1.15
         },
         "applications": [
           {
@@ -14577,7 +14548,7 @@
     }
   },
   "ujin-pharma": {
-    "fetchedAt": "2026-12-17T17:57:27.228Z",
+    "fetchedAt": "2026-12-18T05:34:27.658Z",
     "slug": "ujin-pharma",
     "url": "https://ipowatch.in/ujin-pharma-ipo-details/",
     "pageSlug": "ujin-pharma",
@@ -14815,13 +14786,13 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-17T17:57:27.228Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://ipowatch.in/ujin-pharma-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-17T17:57:27.228Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/",
       "data": {
         "facts": {
@@ -14834,11 +14805,11 @@
         "listingDay": null,
         "subscription": {
           "qib": 0.17,
-          "nii": 1.31,
-          "bnii": 1.87,
-          "snii": 0.2,
-          "retail": 0.2,
-          "total": 0.43
+          "nii": 1.43,
+          "bnii": 2.02,
+          "snii": 0.27,
+          "retail": 0.28,
+          "total": 0.49
         },
         "applications": [
           {
@@ -14884,7 +14855,7 @@
     }
   },
   "apar-advertisers": {
-    "fetchedAt": "2026-12-17T10:01:44.887Z",
+    "fetchedAt": "2026-12-18T05:34:27.658Z",
     "slug": "apar-advertisers",
     "url": "https://ipowatch.in/apar-advertisers-ipo-details/",
     "pageSlug": "apar-advertisers",
@@ -15072,7 +15043,32 @@
           "incomeCr": 153.03
         }
       ],
-      "anchors": null,
+      "anchors": {
+        "count": 5,
+        "totalCr": 5.34,
+        "top": [
+          {
+            "name": "Vikasa India EIF I Fund - Incube Global Opportunities",
+            "cr": 1.3
+          },
+          {
+            "name": "India Max Investment Fund Limited",
+            "cr": 1.01
+          },
+          {
+            "name": "TGISME Fund",
+            "cr": 1.01
+          },
+          {
+            "name": "VENUS INVESTMENTS VCC - VENUS STELLAR FUND",
+            "cr": 1.01
+          },
+          {
+            "name": "LRSD Capital Private Limited",
+            "cr": 1.01
+          }
+        ]
+      },
       "shareholding": {
         "prePromoterPct": 100,
         "postPromoterPct": 73.72
@@ -15097,13 +15093,13 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-17T10:01:44.887Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://ipowatch.in/apar-advertisers-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-17T17:57:27.228Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
       "data": {
         "facts": {
@@ -15114,7 +15110,14 @@
           "Anchor lock-in period end date for remaining shares (90 Days)": "Tue, Mar 23, 2027"
         },
         "listingDay": null,
-        "subscription": null,
+        "subscription": {
+          "qib": 0,
+          "nii": 0.04,
+          "bnii": 0,
+          "snii": 0.11,
+          "retail": 0.2,
+          "total": 0.11
+        },
         "applications": [
           {
             "type": "Individual investors (IND) (Min)",
@@ -15159,7 +15162,7 @@
     }
   },
   "harit-industries": {
-    "fetchedAt": "2026-12-17T17:57:27.228Z",
+    "fetchedAt": "2026-12-18T05:34:27.658Z",
     "slug": "harit-industries",
     "url": "https://ipowatch.in/harit-industries-ipo-details/",
     "pageSlug": "harit-industries",
@@ -15368,23 +15371,23 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-17T17:57:27.228Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://ipowatch.in/harit-industries-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-17T17:57:27.228Z",
+      "fetchedAt": "2026-12-18T05:34:27.658Z",
       "url": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
       "data": {
         "facts": {},
         "listingDay": null,
         "subscription": {
           "qib": 12.93,
-          "nii": 4.53,
-          "bnii": 6.6,
-          "snii": 0.41,
-          "retail": 0.09,
+          "nii": 4.47,
+          "bnii": 6.49,
+          "snii": 0.43,
+          "retail": 0.11,
           "total": 1.32
         },
         "applications": [
