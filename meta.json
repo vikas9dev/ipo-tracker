@@ -1,13 +1,13 @@
 {
-  "lastRun": "2026-12-18T05:34:27.658Z",
-  "lastOk": "2026-12-18T05:34:27.658Z",
+  "lastRun": "2026-12-18T08:21:07.447Z",
+  "lastOk": "2026-12-18T08:21:07.447Z",
   "ok": true,
   "errors": {},
   "archiveAt": "2026-12-17T17:57:27.228Z",
   "counts": {
     "ipos": 57,
-    "snapshots": 14,
-    "pagesFetched": 39,
+    "snapshots": 17,
+    "pagesFetched": 18,
     "pagesFailed": 0,
     "pagesPending": 0
   }

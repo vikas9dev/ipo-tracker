@@ -567,6 +567,13 @@
       "gmpPct": null,
       "sub": 1.44,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-18T08:21:07.447Z",
+      "gmp": 1,
+      "gmpPct": 1.23,
+      "sub": 1.44,
+      "iwGmp": null
     }
   ],
   "veritas-finance": [
@@ -1521,6 +1528,13 @@
       "gmpPct": null,
       "sub": 0.22,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-18T08:21:07.447Z",
+      "gmp": 1,
+      "gmpPct": 0.91,
+      "sub": 0.31,
+      "iwGmp": 1
     }
   ],
   "govindah-nutrition": [
@@ -1735,6 +1749,13 @@
       "gmpPct": null,
       "sub": 1.27,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-18T08:21:07.447Z",
+      "gmp": 24,
+      "gmpPct": 2.93,
+      "sub": 1.35,
+      "iwGmp": 26
     }
   ],
   "sillverton-industries": [
@@ -1835,6 +1856,13 @@
       "gmpPct": null,
       "sub": 2.16,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-18T08:21:07.447Z",
+      "gmp": 3,
+      "gmpPct": 4.17,
+      "sub": 3.09,
+      "iwGmp": 6
     }
   ],
   "hotel-polo-towers": [
@@ -1928,6 +1956,13 @@
       "gmpPct": null,
       "sub": 0.04,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-18T08:21:07.447Z",
+      "gmp": null,
+      "gmpPct": null,
+      "sub": 0.06,
+      "iwGmp": 0
     }
   ],
   "anjali-labtech": [
@@ -2007,6 +2042,13 @@
       "gmpPct": null,
       "sub": 0.36,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-18T08:21:07.447Z",
+      "gmp": 310,
+      "gmpPct": 57.51,
+      "sub": 1.15,
+      "iwGmp": 303
     }
   ],
   "ndr-invit-trust-invit": [
@@ -2072,6 +2114,13 @@
       "gmpPct": 0,
       "sub": null,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-18T08:21:07.447Z",
+      "gmp": null,
+      "gmpPct": null,
+      "sub": 0.02,
+      "iwGmp": 0
     }
   ],
   "alps-digital-devices": [
@@ -2165,6 +2214,13 @@
       "gmpPct": null,
       "sub": 21.92,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-18T08:21:07.447Z",
+      "gmp": 2,
+      "gmpPct": 1.69,
+      "sub": 21.92,
+      "iwGmp": 0
     }
   ],
   "dasra-healthcare": [
@@ -2258,6 +2314,13 @@
       "gmpPct": null,
       "sub": 2.12,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-18T08:21:07.447Z",
+      "gmp": 2,
+      "gmpPct": 1.03,
+      "sub": 2.12,
+      "iwGmp": 35
     }
   ],
   "meta-tech-ventures": [
@@ -2351,6 +2414,13 @@
       "gmpPct": null,
       "sub": 64.52,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-18T08:21:07.447Z",
+      "gmp": 8,
+      "gmpPct": 10.39,
+      "sub": 64.52,
+      "iwGmp": 8
     }
   ],
   "carlsberg-india": [
@@ -2437,6 +2507,13 @@
       "gmpPct": null,
       "sub": 0.81,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-18T08:21:07.447Z",
+      "gmp": 104,
+      "gmpPct": 24.47,
+      "sub": 1.22,
+      "iwGmp": 90
     }
   ],
   "ujin-pharma": [
@@ -2523,6 +2600,13 @@
       "gmpPct": null,
       "sub": 0.29,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-18T08:21:07.447Z",
+      "gmp": 5.5,
+      "gmpPct": 3.59,
+      "sub": 1.07,
+      "iwGmp": 5
     }
   ],
   "paptech-corp": [
@@ -2609,6 +2693,13 @@
       "gmpPct": null,
       "sub": 1.14,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-18T08:21:07.447Z",
+      "gmp": null,
+      "gmpPct": null,
+      "sub": 1.14,
+      "iwGmp": 0
     }
   ],
   "apar-advertisers": [
@@ -2653,6 +2744,13 @@
       "gmpPct": null,
       "sub": 0.01,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-18T08:21:07.447Z",
+      "gmp": null,
+      "gmpPct": null,
+      "sub": 0.95,
+      "iwGmp": 0
     }
   ],
   "harit-industries": [
@@ -2718,6 +2816,13 @@
       "gmpPct": null,
       "sub": 1.24,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-18T08:21:07.447Z",
+      "gmp": null,
+      "gmpPct": null,
+      "sub": 1.29,
+      "iwGmp": 0
     }
   ],
   "sagar-defence-engineering": [
@@ -2741,6 +2846,13 @@
       "gmpPct": 20.41,
       "sub": null,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-18T08:21:07.447Z",
+      "gmp": 22,
+      "gmpPct": 22.45,
+      "sub": null,
+      "iwGmp": 27
     }
   ],
   "transline-technologies": [
@@ -2787,6 +2899,13 @@
       "gmpPct": 0,
       "sub": null,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-18T08:21:07.447Z",
+      "gmp": 6.5,
+      "gmpPct": 4.58,
+      "sub": null,
+      "iwGmp": 0
     }
   ],
   "krishna-buildspace": [
