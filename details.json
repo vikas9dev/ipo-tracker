@@ -3570,7 +3570,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-18T19:49:53.135Z",
+      "fetchedAt": "2026-12-19T21:27:49.342Z",
       "url": "https://ipowatch.in/alps-digital-devices-ipo-gmp/",
       "points": [
         {
@@ -3605,7 +3605,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-18T19:49:53.135Z",
+      "fetchedAt": "2026-12-19T21:27:49.342Z",
       "url": "https://www.chittorgarh.com/ipo/alps-digital-devices-ipo/3362/",
       "data": {
         "facts": {
@@ -6518,7 +6518,7 @@
     "slug": "sobo-films",
     "url": "https://ipowatch.in/sobo-films-ipo-details/",
     "cg": {
-      "fetchedAt": "2026-12-18T19:49:53.135Z",
+      "fetchedAt": "2026-12-19T21:27:49.342Z",
       "url": "https://www.chittorgarh.com/ipo/sobo-films-holdings-ipo/2717/",
       "data": {
         "facts": {},
@@ -6558,7 +6558,7 @@
       },
       "final": false
     },
-    "fetchedAt": "2026-12-18T19:49:53.135Z",
+    "fetchedAt": "2026-12-19T21:27:49.342Z",
     "pageSlug": "sobo-films",
     "data": {
       "facts": {
@@ -6717,7 +6717,7 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-18T19:49:53.135Z",
+      "fetchedAt": "2026-12-19T21:27:49.342Z",
       "url": "https://ipowatch.in/sobo-films-ipo-gmp/",
       "points": [
         {
@@ -16622,7 +16622,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-18T19:49:53.135Z",
+      "fetchedAt": "2026-12-19T21:27:49.342Z",
       "url": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/",
       "data": {
         "facts": {},
@@ -17073,7 +17073,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-18T19:49:53.135Z",
+      "fetchedAt": "2026-12-19T21:27:49.342Z",
       "url": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/",
       "data": {
         "facts": {},
@@ -17123,7 +17123,7 @@
     }
   },
   "sagar-defence-engineering": {
-    "fetchedAt": "2026-12-18T19:49:53.135Z",
+    "fetchedAt": "2026-12-19T21:27:49.342Z",
     "slug": "sagar-defence-engineering",
     "url": "https://ipowatch.in/sagar-defence-engineering-ipo-details/",
     "pageSlug": "sagar-defence-engineering",
@@ -17140,7 +17140,8 @@
         "Sale Type": "Fresh Issue, Offer for sale",
         "Issue Type": "Book-Building IPO",
         "Listing Date": "30 Dec 2026",
-        "Listing At": "BSE & NSE"
+        "Listing At": "BSE & NSE",
+        "Employee Discount": "₹9.00 Per Share"
       },
       "reservation": [
         {
@@ -17334,7 +17335,7 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-18T19:49:53.135Z",
+      "fetchedAt": "2026-12-19T21:27:49.342Z",
       "url": "https://ipowatch.in/sagar-defence-engineering-ipo-gmp/",
       "points": [
         {
@@ -17349,7 +17350,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-18T19:49:53.135Z",
+      "fetchedAt": "2026-12-19T21:27:49.342Z",
       "url": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/",
       "data": {
         "facts": {
@@ -17393,7 +17394,7 @@
           }
         ],
         "reviews": {
-          "subscribe": 2,
+          "subscribe": 3,
           "mayApply": 0,
           "neutral": 0,
           "avoid": 0
@@ -17404,7 +17405,7 @@
     }
   },
   "transline-technologies": {
-    "fetchedAt": "2026-12-18T19:49:53.135Z",
+    "fetchedAt": "2026-12-19T21:27:49.342Z",
     "slug": "transline-technologies",
     "url": "https://ipowatch.in/transline-technologies-ipo-details/",
     "pageSlug": "transline-technologies",
@@ -17449,50 +17450,42 @@
       "applications": [],
       "financials": {
         "periods": [
-          "30 JUN 2026",
           "31 MAR 2026",
           "31 MAR 2025",
           "31 MAR 2024"
         ],
         "rows": {
           "Assets": [
-            435.45,
             548.11,
             397.47,
             219.5
           ],
           "Total Income": [
-            47.3,
             489.8,
             371.91,
             226.34
           ],
           "Profit After Tax": [
-            -2.27,
             70.28,
             48.33,
             35.47
           ],
           "EBITDA": [
-            2.34,
             109.23,
             79.37,
             52.27
           ],
           "NET Worth": [
-            246.84,
             249.09,
             178.56,
             83.7
           ],
           "Reserves and Surplus": [
-            228.91,
             231.15,
             160.63,
             67.49
           ],
           "Total Borrowing": [
-            113.72,
             110.71,
             86.08,
             41.43
@@ -17561,7 +17554,7 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-18T19:49:53.135Z",
+      "fetchedAt": "2026-12-19T21:27:49.342Z",
       "url": "https://ipowatch.in/transline-technologies-ipo-gmp/",
       "points": [
         {
@@ -17584,7 +17577,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-18T19:49:53.135Z",
+      "fetchedAt": "2026-12-19T21:27:49.342Z",
       "url": "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/",
       "data": {
         "facts": {
@@ -17608,7 +17601,7 @@
     }
   },
   "supreet-chemicals": {
-    "fetchedAt": "2026-12-18T19:49:53.135Z",
+    "fetchedAt": "2026-12-19T21:27:49.342Z",
     "slug": "supreet-chemicals",
     "url": "https://ipowatch.in/supreet-chemicals-ipo-details/",
     "pageSlug": "supreet-chemicals",
@@ -17826,7 +17819,7 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-18T19:49:53.135Z",
+      "fetchedAt": "2026-12-19T21:27:49.342Z",
       "url": "https://ipowatch.in/supreet-chemicals-ipo-gmp/",
       "points": [
         {
@@ -17841,7 +17834,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-18T19:49:53.135Z",
+      "fetchedAt": "2026-12-19T21:27:49.342Z",
       "url": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/",
       "data": {
         "facts": {
@@ -17896,7 +17889,7 @@
     }
   },
   "krishna-buildspace": {
-    "fetchedAt": "2026-12-18T19:49:53.135Z",
+    "fetchedAt": "2026-12-19T21:27:49.342Z",
     "slug": "krishna-buildspace",
     "url": "https://ipowatch.in/krishna-buildspace-ipo-details/",
     "pageSlug": "krishna-buildspace",
@@ -18091,7 +18084,7 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-18T19:49:53.135Z",
+      "fetchedAt": "2026-12-19T21:27:49.342Z",
       "url": "https://ipowatch.in/krishna-buildspace-ipo-gmp/",
       "points": [
         {
@@ -18106,7 +18099,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-18T19:49:53.135Z",
+      "fetchedAt": "2026-12-19T21:27:49.342Z",
       "url": "https://www.chittorgarh.com/ipo/krishna-buildspace-ipo/2839/",
       "data": {
         "facts": {
@@ -18335,7 +18328,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-18T19:49:53.135Z",
+      "fetchedAt": "2026-12-19T21:27:49.342Z",
       "url": "https://www.chittorgarh.com/ipo/maharaja-polyfab-ipo/3263/",
       "data": {
         "facts": {},
