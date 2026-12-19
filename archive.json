@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T19:49:53.135Z",
+  "fetchedAt": "2026-12-19T17:11:15.623Z",
   "rows": [
     {
       "name": "Transline Technologies IPO",
@@ -147,13 +147,13 @@
     },
     {
       "name": "Sillverton Industries IPO",
-      "fullName": "Sillverton Industries IPO CT",
+      "fullName": "Sillverton Industries IPO P",
       "cgUrl": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
       "cgSlug": "sillverton-industries",
       "segment": "mainboard",
       "open": "2026-12-16",
       "close": "2026-12-18",
-      "listing": null,
+      "listing": "2026-12-23",
       "priceLow": 68,
       "priceHigh": 72,
       "sizeCr": 425,
@@ -163,13 +163,13 @@
     },
     {
       "name": "Svatantra Microfin IPO",
-      "fullName": "Svatantra Microfin IPO CT",
+      "fullName": "Svatantra Microfin IPO P",
       "cgUrl": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
       "cgSlug": "svatantra-microfin",
       "segment": "mainboard",
       "open": "2026-12-16",
       "close": "2026-12-18",
-      "listing": null,
+      "listing": "2026-12-23",
       "priceLow": 104,
       "priceHigh": 110,
       "sizeCr": 2115,
@@ -179,7 +179,7 @@
     },
     {
       "name": "Oravel Stays",
-      "fullName": "Oravel Stays (OYO) IPO LT",
+      "fullName": "Oravel Stays (OYO) IPO",
       "cgUrl": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
       "cgSlug": "oyo",
       "segment": "mainboard",
@@ -195,7 +195,7 @@
     },
     {
       "name": "Atomberg Technologies IPO",
-      "fullName": "Atomberg Technologies IPO LT",
+      "fullName": "Atomberg Technologies IPO",
       "cgUrl": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
       "cgSlug": "atomberg-technologies",
       "segment": "mainboard",
@@ -947,7 +947,7 @@
     },
     {
       "name": "Govindah Nutrition IPO",
-      "fullName": "Govindah Nutrition IPO LT",
+      "fullName": "Govindah Nutrition IPO",
       "cgUrl": "https://www.chittorgarh.com/ipo/govindah-nutrition-ipo/2744/",
       "cgSlug": "govindah-nutrition",
       "segment": "sme",
