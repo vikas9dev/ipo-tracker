@@ -4497,7 +4497,7 @@
       "final": true
     },
     "cg": {
-      "fetchedAt": "2026-12-18T08:21:07.447Z",
+      "fetchedAt": "2026-12-19T00:39:16.676Z",
       "url": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
       "data": {
         "facts": {
@@ -4507,7 +4507,22 @@
           "Anchor lock-in period end date for 50% shares (30 Days)": "Thu, Jan 14, 2027",
           "Anchor lock-in period end date for remaining shares (90 Days)": "Mon, Mar 15, 2027"
         },
-        "listingDay": null,
+        "listingDay": {
+          "bse": {
+            "issue": 13,
+            "open": 13.5,
+            "low": 13.49,
+            "high": 16.19,
+            "close": 14.72
+          },
+          "nse": {
+            "issue": 13,
+            "open": 13.5,
+            "low": 13.5,
+            "high": 16.2,
+            "close": 14.68
+          }
+        },
         "subscription": {
           "qib": 1.71,
           "nii": 1.58,
@@ -4557,7 +4572,7 @@
         },
         "lot": null
       },
-      "final": false
+      "final": true
     },
     "url": "https://ipowatch.in/oravel-stays-ipo-details/",
     "pageSlug": "oravel-stays",
@@ -4821,11 +4836,19 @@
       "final": true
     },
     "cg": {
-      "fetchedAt": "2026-12-18T19:49:53.135Z",
+      "fetchedAt": "2026-12-19T00:39:16.676Z",
       "url": "https://www.chittorgarh.com/ipo/govindah-nutrition-ipo/2744/",
       "data": {
         "facts": {},
-        "listingDay": null,
+        "listingDay": {
+          "bse sme": {
+            "issue": 178,
+            "open": 142.4,
+            "low": 135.3,
+            "high": 142.4,
+            "close": 135.3
+          }
+        },
         "subscription": {
           "qib": 3.88,
           "nii": 2.12,
@@ -4874,7 +4897,7 @@
         },
         "lot": null
       },
-      "final": false
+      "final": true
     },
     "url": "https://ipowatch.in/govindah-nutrition-ipo-details/",
     "pageSlug": "govindah-nutrition",
@@ -10527,7 +10550,7 @@
       },
       "final": true
     },
-    "fetchedAt": "2026-12-17T22:13:29.306Z",
+    "fetchedAt": "2026-12-19T00:39:16.676Z",
     "error": "404 not found",
     "gmpPage": {
       "fetchedAt": "2026-12-17T22:13:29.306Z",
