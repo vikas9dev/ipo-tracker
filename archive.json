@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T19:23:51.814Z",
+  "fetchedAt": "2026-12-21T21:09:08.376Z",
   "rows": [
     {
       "name": "Transline Technologies IPO",
@@ -10,11 +10,11 @@
       "open": "2026-12-28",
       "close": "2026-12-30",
       "listing": null,
-      "priceLow": null,
-      "priceHigh": null,
-      "sizeCr": 0,
+      "priceLow": 252,
+      "priceHigh": 265,
+      "sizeCr": 429.07,
       "freshCr": null,
-      "ofsCr": null,
+      "ofsCr": 429.07,
       "listingAt": "BSE, NSE"
     },
     {
@@ -83,7 +83,7 @@
     },
     {
       "name": "Appl Containers IPO",
-      "fullName": "Appl Containers IPO O",
+      "fullName": "Appl Containers IPO CT",
       "cgUrl": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
       "cgSlug": "appl-containers",
       "segment": "mainboard",
@@ -99,7 +99,7 @@
     },
     {
       "name": "Hotel Polo Towers IPO",
-      "fullName": "Hotel Polo Towers IPO O",
+      "fullName": "Hotel Polo Towers IPO CT",
       "cgUrl": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
       "cgSlug": "hotel-polo-towers",
       "segment": "mainboard",
@@ -115,7 +115,7 @@
     },
     {
       "name": "Ujin Pharma IPO",
-      "fullName": "Ujin Pharma IPO O",
+      "fullName": "Ujin Pharma IPO CT",
       "cgUrl": "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/",
       "cgSlug": "ujin-pharma",
       "segment": "mainboard",
@@ -131,7 +131,7 @@
     },
     {
       "name": "Carlsberg India IPO",
-      "fullName": "Carlsberg India IPO O",
+      "fullName": "Carlsberg India IPO CT",
       "cgUrl": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
       "cgSlug": "carlsberg-india",
       "segment": "mainboard",
@@ -802,6 +802,22 @@
       "listingAt": "BSE, NSE"
     },
     {
+      "name": "Conceptia Technologies IPO",
+      "fullName": "Conceptia Technologies IPO",
+      "cgUrl": "https://www.chittorgarh.com/ipo/conceptia-technologies-ipo/3330/",
+      "cgSlug": "conceptia-technologies",
+      "segment": "sme",
+      "open": "2026-12-28",
+      "close": "2026-12-30",
+      "listing": null,
+      "priceLow": 77,
+      "priceHigh": 81,
+      "sizeCr": 20.01,
+      "freshCr": 20.01,
+      "ofsCr": null,
+      "listingAt": "NSE SME"
+    },
+    {
       "name": "Maharaja Polyfab IPO",
       "fullName": "Maharaja Polyfab IPO",
       "cgUrl": "https://www.chittorgarh.com/ipo/maharaja-polyfab-ipo/3263/",
@@ -819,7 +835,7 @@
     },
     {
       "name": "Neptune Holidays IPO",
-      "fullName": "Neptune Holidays IPO",
+      "fullName": "Neptune Holidays IPO O",
       "cgUrl": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/",
       "cgSlug": "neptune-holidays",
       "segment": "sme",
@@ -835,7 +851,7 @@
     },
     {
       "name": "Ecofuel Systems India IPO",
-      "fullName": "Ecofuel Systems India IPO",
+      "fullName": "Ecofuel Systems India IPO O",
       "cgUrl": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/",
       "cgSlug": "ecofuel-systems-india",
       "segment": "sme",
@@ -867,7 +883,7 @@
     },
     {
       "name": "Harit Industries IPO",
-      "fullName": "Harit Industries IPO O",
+      "fullName": "Harit Industries IPO CT",
       "cgUrl": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
       "cgSlug": "harit-industries",
       "segment": "sme",
@@ -1582,22 +1598,6 @@
       "priceHigh": 53,
       "sizeCr": 30.21,
       "freshCr": 30.21,
-      "ofsCr": null,
-      "listingAt": "BSE SME"
-    },
-    {
-      "name": "Pind Hospitality IPO",
-      "fullName": "Pind Hospitality IPO",
-      "cgUrl": "https://www.chittorgarh.com/ipo/pind-hospitality-ipo/2197/",
-      "cgSlug": "pind-hospitality",
-      "segment": "sme",
-      "open": "2026-09-28",
-      "close": "2026-09-30",
-      "listing": "2026-10-06",
-      "priceLow": 99,
-      "priceHigh": 99,
-      "sizeCr": 16.91,
-      "freshCr": 16.91,
       "ofsCr": null,
       "listingAt": "BSE SME"
     }
