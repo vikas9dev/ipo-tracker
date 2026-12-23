@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T19:26:10.157Z",
+  "fetchedAt": "2026-12-23T19:06:14.147Z",
   "rows": [
     {
       "name": "Transline Technologies IPO",
@@ -99,13 +99,13 @@
     },
     {
       "name": "Anjali Labtech IPO",
-      "fullName": "Anjali Labtech IPO CT",
+      "fullName": "Anjali Labtech IPO P",
       "cgUrl": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
       "cgSlug": "anjali-labtech",
       "segment": "mainboard",
       "open": "2026-12-18",
       "close": "2026-12-22",
-      "listing": null,
+      "listing": "2026-12-28",
       "priceLow": 512,
       "priceHigh": 539,
       "sizeCr": 1100,
@@ -179,14 +179,14 @@
     },
     {
       "name": "Sillverton Industries IPO",
-      "fullName": "Sillverton Industries IPO P",
+      "fullName": "Sillverton Industries IPO LT",
       "cgUrl": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
       "cgSlug": "sillverton-industries",
       "segment": "mainboard",
       "open": "2026-12-16",
       "close": "2026-12-18",
       "listing": "2026-12-23",
-      "priceLow": 68,
+      "priceLow": 72,
       "priceHigh": 72,
       "sizeCr": 425,
       "freshCr": 255.8,
@@ -195,18 +195,18 @@
     },
     {
       "name": "Svatantra Microfin IPO",
-      "fullName": "Svatantra Microfin IPO P",
+      "fullName": "Svatantra Microfin IPO LT",
       "cgUrl": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
       "cgSlug": "svatantra-microfin",
       "segment": "mainboard",
       "open": "2026-12-16",
       "close": "2026-12-18",
       "listing": "2026-12-23",
-      "priceLow": 104,
+      "priceLow": 110,
       "priceHigh": 110,
       "sizeCr": 2115,
-      "freshCr": 1365,
-      "ofsCr": 750,
+      "freshCr": 1365.39,
+      "ofsCr": 749.61,
       "listingAt": "BSE, NSE"
     },
     {
@@ -802,6 +802,22 @@
       "listingAt": "BSE, NSE"
     },
     {
+      "name": "Utazzo Services IPO",
+      "fullName": "Utazzo Services IPO",
+      "cgUrl": "https://www.chittorgarh.com/ipo/utazzo-services-ipo/3147/",
+      "cgSlug": "utazzo-services",
+      "segment": "sme",
+      "open": "2026-12-28",
+      "close": "2026-12-30",
+      "listing": null,
+      "priceLow": 63,
+      "priceHigh": 63,
+      "sizeCr": 16.61,
+      "freshCr": 16.61,
+      "ofsCr": null,
+      "listingAt": "BSE SME"
+    },
+    {
       "name": "Conceptia Technologies IPO",
       "fullName": "Conceptia Technologies IPO",
       "cgUrl": "https://www.chittorgarh.com/ipo/conceptia-technologies-ipo/3330/",
@@ -835,7 +851,7 @@
     },
     {
       "name": "Neptune Holidays IPO",
-      "fullName": "Neptune Holidays IPO O",
+      "fullName": "Neptune Holidays IPO CT",
       "cgUrl": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/",
       "cgSlug": "neptune-holidays",
       "segment": "sme",
@@ -851,7 +867,7 @@
     },
     {
       "name": "Ecofuel Systems India IPO",
-      "fullName": "Ecofuel Systems India IPO O",
+      "fullName": "Ecofuel Systems India IPO CT",
       "cgUrl": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/",
       "cgSlug": "ecofuel-systems-india",
       "segment": "sme",
@@ -867,13 +883,13 @@
     },
     {
       "name": "Apar Advertisers IPO",
-      "fullName": "Apar Advertisers IPO CT",
+      "fullName": "Apar Advertisers IPO P",
       "cgUrl": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
       "cgSlug": "apar-advertisers",
       "segment": "sme",
       "open": "2026-12-18",
       "close": "2026-12-22",
-      "listing": null,
+      "listing": "2026-12-28",
       "priceLow": 71,
       "priceHigh": 75,
       "sizeCr": 17.86,
@@ -899,7 +915,7 @@
     },
     {
       "name": "Dasra Healthcare IPO",
-      "fullName": "Dasra Healthcare IPO LT",
+      "fullName": "Dasra Healthcare IPO",
       "cgUrl": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/",
       "cgSlug": "dasra-healthcare",
       "segment": "sme",
@@ -915,7 +931,7 @@
     },
     {
       "name": "Meta Tech Ventures IPO",
-      "fullName": "Meta Tech Ventures IPO LT",
+      "fullName": "Meta Tech Ventures IPO",
       "cgUrl": "https://www.chittorgarh.com/ipo/meta-tech-ventures-ipo/3209/",
       "cgSlug": "meta-tech-ventures",
       "segment": "sme",
@@ -931,7 +947,7 @@
     },
     {
       "name": "Paptech Corp IPO",
-      "fullName": "Paptech Corp IPO LT",
+      "fullName": "Paptech Corp IPO",
       "cgUrl": "https://www.chittorgarh.com/ipo/paptech-corp-ipo/3250/",
       "cgSlug": "paptech-corp",
       "segment": "sme",
@@ -947,7 +963,7 @@
     },
     {
       "name": "Alps Digital Devices IPO",
-      "fullName": "Alps Digital Devices IPO LT",
+      "fullName": "Alps Digital Devices IPO",
       "cgUrl": "https://www.chittorgarh.com/ipo/alps-digital-devices-ipo/3362/",
       "cgSlug": "alps-digital-devices",
       "segment": "sme",
@@ -1582,22 +1598,6 @@
       "priceHigh": 118,
       "sizeCr": 32.26,
       "freshCr": 32.26,
-      "ofsCr": null,
-      "listingAt": "BSE SME"
-    },
-    {
-      "name": "Shree TNB Polymers IPO",
-      "fullName": "Shree TNB Polymers IPO",
-      "cgUrl": "https://www.chittorgarh.com/ipo/shree-tnb-polymers-ipo/3095/",
-      "cgSlug": "shree-tnb-polymers",
-      "segment": "sme",
-      "open": "2026-09-28",
-      "close": "2026-10-05",
-      "listing": "2026-10-08",
-      "priceLow": 53,
-      "priceHigh": 53,
-      "sizeCr": 30.21,
-      "freshCr": 30.21,
       "ofsCr": null,
       "listingAt": "BSE SME"
     }
