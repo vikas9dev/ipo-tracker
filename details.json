@@ -3244,13 +3244,13 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://ipowatch.in/svatantra-microfin-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
       "data": {
         "facts": {
@@ -3260,7 +3260,22 @@
           "Anchor lock-in period end date for 50% shares (30 Days)": "Wed, Jan 20, 2027",
           "Anchor lock-in period end date for remaining shares (90 Days)": "Sun, Mar 21, 2027"
         },
-        "listingDay": null,
+        "listingDay": {
+          "bse": {
+            "issue": 110,
+            "open": 112.1,
+            "low": 110.85,
+            "high": 114,
+            "close": 112.5
+          },
+          "nse": {
+            "issue": 110,
+            "open": 112,
+            "low": 111,
+            "high": 114,
+            "close": 112.45
+          }
+        },
         "subscription": {
           "qib": 5.36,
           "nii": 1.68,
@@ -3310,7 +3325,7 @@
         },
         "lot": null
       },
-      "final": false
+      "final": true
     },
     "url": "https://ipowatch.in/svatantra-microfin-ipo-details/",
     "pageSlug": "svatantra-microfin",
@@ -3537,7 +3552,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://ipowatch.in/alps-digital-devices-ipo-gmp/",
       "points": [],
       "final": false
@@ -3776,7 +3791,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://ipowatch.in/meta-tech-ventures-ipo-gmp/",
       "points": [],
       "final": false
@@ -4040,7 +4055,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://ipowatch.in/dasra-healthcare-ipo-gmp/",
       "points": [],
       "final": false
@@ -5394,7 +5409,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://ipowatch.in/cloud-interiors-ipo-ipo-gmp/",
       "points": [],
       "final": false
@@ -7937,7 +7952,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://ipowatch.in/travelstack-tech-ipo-ipo-gmp/",
       "points": [],
       "final": false
@@ -10315,7 +10330,7 @@
       },
       "final": true
     },
-    "fetchedAt": "2026-12-23T01:27:49.431Z",
+    "fetchedAt": "2026-12-24T01:33:03.885Z",
     "error": "404 not found",
     "gmpPage": {
       "fetchedAt": "2026-12-17T22:13:29.306Z",
@@ -13232,7 +13247,7 @@
     }
   },
   "appl-containers": {
-    "fetchedAt": "2026-12-22T19:26:10.157Z",
+    "fetchedAt": "2026-12-24T01:33:03.885Z",
     "slug": "appl-containers",
     "url": "https://ipowatch.in/appl-containers-ipo-details/",
     "pageSlug": "appl-containers",
@@ -13458,13 +13473,13 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-22T19:26:10.157Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://ipowatch.in/appl-containers-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-22T19:26:10.157Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
       "data": {
         "facts": {
@@ -13777,13 +13792,13 @@
     },
     "final": true,
     "gmpPage": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://ipowatch.in/sillverton-industries-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
       "data": {
         "facts": {
@@ -13793,7 +13808,22 @@
           "Anchor lock-in period end date for 50% shares (30 Days)": "Wed, Jan 20, 2027",
           "Anchor lock-in period end date for remaining shares (90 Days)": "Sun, Mar 21, 2027"
         },
-        "listingDay": null,
+        "listingDay": {
+          "bse": {
+            "issue": 72,
+            "open": 70.9,
+            "low": 69.65,
+            "high": 74.7,
+            "close": 73.33
+          },
+          "nse": {
+            "issue": 72,
+            "open": 71,
+            "low": 69.7,
+            "high": 74.7,
+            "close": 73.39
+          }
+        },
         "subscription": {
           "qib": 3.23,
           "nii": 16.75,
@@ -13842,7 +13872,7 @@
         },
         "lot": null
       },
-      "final": false
+      "final": true
     }
   },
   "paptech-corp": {
@@ -14047,7 +14077,7 @@
     },
     "final": true,
     "gmpPage": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://ipowatch.in/paptech-corp-ipo-gmp/",
       "points": [],
       "final": false
@@ -14405,7 +14435,7 @@
     }
   },
   "hotel-polo-towers": {
-    "fetchedAt": "2026-12-22T19:26:10.157Z",
+    "fetchedAt": "2026-12-24T01:33:03.885Z",
     "slug": "hotel-polo-towers",
     "url": "https://ipowatch.in/hotel-polo-towers-ipo-details/",
     "pageSlug": "hotel-polo-towers",
@@ -14663,13 +14693,13 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-22T19:26:10.157Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://ipowatch.in/hotel-polo-towers-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-22T19:26:10.157Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
       "data": {
         "facts": {
@@ -14929,7 +14959,7 @@
     }
   },
   "carlsberg-india": {
-    "fetchedAt": "2026-12-22T19:26:10.157Z",
+    "fetchedAt": "2026-12-24T01:33:03.885Z",
     "slug": "carlsberg-india",
     "url": "https://ipowatch.in/carlsberg-india-ipo-details/",
     "pageSlug": "carlsberg-india",
@@ -15171,13 +15201,13 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-22T19:26:10.157Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://ipowatch.in/carlsberg-india-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-22T19:26:10.157Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
       "data": {
         "facts": {
@@ -15240,7 +15270,7 @@
     }
   },
   "ujin-pharma": {
-    "fetchedAt": "2026-12-22T19:26:10.157Z",
+    "fetchedAt": "2026-12-24T01:33:03.885Z",
     "slug": "ujin-pharma",
     "url": "https://ipowatch.in/ujin-pharma-ipo-details/",
     "pageSlug": "ujin-pharma",
@@ -15478,13 +15508,13 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-22T19:26:10.157Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://ipowatch.in/ujin-pharma-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-22T19:26:10.157Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/",
       "data": {
         "facts": {
@@ -15855,7 +15885,7 @@
     }
   },
   "harit-industries": {
-    "fetchedAt": "2026-12-22T19:26:10.157Z",
+    "fetchedAt": "2026-12-24T01:33:03.885Z",
     "slug": "harit-industries",
     "url": "https://ipowatch.in/harit-industries-ipo-details/",
     "pageSlug": "harit-industries",
@@ -16064,13 +16094,13 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-22T19:26:10.157Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://ipowatch.in/harit-industries-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-22T19:26:10.157Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
       "data": {
         "facts": {},
@@ -16644,7 +16674,7 @@
     }
   },
   "sagar-defence-engineering": {
-    "fetchedAt": "2026-12-23T19:06:14.147Z",
+    "fetchedAt": "2026-12-24T01:33:03.885Z",
     "slug": "sagar-defence-engineering",
     "url": "https://ipowatch.in/sagar-defence-engineering-ipo-details/",
     "pageSlug": "sagar-defence-engineering",
@@ -16907,13 +16937,13 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://ipowatch.in/sagar-defence-engineering-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/",
       "data": {
         "facts": {
@@ -17226,7 +17256,7 @@
     }
   },
   "supreet-chemicals": {
-    "fetchedAt": "2026-12-23T19:06:14.147Z",
+    "fetchedAt": "2026-12-24T01:33:03.885Z",
     "slug": "supreet-chemicals",
     "url": "https://ipowatch.in/supreet-chemicals-ipo-details/",
     "pageSlug": "supreet-chemicals",
@@ -17490,13 +17520,13 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://ipowatch.in/supreet-chemicals-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/",
       "data": {
         "facts": {
@@ -17559,7 +17589,7 @@
     }
   },
   "krishna-buildspace": {
-    "fetchedAt": "2026-12-23T19:06:14.147Z",
+    "fetchedAt": "2026-12-24T01:33:03.885Z",
     "slug": "krishna-buildspace",
     "url": "https://ipowatch.in/krishna-buildspace-ipo-details/",
     "pageSlug": "krishna-buildspace",
@@ -17796,13 +17826,13 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://ipowatch.in/krishna-buildspace-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://www.chittorgarh.com/ipo/krishna-buildspace-ipo/2839/",
       "data": {
         "facts": {
@@ -17865,7 +17895,7 @@
     }
   },
   "maharaja-polyfab": {
-    "fetchedAt": "2026-12-23T19:06:14.147Z",
+    "fetchedAt": "2026-12-24T01:33:03.885Z",
     "slug": "maharaja-polyfab",
     "url": "https://ipowatch.in/maharaja-polyfab-ipo-details/",
     "pageSlug": "maharaja-polyfab",
@@ -18042,13 +18072,13 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://ipowatch.in/maharaja-polyfab-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://www.chittorgarh.com/ipo/maharaja-polyfab-ipo/3263/",
       "data": {
         "facts": {},
@@ -18090,7 +18120,7 @@
     }
   },
   "conceptia-technologies": {
-    "fetchedAt": "2026-12-22T19:26:10.157Z",
+    "fetchedAt": "2026-12-24T01:33:03.885Z",
     "slug": "conceptia-technologies",
     "url": "https://ipowatch.in/conceptia-technologies-ipo-details/",
     "pageSlug": "conceptia-technologies",
@@ -18269,13 +18299,13 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-22T19:26:10.157Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://ipowatch.in/conceptia-technologies-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-23T01:27:49.431Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://www.chittorgarh.com/ipo/conceptia-technologies-ipo/3330/",
       "data": {
         "facts": {},
@@ -18526,7 +18556,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-22T19:26:10.157Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://www.chittorgarh.com/ipo/oswal-cables-ipo/2677/",
       "data": {
         "facts": {
@@ -18774,7 +18804,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-22T19:26:10.157Z",
+      "fetchedAt": "2026-12-24T01:33:03.885Z",
       "url": "https://www.chittorgarh.com/ipo/shriram-food-industry-ipo/2613/",
       "data": {
         "facts": {
