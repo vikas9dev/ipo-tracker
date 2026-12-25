@@ -3244,7 +3244,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-24T18:54:26.568Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://ipowatch.in/svatantra-microfin-ipo-gmp/",
       "points": [],
       "final": false
@@ -3552,7 +3552,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-24T18:54:26.568Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://ipowatch.in/alps-digital-devices-ipo-gmp/",
       "points": [],
       "final": false
@@ -3791,7 +3791,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-24T18:54:26.568Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://ipowatch.in/meta-tech-ventures-ipo-gmp/",
       "points": [],
       "final": false
@@ -4055,7 +4055,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-24T18:54:26.568Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://ipowatch.in/dasra-healthcare-ipo-gmp/",
       "points": [],
       "final": false
@@ -5409,7 +5409,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-24T18:54:26.568Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://ipowatch.in/cloud-interiors-ipo-ipo-gmp/",
       "points": [],
       "final": false
@@ -7952,7 +7952,7 @@
       }
     },
     "gmpPage": {
-      "fetchedAt": "2026-12-24T18:54:26.568Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://ipowatch.in/travelstack-tech-ipo-ipo-gmp/",
       "points": [],
       "final": false
@@ -13473,13 +13473,13 @@
     },
     "final": true,
     "gmpPage": {
-      "fetchedAt": "2026-12-24T18:54:26.568Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://ipowatch.in/appl-containers-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-24T18:54:26.568Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
       "data": {
         "facts": {
@@ -13489,7 +13489,22 @@
           "Anchor lock-in period end date for 50% shares (30 Days)": "Wed, Jan 20, 2027",
           "Anchor lock-in period end date for remaining shares (90 Days)": "Sun, Mar 21, 2027"
         },
-        "listingDay": null,
+        "listingDay": {
+          "bse": {
+            "issue": 819,
+            "open": 865,
+            "low": 836.15,
+            "high": 1009,
+            "close": 970.8
+          },
+          "nse": {
+            "issue": 819,
+            "open": 850,
+            "low": 836.65,
+            "high": 1008,
+            "close": 974
+          }
+        },
         "subscription": {
           "qib": 12.43,
           "nii": 11.86,
@@ -13538,7 +13553,7 @@
         },
         "lot": null
       },
-      "final": false
+      "final": true
     }
   },
   "sillverton-industries": {
@@ -13792,7 +13807,7 @@
     },
     "final": true,
     "gmpPage": {
-      "fetchedAt": "2026-12-24T18:54:26.568Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://ipowatch.in/sillverton-industries-ipo-gmp/",
       "points": [],
       "final": false
@@ -14077,7 +14092,7 @@
     },
     "final": true,
     "gmpPage": {
-      "fetchedAt": "2026-12-24T18:54:26.568Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://ipowatch.in/paptech-corp-ipo-gmp/",
       "points": [],
       "final": false
@@ -14148,7 +14163,7 @@
     }
   },
   "anjali-labtech": {
-    "fetchedAt": "2026-12-23T19:06:14.147Z",
+    "fetchedAt": "2026-12-25T01:25:56.738Z",
     "slug": "anjali-labtech",
     "url": "https://ipowatch.in/anjali-labtech-ipo-details/",
     "pageSlug": "anjali-labtech",
@@ -14366,13 +14381,13 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://ipowatch.in/anjali-labtech-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
       "data": {
         "facts": {
@@ -14693,13 +14708,13 @@
     },
     "final": true,
     "gmpPage": {
-      "fetchedAt": "2026-12-24T18:54:26.568Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://ipowatch.in/hotel-polo-towers-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-24T18:54:26.568Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
       "data": {
         "facts": {
@@ -14709,7 +14724,22 @@
           "Anchor lock-in period end date for 50% shares (30 Days)": "Wed, Jan 20, 2027",
           "Anchor lock-in period end date for remaining shares (90 Days)": "Sun, Mar 21, 2027"
         },
-        "listingDay": null,
+        "listingDay": {
+          "bse": {
+            "issue": 268,
+            "open": 241,
+            "low": 238.45,
+            "high": 265.1,
+            "close": 242.15
+          },
+          "nse": {
+            "issue": 268,
+            "open": 240,
+            "low": 238.2,
+            "high": 264,
+            "close": 242
+          }
+        },
         "subscription": {
           "qib": 2.14,
           "nii": 1.53,
@@ -14758,11 +14788,11 @@
         },
         "lot": null
       },
-      "final": false
+      "final": true
     }
   },
   "ndr-invit-trust-invit": {
-    "fetchedAt": "2026-12-23T19:06:14.147Z",
+    "fetchedAt": "2026-12-25T01:25:56.738Z",
     "slug": "ndr-invit-trust",
     "url": "https://ipowatch.in/ndr-invit-trust-ipo-details/",
     "pageSlug": "ndr-invit-trust",
@@ -14910,7 +14940,7 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://ipowatch.in/ndr-invit-trust-ipo-gmp/",
       "points": [],
       "final": false
@@ -15201,13 +15231,13 @@
     },
     "final": true,
     "gmpPage": {
-      "fetchedAt": "2026-12-24T18:54:26.568Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://ipowatch.in/carlsberg-india-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-24T18:54:26.568Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
       "data": {
         "facts": {
@@ -15217,7 +15247,22 @@
           "Anchor lock-in period end date for 50% shares (30 Days)": "Wed, Jan 20, 2027",
           "Anchor lock-in period end date for remaining shares (90 Days)": "Sun, Mar 21, 2027"
         },
-        "listingDay": null,
+        "listingDay": {
+          "bse": {
+            "issue": 425,
+            "open": 510,
+            "low": 495,
+            "high": 525,
+            "close": 503.8
+          },
+          "nse": {
+            "issue": 425,
+            "open": 509,
+            "low": 495.05,
+            "high": 526,
+            "close": 503.8
+          }
+        },
         "subscription": {
           "qib": 178,
           "nii": 46.57,
@@ -15266,7 +15311,7 @@
         },
         "lot": null
       },
-      "final": false
+      "final": true
     }
   },
   "ujin-pharma": {
@@ -15508,13 +15553,13 @@
     },
     "final": true,
     "gmpPage": {
-      "fetchedAt": "2026-12-24T18:54:26.568Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://ipowatch.in/ujin-pharma-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-24T18:54:26.568Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/",
       "data": {
         "facts": {
@@ -15524,7 +15569,22 @@
           "Anchor lock-in period end date for 50% shares (30 Days)": "Wed, Jan 20, 2027",
           "Anchor lock-in period end date for remaining shares (90 Days)": "Sun, Mar 21, 2027"
         },
-        "listingDay": null,
+        "listingDay": {
+          "bse": {
+            "issue": 153,
+            "open": 165.05,
+            "low": 161.3,
+            "high": 175,
+            "close": 166.45
+          },
+          "nse": {
+            "issue": 153,
+            "open": 166,
+            "low": 161.25,
+            "high": 175,
+            "close": 166.86
+          }
+        },
         "subscription": {
           "qib": 14.38,
           "nii": 16.35,
@@ -15573,11 +15633,11 @@
         },
         "lot": null
       },
-      "final": false
+      "final": true
     }
   },
   "apar-advertisers": {
-    "fetchedAt": "2026-12-23T19:06:14.147Z",
+    "fetchedAt": "2026-12-25T01:25:56.738Z",
     "slug": "apar-advertisers",
     "url": "https://ipowatch.in/apar-advertisers-ipo-details/",
     "pageSlug": "apar-advertisers",
@@ -15816,13 +15876,13 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://ipowatch.in/apar-advertisers-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
       "data": {
         "facts": {
@@ -16094,17 +16154,25 @@
     },
     "final": true,
     "gmpPage": {
-      "fetchedAt": "2026-12-24T18:54:26.568Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://ipowatch.in/harit-industries-ipo-gmp/",
       "points": [],
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-24T18:54:26.568Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
       "data": {
         "facts": {},
-        "listingDay": null,
+        "listingDay": {
+          "nse sme": {
+            "issue": 120,
+            "open": 114,
+            "low": 108.3,
+            "high": 114,
+            "close": 109.5
+          }
+        },
         "subscription": {
           "qib": 61.44,
           "nii": 13.07,
@@ -16153,7 +16221,7 @@
         },
         "lot": null
       },
-      "final": false
+      "final": true
     }
   },
   "neptune-holidays": {
@@ -18355,7 +18423,7 @@
     }
   },
   "oswal-cables": {
-    "fetchedAt": "2026-12-23T19:06:14.147Z",
+    "fetchedAt": "2026-12-25T01:25:56.738Z",
     "slug": "oswal-cables",
     "url": "https://ipowatch.in/oswal-cables-ipo-details/",
     "pageSlug": "oswal-cables",
@@ -18550,7 +18618,7 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://ipowatch.in/oswal-cables-ipo-gmp/",
       "points": [],
       "final": false
@@ -18611,7 +18679,7 @@
     }
   },
   "shriram-food-industry": {
-    "fetchedAt": "2026-12-23T19:06:14.147Z",
+    "fetchedAt": "2026-12-25T01:25:56.738Z",
     "slug": "shriram-food-industry",
     "url": "https://ipowatch.in/shriram-food-industry-ipo-details/",
     "pageSlug": "shriram-food-industry",
@@ -18798,7 +18866,7 @@
     },
     "final": false,
     "gmpPage": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://ipowatch.in/shriram-food-industry-ipo-gmp/",
       "points": [],
       "final": false
@@ -19030,7 +19098,7 @@
       "final": false
     },
     "cg": {
-      "fetchedAt": "2026-12-23T19:06:14.147Z",
+      "fetchedAt": "2026-12-25T01:25:56.738Z",
       "url": "https://www.chittorgarh.com/ipo/utazzo-services-ipo/3147/",
       "data": {
         "facts": {},

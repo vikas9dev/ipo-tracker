@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T18:54:26.568Z",
+  "fetchedAt": "2026-12-25T01:25:56.738Z",
   "archiveFrom": "2026-11-01",
   "ipos": [
     {
@@ -29,7 +29,7 @@
       "rating": 5,
       "sub": null,
       "anchor": true,
-      "updated": "24-Dec 23:02",
+      "updated": "24-Dec 23:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -74,7 +74,7 @@
       "rating": 2,
       "sub": null,
       "anchor": true,
-      "updated": "24-Dec 23:02",
+      "updated": "24-Dec 23:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -119,7 +119,7 @@
       "rating": 2,
       "sub": null,
       "anchor": true,
-      "updated": "24-Dec 23:02",
+      "updated": "24-Dec 23:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -164,7 +164,7 @@
       "rating": null,
       "sub": null,
       "anchor": false,
-      "updated": "24-Dec 22:56",
+      "updated": "24-Dec 23:34",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -254,7 +254,7 @@
       "rating": 1,
       "sub": 45.24,
       "anchor": true,
-      "updated": "24-Dec 23:02",
+      "updated": "24-Dec 23:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -307,7 +307,7 @@
       "rating": null,
       "sub": 1.32,
       "anchor": false,
-      "updated": "24-Dec 22:54",
+      "updated": "24-Dec 23:33",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -357,7 +357,7 @@
       "rating": 1,
       "sub": 6.52,
       "anchor": true,
-      "updated": "24-Dec 23:02",
+      "updated": "24-Dec 23:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -410,7 +410,7 @@
       "rating": 1,
       "sub": 1.84,
       "anchor": true,
-      "updated": "24-Dec 23:02",
+      "updated": "24-Dec 23:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -464,7 +464,7 @@
       "rating": 3,
       "sub": 3.89,
       "anchor": false,
-      "updated": "24-Dec 23:02",
+      "updated": "24-Dec 23:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -517,7 +517,7 @@
       "rating": null,
       "sub": 1.12,
       "anchor": false,
-      "updated": "24-Dec 23:00",
+      "updated": "24-Dec 23:33",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -570,7 +570,7 @@
       "rating": null,
       "sub": 10.08,
       "anchor": true,
-      "updated": "24-Dec 23:02",
+      "updated": "24-Dec 23:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -623,7 +623,7 @@
       "rating": null,
       "sub": 0.01,
       "anchor": true,
-      "updated": "24-Dec 22:58",
+      "updated": "24-Dec 23:28",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -668,7 +668,7 @@
       "rating": 5,
       "sub": 108.72,
       "anchor": true,
-      "updated": "24-Dec 23:02",
+      "updated": "24-Dec 23:37",
       "listingPrice": null,
       "listingGainPct": null,
       "source": "investorgain",
@@ -795,7 +795,9 @@
         "mayApply": 0,
         "neutral": 0,
         "avoid": 1
-      }
+      },
+      "listingClose": 974,
+      "listingCloseGainPct": 18.93
     },
     {
       "id": "hotel-polo-towers",
@@ -848,7 +850,9 @@
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "listingClose": 242,
+      "listingCloseGainPct": -9.7
     },
     {
       "id": "carlsberg-india",
@@ -901,7 +905,9 @@
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "listingClose": 503.8,
+      "listingCloseGainPct": 18.54
     },
     {
       "id": "harit-industries",
@@ -1007,7 +1013,9 @@
         "mayApply": 0,
         "neutral": 0,
         "avoid": 0
-      }
+      },
+      "listingClose": 166.86,
+      "listingCloseGainPct": 9.06
     },
     {
       "id": "svatantra-microfin",
