@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T18:54:26.568Z",
+  "fetchedAt": "2026-12-25T18:48:38.995Z",
   "rows": [
     {
       "name": "Transline Technologies IPO",
@@ -51,13 +51,13 @@
     },
     {
       "name": "Supreet Chemicals IPO",
-      "fullName": "Supreet Chemicals IPO CT",
+      "fullName": "Supreet Chemicals IPO P",
       "cgUrl": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/",
       "cgSlug": "supreet-chemicals",
       "segment": "mainboard",
       "open": "2026-12-22",
       "close": "2026-12-24",
-      "listing": null,
+      "listing": "2026-12-30",
       "priceLow": 134,
       "priceHigh": 142,
       "sizeCr": 400,
@@ -67,13 +67,13 @@
     },
     {
       "name": "Krishna Buildspace IPO",
-      "fullName": "Krishna Buildspace IPO CT",
+      "fullName": "Krishna Buildspace IPO P",
       "cgUrl": "https://www.chittorgarh.com/ipo/krishna-buildspace-ipo/2839/",
       "cgSlug": "krishna-buildspace",
       "segment": "mainboard",
       "open": "2026-12-22",
       "close": "2026-12-24",
-      "listing": null,
+      "listing": "2026-12-30",
       "priceLow": 129,
       "priceHigh": 136,
       "sizeCr": 134.64,
@@ -83,13 +83,13 @@
     },
     {
       "name": "Sagar Defence Engineering IPO",
-      "fullName": "Sagar Defence Engineering IPO CT",
+      "fullName": "Sagar Defence Engineering IPO P",
       "cgUrl": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/",
       "cgSlug": "sagar-defence-engineering",
       "segment": "mainboard",
       "open": "2026-12-22",
       "close": "2026-12-24",
-      "listing": null,
+      "listing": "2026-12-30",
       "priceLow": 93,
       "priceHigh": 98,
       "sizeCr": 3409.29,
@@ -115,7 +115,7 @@
     },
     {
       "name": "Appl Containers IPO",
-      "fullName": "Appl Containers IPO LT",
+      "fullName": "Appl Containers IPO",
       "cgUrl": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
       "cgSlug": "appl-containers",
       "segment": "mainboard",
@@ -131,7 +131,7 @@
     },
     {
       "name": "Hotel Polo Towers IPO",
-      "fullName": "Hotel Polo Towers IPO LT",
+      "fullName": "Hotel Polo Towers IPO",
       "cgUrl": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
       "cgSlug": "hotel-polo-towers",
       "segment": "mainboard",
@@ -147,7 +147,7 @@
     },
     {
       "name": "Ujin Pharma IPO",
-      "fullName": "Ujin Pharma IPO LT",
+      "fullName": "Ujin Pharma IPO",
       "cgUrl": "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/",
       "cgSlug": "ujin-pharma",
       "segment": "mainboard",
@@ -163,7 +163,7 @@
     },
     {
       "name": "Carlsberg India IPO",
-      "fullName": "Carlsberg India IPO LT",
+      "fullName": "Carlsberg India IPO",
       "cgUrl": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
       "cgSlug": "carlsberg-india",
       "segment": "mainboard",
@@ -802,22 +802,6 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Utazzo Services IPO",
-      "fullName": "Utazzo Services IPO",
-      "cgUrl": "https://www.chittorgarh.com/ipo/utazzo-services-ipo/3147/",
-      "cgSlug": "utazzo-services",
-      "segment": "sme",
-      "open": "2026-12-28",
-      "close": "2026-12-30",
-      "listing": null,
-      "priceLow": 63,
-      "priceHigh": 63,
-      "sizeCr": 16.61,
-      "freshCr": 16.61,
-      "ofsCr": null,
-      "listingAt": "BSE SME"
-    },
-    {
       "name": "Conceptia Technologies IPO",
       "fullName": "Conceptia Technologies IPO",
       "cgUrl": "https://www.chittorgarh.com/ipo/conceptia-technologies-ipo/3330/",
@@ -835,13 +819,13 @@
     },
     {
       "name": "Maharaja Polyfab IPO",
-      "fullName": "Maharaja Polyfab IPO CT",
+      "fullName": "Maharaja Polyfab IPO P",
       "cgUrl": "https://www.chittorgarh.com/ipo/maharaja-polyfab-ipo/3263/",
       "cgSlug": "maharaja-polyfab",
       "segment": "sme",
       "open": "2026-12-22",
       "close": "2026-12-24",
-      "listing": null,
+      "listing": "2026-12-30",
       "priceLow": 84,
       "priceHigh": 84,
       "sizeCr": 42.9,
@@ -899,7 +883,7 @@
     },
     {
       "name": "Harit Industries IPO",
-      "fullName": "Harit Industries IPO LT",
+      "fullName": "Harit Industries IPO",
       "cgUrl": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
       "cgSlug": "harit-industries",
       "segment": "sme",
@@ -1598,6 +1582,22 @@
       "priceHigh": 118,
       "sizeCr": 32.26,
       "freshCr": 32.26,
+      "ofsCr": null,
+      "listingAt": "BSE SME"
+    },
+    {
+      "name": "Shree TNB Polymers IPO",
+      "fullName": "Shree TNB Polymers IPO",
+      "cgUrl": "https://www.chittorgarh.com/ipo/shree-tnb-polymers-ipo/3095/",
+      "cgSlug": "shree-tnb-polymers",
+      "segment": "sme",
+      "open": "2026-09-28",
+      "close": "2026-10-05",
+      "listing": "2026-10-08",
+      "priceLow": 53,
+      "priceHigh": 53,
+      "sizeCr": 30.21,
+      "freshCr": 30.21,
       "ofsCr": null,
       "listingAt": "BSE SME"
     }
