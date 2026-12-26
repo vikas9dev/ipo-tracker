@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T18:48:38.995Z",
+  "fetchedAt": "2026-12-26T17:44:25.943Z",
   "rows": [
     {
       "name": "Transline Technologies IPO",
@@ -106,7 +106,7 @@
       "open": "2026-12-18",
       "close": "2026-12-22",
       "listing": "2026-12-28",
-      "priceLow": 512,
+      "priceLow": 539,
       "priceHigh": 539,
       "sizeCr": 1100,
       "freshCr": 925,
@@ -874,7 +874,7 @@
       "open": "2026-12-18",
       "close": "2026-12-22",
       "listing": "2026-12-28",
-      "priceLow": 71,
+      "priceLow": 75,
       "priceHigh": 75,
       "sizeCr": 17.86,
       "freshCr": 17.86,
