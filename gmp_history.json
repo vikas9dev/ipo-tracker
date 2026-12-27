@@ -770,6 +770,13 @@
       "gmpPct": 1.23,
       "sub": 1.44,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-27T05:57:29.906Z",
+      "gmp": 1,
+      "gmpPct": 1.23,
+      "sub": 1.44,
+      "iwGmp": null
     }
   ],
   "veritas-finance": [
@@ -2931,6 +2938,13 @@
       "gmpPct": 47.31,
       "sub": 108.72,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-27T05:57:29.906Z",
+      "gmp": 255,
+      "gmpPct": 47.31,
+      "sub": 108.72,
+      "iwGmp": null
     }
   ],
   "ndr-invit-trust-invit": [
@@ -3195,6 +3209,13 @@
     },
     {
       "t": "2026-12-26T21:59:54.572Z",
+      "gmp": null,
+      "gmpPct": null,
+      "sub": 0.01,
+      "iwGmp": null
+    },
+    {
+      "t": "2026-12-27T05:57:29.906Z",
       "gmp": null,
       "gmpPct": null,
       "sub": 0.01,
@@ -4655,6 +4676,13 @@
       "gmpPct": 0,
       "sub": 10.08,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-27T05:57:29.906Z",
+      "gmp": 0,
+      "gmpPct": 0,
+      "sub": 10.08,
+      "iwGmp": null
     }
   ],
   "harit-industries": [
@@ -5086,6 +5114,13 @@
       "gmpPct": 0,
       "sub": 1.84,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-27T05:57:29.906Z",
+      "gmp": 0,
+      "gmpPct": 0,
+      "sub": 1.84,
+      "iwGmp": null
     }
   ],
   "transline-technologies": [
@@ -5233,6 +5268,13 @@
       "t": "2026-12-26T21:59:54.572Z",
       "gmp": 11,
       "gmpPct": 4.15,
+      "sub": null,
+      "iwGmp": null
+    },
+    {
+      "t": "2026-12-27T05:57:29.906Z",
+      "gmp": 10.5,
+      "gmpPct": 3.96,
       "sub": null,
       "iwGmp": null
     }
@@ -5461,6 +5503,13 @@
       "gmpPct": 7.39,
       "sub": 45.24,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-27T05:57:29.906Z",
+      "gmp": 10.5,
+      "gmpPct": 7.39,
+      "sub": 45.24,
+      "iwGmp": null
     }
   ],
   "krishna-buildspace": [
@@ -5680,6 +5729,13 @@
       "gmpPct": 1.47,
       "sub": 6.52,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-27T05:57:29.906Z",
+      "gmp": 2,
+      "gmpPct": 1.47,
+      "sub": 6.52,
+      "iwGmp": null
     }
   ],
   "ecofuel-systems-india": [
@@ -5850,6 +5906,13 @@
       "gmpPct": 5.56,
       "sub": 3.89,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-27T05:57:29.906Z",
+      "gmp": 6,
+      "gmpPct": 5.56,
+      "sub": 3.89,
+      "iwGmp": null
     }
   ],
   "neptune-holidays": [
@@ -5978,6 +6041,13 @@
       "gmpPct": null,
       "sub": 1.12,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-27T05:57:29.906Z",
+      "gmp": null,
+      "gmpPct": null,
+      "sub": 1.12,
+      "iwGmp": null
     }
   ],
   "conceptia-technologies": [
@@ -6081,6 +6151,13 @@
     },
     {
       "t": "2026-12-26T21:59:54.572Z",
+      "gmp": 50,
+      "gmpPct": 61.73,
+      "sub": null,
+      "iwGmp": null
+    },
+    {
+      "t": "2026-12-27T05:57:29.906Z",
       "gmp": 50,
       "gmpPct": 61.73,
       "sub": null,
@@ -6192,6 +6269,13 @@
       "gmpPct": null,
       "sub": 1.32,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-27T05:57:29.906Z",
+      "gmp": null,
+      "gmpPct": null,
+      "sub": 1.32,
+      "iwGmp": null
     }
   ],
   "oswal-cables": [
@@ -6250,11 +6334,25 @@
       "gmpPct": 7.55,
       "sub": null,
       "iwGmp": null
+    },
+    {
+      "t": "2026-12-27T05:57:29.906Z",
+      "gmp": 8,
+      "gmpPct": 7.55,
+      "sub": null,
+      "iwGmp": null
     }
   ],
   "shriram-food-industry": [
     {
       "t": "2026-12-26T21:59:54.572Z",
+      "gmp": 3,
+      "gmpPct": 5.26,
+      "sub": null,
+      "iwGmp": null
+    },
+    {
+      "t": "2026-12-27T05:57:29.906Z",
       "gmp": 3,
       "gmpPct": 5.26,
       "sub": null,
