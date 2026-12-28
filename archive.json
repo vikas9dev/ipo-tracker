@@ -1,9 +1,9 @@
 {
-  "fetchedAt": "2026-12-27T19:52:00.720Z",
+  "fetchedAt": "2026-12-28T22:39:12.401Z",
   "rows": [
     {
-      "name": "Transline Technologies IPO",
-      "fullName": "Transline Technologies IPO",
+      "name": "Transline Technologies",
+      "fullName": "Transline Technologies Ltd. O",
       "cgUrl": "https://www.chittorgarh.com/ipo/transline-technologies-ipo/2575/",
       "cgSlug": "transline-technologies",
       "segment": "mainboard",
@@ -18,8 +18,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Shriram Food Industry IPO",
-      "fullName": "Shriram Food Industry IPO",
+      "name": "Shriram Food Industry",
+      "fullName": "Shriram Food Industry Ltd. O",
       "cgUrl": "https://www.chittorgarh.com/ipo/shriram-food-industry-ipo/2613/",
       "cgSlug": "shriram-food-industry",
       "segment": "mainboard",
@@ -34,8 +34,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Oswal Cables IPO",
-      "fullName": "Oswal Cables IPO",
+      "name": "Oswal Cables",
+      "fullName": "Oswal Cables Ltd. O",
       "cgUrl": "https://www.chittorgarh.com/ipo/oswal-cables-ipo/2677/",
       "cgSlug": "oswal-cables",
       "segment": "mainboard",
@@ -50,8 +50,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Supreet Chemicals IPO",
-      "fullName": "Supreet Chemicals IPO P",
+      "name": "Supreet Chemicals",
+      "fullName": "Supreet Chemicals Ltd. P",
       "cgUrl": "https://www.chittorgarh.com/ipo/supreet-chemicals-ipo/2598/",
       "cgSlug": "supreet-chemicals",
       "segment": "mainboard",
@@ -66,8 +66,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Krishna Buildspace IPO",
-      "fullName": "Krishna Buildspace IPO P",
+      "name": "Krishna Buildspace",
+      "fullName": "Krishna Buildspace Ltd. P",
       "cgUrl": "https://www.chittorgarh.com/ipo/krishna-buildspace-ipo/2839/",
       "cgSlug": "krishna-buildspace",
       "segment": "mainboard",
@@ -82,8 +82,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Sagar Defence Engineering IPO",
-      "fullName": "Sagar Defence Engineering IPO P",
+      "name": "Sagar Defence Engineering",
+      "fullName": "Sagar Defence Engineering Ltd. P",
       "cgUrl": "https://www.chittorgarh.com/ipo/sagar-defence-engineering-ipo/3233/",
       "cgSlug": "sagar-defence-engineering",
       "segment": "mainboard",
@@ -92,14 +92,14 @@
       "listing": "2026-12-30",
       "priceLow": 93,
       "priceHigh": 98,
-      "sizeCr": 3409.29,
-      "freshCr": 1199.79,
+      "sizeCr": 3409.5,
+      "freshCr": 1200,
       "ofsCr": 2209.5,
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Anjali Labtech IPO",
-      "fullName": "Anjali Labtech IPO P",
+      "name": "Anjali Labtech",
+      "fullName": "Anjali Labtech Ltd. LT",
       "cgUrl": "https://www.chittorgarh.com/ipo/anjali-labtech-ipo/2786/",
       "cgSlug": "anjali-labtech",
       "segment": "mainboard",
@@ -114,8 +114,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Appl Containers IPO",
-      "fullName": "Appl Containers IPO",
+      "name": "Appl Containers",
+      "fullName": "Appl Containers Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/appl-containers-ipo/2643/",
       "cgSlug": "appl-containers",
       "segment": "mainboard",
@@ -130,8 +130,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Hotel Polo Towers IPO",
-      "fullName": "Hotel Polo Towers IPO",
+      "name": "Hotel Polo Towers",
+      "fullName": "Hotel Polo Towers Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/hotel-polo-towers-ipo/2649/",
       "cgSlug": "hotel-polo-towers",
       "segment": "mainboard",
@@ -146,8 +146,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Ujin Pharma IPO",
-      "fullName": "Ujin Pharma IPO",
+      "name": "Ujin Pharma",
+      "fullName": "Ujin Pharma Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/ujin-pharma-ipo/3154/",
       "cgSlug": "ujin-pharma",
       "segment": "mainboard",
@@ -162,8 +162,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Carlsberg India IPO",
-      "fullName": "Carlsberg India IPO",
+      "name": "Carlsberg India",
+      "fullName": "Carlsberg India Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/carlsberg-india-ipo/3190/",
       "cgSlug": "carlsberg-india",
       "segment": "mainboard",
@@ -178,8 +178,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Sillverton Industries IPO",
-      "fullName": "Sillverton Industries IPO",
+      "name": "Sillverton Industries",
+      "fullName": "Sillverton Industries Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/sillverton-industries-ipo/2499/",
       "cgSlug": "sillverton-industries",
       "segment": "mainboard",
@@ -194,8 +194,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Svatantra Microfin IPO",
-      "fullName": "Svatantra Microfin IPO",
+      "name": "Svatantra Microfin",
+      "fullName": "Svatantra Microfin Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/svatantra-microfin-ipo/3220/",
       "cgSlug": "svatantra-microfin",
       "segment": "mainboard",
@@ -211,7 +211,7 @@
     },
     {
       "name": "Oravel Stays",
-      "fullName": "Oravel Stays (OYO) IPO",
+      "fullName": "Oravel Stays Ltd. (OYO)",
       "cgUrl": "https://www.chittorgarh.com/ipo/oyo-ipo/2843/",
       "cgSlug": "oyo",
       "segment": "mainboard",
@@ -226,8 +226,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Atomberg Technologies IPO",
-      "fullName": "Atomberg Technologies IPO",
+      "name": "Atomberg Technologies",
+      "fullName": "Atomberg Technologies Ltd. (Atomberg Home)",
       "cgUrl": "https://www.chittorgarh.com/ipo/atomberg-technologies-ipo/3227/",
       "cgSlug": "atomberg-technologies",
       "segment": "mainboard",
@@ -242,8 +242,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Lalbaba Engineering IPO",
-      "fullName": "Lalbaba Engineering IPO",
+      "name": "Lalbaba Engineering",
+      "fullName": "Lalbaba Engineering Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/lalbaba-engineering-ipo/2660/",
       "cgSlug": "lalbaba-engineering",
       "segment": "mainboard",
@@ -258,8 +258,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Social Worth Technologies IPO",
-      "fullName": "Social Worth Technologies IPO",
+      "name": "Social Worth Technologies",
+      "fullName": "Social Worth Technologies Ltd. (Fibe)",
       "cgUrl": "https://www.chittorgarh.com/ipo/social-worth-technologies-ipo/3164/",
       "cgSlug": "social-worth-technologies",
       "segment": "mainboard",
@@ -274,8 +274,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Veritas Finance IPO",
-      "fullName": "Veritas Finance IPO",
+      "name": "Veritas Finance",
+      "fullName": "Veritas Finance Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/veritas-finance-ipo/2006/",
       "cgSlug": "veritas-finance",
       "segment": "mainboard",
@@ -290,8 +290,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "InCred Holdings IPO",
-      "fullName": "InCred Holdings IPO",
+      "name": "InCred Holdings",
+      "fullName": "InCred Holdings Ltd. (INCRED)",
       "cgUrl": "https://www.chittorgarh.com/ipo/incred-holdings-ipo/2797/",
       "cgSlug": "incred-holdings",
       "segment": "mainboard",
@@ -306,8 +306,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Milestone Gears IPO",
-      "fullName": "Milestone Gears IPO",
+      "name": "Milestone Gears",
+      "fullName": "Milestone Gears Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/milestone-gears-ipo/2799/",
       "cgSlug": "milestone-gears",
       "segment": "mainboard",
@@ -322,8 +322,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Mehta Hitech Industries IPO",
-      "fullName": "Mehta Hitech Industries IPO",
+      "name": "Mehta Hitech Industries",
+      "fullName": "Mehta Hitech Industries Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/mehta-hitech-ipo/2833/",
       "cgSlug": "mehta-hitech",
       "segment": "mainboard",
@@ -338,8 +338,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Gujarat Victory Forgings IPO",
-      "fullName": "Gujarat Victory Forgings IPO",
+      "name": "Gujarat Victory Forgings",
+      "fullName": "Gujarat Victory Forgings Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/gujarat-victory-forging-ipo/2975/",
       "cgSlug": "gujarat-victory-forging",
       "segment": "mainboard",
@@ -354,8 +354,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Integris Medtech IPO",
-      "fullName": "Integris Medtech IPO",
+      "name": "Integris Medtech",
+      "fullName": "Integris Medtech Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/integris-medtech-ipo/2774/",
       "cgSlug": "integris-medtech",
       "segment": "mainboard",
@@ -370,8 +370,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Travelstack Tech IPO",
-      "fullName": "Travelstack Tech IPO",
+      "name": "Travelstack Tech",
+      "fullName": "Travelstack Tech Ltd. (Travelstack)",
       "cgUrl": "https://www.chittorgarh.com/ipo/travelstack-tech-ipo/2811/",
       "cgSlug": "travelstack-tech",
       "segment": "mainboard",
@@ -387,7 +387,7 @@
     },
     {
       "name": "TMC Transformers",
-      "fullName": "TMC Transformers (India) IPO",
+      "fullName": "TMC Transformers (India) Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/tmc-transformers-india-ipo/3177/",
       "cgSlug": "tmc-transformers-india",
       "segment": "mainboard",
@@ -402,8 +402,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Encube Ethicals IPO",
-      "fullName": "Encube Ethicals IPO",
+      "name": "Encube Ethicals",
+      "fullName": "Encube Ethicals Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/encube-ethicals-ipo/3211/",
       "cgSlug": "encube-ethicals",
       "segment": "mainboard",
@@ -419,7 +419,7 @@
     },
     {
       "name": "Monomark Engineering",
-      "fullName": "Monomark Engineering (India) IPO",
+      "fullName": "Monomark Engineering (India) Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/monomark-engineering-ipo/2972/",
       "cgSlug": "monomark-engineering",
       "segment": "mainboard",
@@ -434,8 +434,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Swara Baby Products IPO",
-      "fullName": "Swara Baby Products IPO",
+      "name": "Swara Baby Products",
+      "fullName": "Swara Baby Products Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/swara-baby-products-ipo/3186/",
       "cgSlug": "swara-baby-products",
       "segment": "mainboard",
@@ -450,8 +450,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Matangi Rubber IPO",
-      "fullName": "Matangi Rubber IPO",
+      "name": "Matangi Rubber",
+      "fullName": "Matangi Rubber Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/matangi-rubber-ipo/3136/",
       "cgSlug": "matangi-rubber",
       "segment": "mainboard",
@@ -467,7 +467,7 @@
     },
     {
       "name": "Foodlink F&B Holdings",
-      "fullName": "Foodlink F&B Holdings (India) IPO",
+      "fullName": "Foodlink F&B Holdings (India) Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/foodlink-fb-ipo/2493/",
       "cgSlug": "foodlink-fb",
       "segment": "mainboard",
@@ -482,8 +482,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Mahanadi Coalfields IPO",
-      "fullName": "Mahanadi Coalfields IPO",
+      "name": "Mahanadi Coalfields",
+      "fullName": "Mahanadi Coalfields Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/mahanadi-coalfields-ipo/3247/",
       "cgSlug": "mahanadi-coalfields",
       "segment": "mainboard",
@@ -498,8 +498,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Crystal Crop Protection IPO",
-      "fullName": "Crystal Crop Protection IPO",
+      "name": "Crystal Crop Protection",
+      "fullName": "Crystal Crop Protection Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/crystal-crop-protection-ipo/2813/",
       "cgSlug": "crystal-crop-protection",
       "segment": "mainboard",
@@ -514,8 +514,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Bombay Coated & Special Steels IPO",
-      "fullName": "Bombay Coated & Special Steels IPO",
+      "name": "Bombay Coated & Special Steels",
+      "fullName": "Bombay Coated & Special Steels Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/bombay-coated-and-special-steels-ipo/2671/",
       "cgSlug": "bombay-coated-and-special-steels",
       "segment": "mainboard",
@@ -530,8 +530,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "M.K.Sons Fine Jewels IPO",
-      "fullName": "M.K.Sons Fine Jewels IPO",
+      "name": "M.K.Sons Fine Jewels",
+      "fullName": "M.K.Sons Fine Jewels Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/mksons-fine-jewels-ipo/3100/",
       "cgSlug": "mksons-fine-jewels",
       "segment": "mainboard",
@@ -546,8 +546,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "SFC Environmental Technologies IPO",
-      "fullName": "SFC Environmental Technologies IPO",
+      "name": "SFC Environmental Technologies",
+      "fullName": "SFC Environmental Technologies Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/sfc-environmental-technologies-ipo/2070/",
       "cgSlug": "sfc-environmental-technologies",
       "segment": "mainboard",
@@ -562,8 +562,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "BLS Polymers IPO",
-      "fullName": "BLS Polymers IPO",
+      "name": "BLS Polymers",
+      "fullName": "BLS Polymers Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/bls-polymers-ipo/2559/",
       "cgSlug": "bls-polymers",
       "segment": "mainboard",
@@ -578,8 +578,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "EAAA India Alternatives IPO",
-      "fullName": "EAAA India Alternatives IPO",
+      "name": "EAAA India Alternatives",
+      "fullName": "EAAA India Alternatives Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/eaaa-india-alternatives-ipo/2061/",
       "cgSlug": "eaaa-india-alternatives",
       "segment": "mainboard",
@@ -594,8 +594,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Paras Healthcare IPO",
-      "fullName": "Paras Healthcare IPO",
+      "name": "Paras Healthcare",
+      "fullName": "Paras Healthcare Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/paras-healthcare-ipo/2256/",
       "cgSlug": "paras-healthcare",
       "segment": "mainboard",
@@ -610,8 +610,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Jio Platforms IPO",
-      "fullName": "Jio Platforms IPO",
+      "name": "Jio Platforms",
+      "fullName": "Jio Platforms Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/jio-platforms-ipo/3152/",
       "cgSlug": "jio-platforms",
       "segment": "mainboard",
@@ -626,8 +626,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Sahajanand Medical Technologies IPO",
-      "fullName": "Sahajanand Medical Technologies IPO",
+      "name": "Sahajanand Medical Technologies",
+      "fullName": "Sahajanand Medical Technologies Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/sahajanand-medical-technologies-ipo/2550/",
       "cgSlug": "sahajanand-medical-technologies",
       "segment": "mainboard",
@@ -642,8 +642,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Bonfiglioli Transmissions IPO",
-      "fullName": "Bonfiglioli Transmissions IPO",
+      "name": "Bonfiglioli Transmissions",
+      "fullName": "Bonfiglioli Transmissions Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/bonfiglioli-transmissions-ipo/2861/",
       "cgSlug": "bonfiglioli-transmissions",
       "segment": "mainboard",
@@ -658,8 +658,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Zetwerk Manufacturing Businesses IPO",
-      "fullName": "Zetwerk Manufacturing Businesses IPO",
+      "name": "Zetwerk Manufacturing Businesses",
+      "fullName": "Zetwerk Manufacturing Businesses Ltd. (Zetwerk)",
       "cgUrl": "https://www.chittorgarh.com/ipo/zetwerk-ipo/3091/",
       "cgSlug": "zetwerk",
       "segment": "mainboard",
@@ -674,8 +674,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Tonbo Imaging India IPO",
-      "fullName": "Tonbo Imaging India IPO",
+      "name": "Tonbo Imaging India",
+      "fullName": "Tonbo Imaging India Ltd. (TONBO)",
       "cgUrl": "https://www.chittorgarh.com/ipo/tonbo-imaging-india-ipo/3215/",
       "cgSlug": "tonbo-imaging-india",
       "segment": "mainboard",
@@ -690,8 +690,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Fusion CX IPO",
-      "fullName": "Fusion CX IPO",
+      "name": "Fusion CX",
+      "fullName": "Fusion CX Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/fusion-cx-ipo/2455/",
       "cgSlug": "fusion-cx",
       "segment": "mainboard",
@@ -706,8 +706,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "HD Fire Protect IPO",
-      "fullName": "HD Fire Protect IPO",
+      "name": "HD Fire Protect",
+      "fullName": "HD Fire Protect Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/hd-fire-protect-ipo/2628/",
       "cgSlug": "hd-fire-protect",
       "segment": "mainboard",
@@ -722,8 +722,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Vishal Nirmiti IPO",
-      "fullName": "Vishal Nirmiti IPO",
+      "name": "Vishal Nirmiti",
+      "fullName": "Vishal Nirmiti Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/vishal-nirmiti-ipo/2665/",
       "cgSlug": "vishal-nirmiti",
       "segment": "mainboard",
@@ -738,8 +738,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Nityas Gems & Jewellery IPO",
-      "fullName": "Nityas Gems & Jewellery IPO",
+      "name": "Nityas Gems & Jewellery",
+      "fullName": "Nityas Gems & Jewellery Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/nityas-gems-jewellery-ipo/2974/",
       "cgSlug": "nityas-gems-jewellery",
       "segment": "mainboard",
@@ -754,8 +754,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Shah Investor's Home IPO",
-      "fullName": "Shah Investor's Home IPO",
+      "name": "Shah Investor's Home",
+      "fullName": "Shah Investor's Home Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/shah-investors-home-ipo/2657/",
       "cgSlug": "shah-investors-home",
       "segment": "mainboard",
@@ -770,8 +770,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "SRIT India IPO",
-      "fullName": "SRIT India IPO",
+      "name": "SRIT India",
+      "fullName": "SRIT India Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/srit-india-ipo/2858/",
       "cgSlug": "srit-india",
       "segment": "mainboard",
@@ -786,8 +786,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Runwal Enterprises IPO",
-      "fullName": "Runwal Enterprises IPO",
+      "name": "Runwal Enterprises",
+      "fullName": "Runwal Enterprises Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/runwal-enterprises-ipo/2298/",
       "cgSlug": "runwal-enterprises",
       "segment": "mainboard",
@@ -802,8 +802,8 @@
       "listingAt": "BSE, NSE"
     },
     {
-      "name": "Conceptia Technologies IPO",
-      "fullName": "Conceptia Technologies IPO",
+      "name": "Conceptia Technologies",
+      "fullName": "Conceptia Technologies Ltd. O",
       "cgUrl": "https://www.chittorgarh.com/ipo/conceptia-technologies-ipo/3330/",
       "cgSlug": "conceptia-technologies",
       "segment": "sme",
@@ -818,8 +818,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Maharaja Polyfab IPO",
-      "fullName": "Maharaja Polyfab IPO P",
+      "name": "Maharaja Polyfab",
+      "fullName": "Maharaja Polyfab Ltd. P",
       "cgUrl": "https://www.chittorgarh.com/ipo/maharaja-polyfab-ipo/3263/",
       "cgSlug": "maharaja-polyfab",
       "segment": "sme",
@@ -834,8 +834,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Neptune Holidays IPO",
-      "fullName": "Neptune Holidays IPO P",
+      "name": "Neptune Holidays",
+      "fullName": "Neptune Holidays Ltd. P",
       "cgUrl": "https://www.chittorgarh.com/ipo/neptune-holidays-ipo/2044/",
       "cgSlug": "neptune-holidays",
       "segment": "sme",
@@ -850,8 +850,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Ecofuel Systems India IPO",
-      "fullName": "Ecofuel Systems India IPO P",
+      "name": "Ecofuel Systems India",
+      "fullName": "Ecofuel Systems India Ltd. P",
       "cgUrl": "https://www.chittorgarh.com/ipo/ecofuel-systems-india-ipo/2060/",
       "cgSlug": "ecofuel-systems-india",
       "segment": "sme",
@@ -866,8 +866,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Apar Advertisers IPO",
-      "fullName": "Apar Advertisers IPO P",
+      "name": "Apar Advertisers",
+      "fullName": "Apar Advertisers Ltd. LT",
       "cgUrl": "https://www.chittorgarh.com/ipo/apar-advertisers-ipo/3196/",
       "cgSlug": "apar-advertisers",
       "segment": "sme",
@@ -882,8 +882,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Harit Industries IPO",
-      "fullName": "Harit Industries IPO",
+      "name": "Harit Industries",
+      "fullName": "Harit Industries Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/harit-industries-ipo/2960/",
       "cgSlug": "harit-industries",
       "segment": "sme",
@@ -898,8 +898,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Dasra Healthcare IPO",
-      "fullName": "Dasra Healthcare IPO",
+      "name": "Dasra Healthcare",
+      "fullName": "Dasra Healthcare Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/dasra-healthcare-ipo/2185/",
       "cgSlug": "dasra-healthcare",
       "segment": "sme",
@@ -914,8 +914,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Meta Tech Ventures IPO",
-      "fullName": "Meta Tech Ventures IPO",
+      "name": "Meta Tech Ventures",
+      "fullName": "Meta Tech Ventures Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/meta-tech-ventures-ipo/3209/",
       "cgSlug": "meta-tech-ventures",
       "segment": "sme",
@@ -930,8 +930,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Paptech Corp IPO",
-      "fullName": "Paptech Corp IPO",
+      "name": "Paptech Corp",
+      "fullName": "Paptech Corp Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/paptech-corp-ipo/3250/",
       "cgSlug": "paptech-corp",
       "segment": "sme",
@@ -946,8 +946,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Alps Digital Devices IPO",
-      "fullName": "Alps Digital Devices IPO",
+      "name": "Alps Digital Devices",
+      "fullName": "Alps Digital Devices Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/alps-digital-devices-ipo/3362/",
       "cgSlug": "alps-digital-devices",
       "segment": "sme",
@@ -962,8 +962,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Govindah Nutrition IPO",
-      "fullName": "Govindah Nutrition IPO",
+      "name": "Govindah Nutrition",
+      "fullName": "Govindah Nutrition Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/govindah-nutrition-ipo/2744/",
       "cgSlug": "govindah-nutrition",
       "segment": "sme",
@@ -978,8 +978,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Sobo Films Holdings IPO",
-      "fullName": "Sobo Films Holdings IPO",
+      "name": "Sobo Films Holdings",
+      "fullName": "Sobo Films Holdings Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/sobo-films-holdings-ipo/2717/",
       "cgSlug": "sobo-films-holdings",
       "segment": "sme",
@@ -994,8 +994,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Aditya Creative Ornaments IPO",
-      "fullName": "Aditya Creative Ornaments IPO",
+      "name": "Aditya Creative Ornaments",
+      "fullName": "Aditya Creative Ornaments Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/aditya-creative-ornaments-ipo/3237/",
       "cgSlug": "aditya-creative-ornaments",
       "segment": "sme",
@@ -1010,8 +1010,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Mother Agri Food IPO",
-      "fullName": "Mother Agri Food IPO",
+      "name": "Mother Agri Food",
+      "fullName": "Mother Agri Food Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/mother-agri-food-ipo/2814/",
       "cgSlug": "mother-agri-food",
       "segment": "sme",
@@ -1026,8 +1026,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Shreyas Fabtech IPO",
-      "fullName": "Shreyas Fabtech IPO",
+      "name": "Shreyas Fabtech",
+      "fullName": "Shreyas Fabtech Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/shreyas-fabtech-ipo/2466/",
       "cgSlug": "shreyas-fabtech",
       "segment": "sme",
@@ -1042,8 +1042,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Yogiraj Powertech IPO",
-      "fullName": "Yogiraj Powertech IPO",
+      "name": "Yogiraj Powertech",
+      "fullName": "Yogiraj Powertech Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/yogiraj-powertech-ipo/2996/",
       "cgSlug": "yogiraj-powertech",
       "segment": "sme",
@@ -1058,8 +1058,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Cloud Interiors IPO",
-      "fullName": "Cloud Interiors IPO",
+      "name": "Cloud Interiors",
+      "fullName": "Cloud Interiors Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/cloud-interiors-ipo/3146/",
       "cgSlug": "cloud-interiors",
       "segment": "sme",
@@ -1074,8 +1074,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Shree Balajee Tapes & Packaging IPO",
-      "fullName": "Shree Balajee Tapes & Packaging IPO",
+      "name": "Shree Balajee Tapes & Packaging",
+      "fullName": "Shree Balajee Tapes & Packaging Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/shree-balajee-tapes-packaging-ipo/3232/",
       "cgSlug": "shree-balajee-tapes-packaging",
       "segment": "sme",
@@ -1090,8 +1090,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Vishwas Refoils & Consumer IPO",
-      "fullName": "Vishwas Refoils & Consumer IPO",
+      "name": "Vishwas Refoils & Consumer",
+      "fullName": "Vishwas Refoils & Consumer Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/vishwas-refoils-consumer-ipo/3230/",
       "cgSlug": "vishwas-refoils-consumer",
       "segment": "sme",
@@ -1106,8 +1106,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "A J Packaging IPO",
-      "fullName": "A J Packaging IPO",
+      "name": "A J Packaging",
+      "fullName": "A J Packaging Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/a-j-packaging-ipo/2978/",
       "cgSlug": "a-j-packaging",
       "segment": "sme",
@@ -1122,8 +1122,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Airpro Technology India IPO",
-      "fullName": "Airpro Technology India IPO",
+      "name": "Airpro Technology India",
+      "fullName": "Airpro Technology India Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/airpro-technology-ipo/3161/",
       "cgSlug": "airpro-technology",
       "segment": "sme",
@@ -1138,8 +1138,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Shree Siddhivinayak Greentech Industries IPO",
-      "fullName": "Shree Siddhivinayak Greentech Industries IPO",
+      "name": "Shree Siddhivinayak Greentech Industries",
+      "fullName": "Shree Siddhivinayak Greentech Industries Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/shree-siddhivinayak-greentech-industries-ipo/3195/",
       "cgSlug": "shree-siddhivinayak-greentech-industries",
       "segment": "sme",
@@ -1154,8 +1154,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Watrana Rentals IPO",
-      "fullName": "Watrana Rentals IPO",
+      "name": "Watrana Rentals",
+      "fullName": "Watrana Rentals Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/watrana-rentals-ipo/2503/",
       "cgSlug": "watrana-rentals",
       "segment": "sme",
@@ -1170,8 +1170,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Vedant Poly Fabs IPO",
-      "fullName": "Vedant Poly Fabs IPO",
+      "name": "Vedant Poly Fabs",
+      "fullName": "Vedant Poly Fabs Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/vedant-poly-fabs-ipo/3143/",
       "cgSlug": "vedant-poly-fabs",
       "segment": "sme",
@@ -1186,8 +1186,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Maxwell Engineering Solutions IPO",
-      "fullName": "Maxwell Engineering Solutions IPO",
+      "name": "Maxwell Engineering Solutions",
+      "fullName": "Maxwell Engineering Solutions Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/maxwell-engineering-solutions-ipo/2704/",
       "cgSlug": "maxwell-engineering-solutions",
       "segment": "sme",
@@ -1202,8 +1202,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Vectras Enprocon IPO",
-      "fullName": "Vectras Enprocon IPO",
+      "name": "Vectras Enprocon",
+      "fullName": "Vectras Enprocon Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/vectras-enprocon-ipo/2740/",
       "cgSlug": "vectras-enprocon",
       "segment": "sme",
@@ -1219,7 +1219,7 @@
     },
     {
       "name": "HGS",
-      "fullName": "HGS (India) IPO",
+      "fullName": "HGS (India) Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/hgs-india-ipo/2981/",
       "cgSlug": "hgs-india",
       "segment": "sme",
@@ -1234,8 +1234,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Johnsoncab Electricals IPO",
-      "fullName": "Johnsoncab Electricals IPO",
+      "name": "Johnsoncab Electricals",
+      "fullName": "Johnsoncab Electricals Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/johnsoncab-electricals-ipo/3217/",
       "cgSlug": "johnsoncab-electricals",
       "segment": "sme",
@@ -1250,8 +1250,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Antala Industries IPO",
-      "fullName": "Antala Industries IPO",
+      "name": "Antala Industries",
+      "fullName": "Antala Industries Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/antala-industries-ipo/3221/",
       "cgSlug": "antala-industries",
       "segment": "sme",
@@ -1266,8 +1266,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Ajwa Projects IPO",
-      "fullName": "Ajwa Projects IPO",
+      "name": "Ajwa Projects",
+      "fullName": "Ajwa Projects Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/ajwa-projects-ipo/2761/",
       "cgSlug": "ajwa-projects",
       "segment": "sme",
@@ -1282,8 +1282,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Carver Roboweld IPO",
-      "fullName": "Carver Roboweld IPO",
+      "name": "Carver Roboweld",
+      "fullName": "Carver Roboweld Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/carver-roboweld-ipo/3239/",
       "cgSlug": "carver-roboweld",
       "segment": "sme",
@@ -1298,8 +1298,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Wiscon Industries IPO",
-      "fullName": "Wiscon Industries IPO",
+      "name": "Wiscon Industries",
+      "fullName": "Wiscon Industries Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/wiscon-industries-ipo/3202/",
       "cgSlug": "wiscon-industries",
       "segment": "sme",
@@ -1314,8 +1314,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Core4 Engineers IPO",
-      "fullName": "Core4 Engineers IPO",
+      "name": "Core4 Engineers",
+      "fullName": "Core4 Engineers Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/core4-engineers-ipo/2969/",
       "cgSlug": "core4-engineers",
       "segment": "sme",
@@ -1330,8 +1330,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Shellz India IPO",
-      "fullName": "Shellz India IPO",
+      "name": "Shellz India",
+      "fullName": "Shellz India Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/shellz-india-ipo/2966/",
       "cgSlug": "shellz-india",
       "segment": "sme",
@@ -1346,8 +1346,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Ravita Engineering Services IPO",
-      "fullName": "Ravita Engineering Services IPO",
+      "name": "Ravita Engineering Services",
+      "fullName": "Ravita Engineering Services Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/ravita-engineering-services-ipo/2959/",
       "cgSlug": "ravita-engineering-services",
       "segment": "sme",
@@ -1362,8 +1362,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Vaibhav Vyapaar IPO",
-      "fullName": "Vaibhav Vyapaar IPO",
+      "name": "Vaibhav Vyapaar",
+      "fullName": "Vaibhav Vyapaar Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/vaibhav-vyapaar-ipo/3180/",
       "cgSlug": "vaibhav-vyapaar",
       "segment": "sme",
@@ -1378,8 +1378,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "R.K.Fashion Accessories IPO",
-      "fullName": "R.K.Fashion Accessories IPO",
+      "name": "R.K.Fashion Accessories",
+      "fullName": "R.K.Fashion Accessories Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/rkfashion-accessories-ipo/3138/",
       "cgSlug": "rkfashion-accessories",
       "segment": "sme",
@@ -1394,8 +1394,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Paramount Syntex IPO",
-      "fullName": "Paramount Syntex IPO",
+      "name": "Paramount Syntex",
+      "fullName": "Paramount Syntex Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/paramount-syntex-ipo/2743/",
       "cgSlug": "paramount-syntex",
       "segment": "sme",
@@ -1410,8 +1410,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Acme India Industries IPO",
-      "fullName": "Acme India Industries IPO",
+      "name": "Acme India Industries",
+      "fullName": "Acme India Industries Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/acme-india-industries-ipo/2748/",
       "cgSlug": "acme-india-industries",
       "segment": "sme",
@@ -1426,8 +1426,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "TNA Solutions IPO",
-      "fullName": "TNA Solutions IPO",
+      "name": "TNA Solutions",
+      "fullName": "TNA Solutions Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/tna-solutions-ipo/3216/",
       "cgSlug": "tna-solutions",
       "segment": "sme",
@@ -1442,8 +1442,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Dove Soft IPO",
-      "fullName": "Dove Soft IPO",
+      "name": "Dove Soft",
+      "fullName": "Dove Soft Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/dove-soft-ipo/2424/",
       "cgSlug": "dove-soft",
       "segment": "sme",
@@ -1458,8 +1458,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "SJP Ultrasonics IPO",
-      "fullName": "SJP Ultrasonics IPO",
+      "name": "SJP Ultrasonics",
+      "fullName": "SJP Ultrasonics Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/sjp-ultrasonic-ipo/2703/",
       "cgSlug": "sjp-ultrasonic",
       "segment": "sme",
@@ -1474,8 +1474,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Eventions IPO",
-      "fullName": "Eventions IPO",
+      "name": "Eventions",
+      "fullName": "Eventions Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/eventions-ipo/3006/",
       "cgSlug": "eventions",
       "segment": "sme",
@@ -1490,8 +1490,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Sollfege Smart Electronics IPO",
-      "fullName": "Sollfege Smart Electronics IPO",
+      "name": "Sollfege Smart Electronics",
+      "fullName": "Sollfege Smart Electronics Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/sollfege-smart-electronics-ipo/3086/",
       "cgSlug": "sollfege-smart-electronics",
       "segment": "sme",
@@ -1506,8 +1506,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Omara Ventures India IPO",
-      "fullName": "Omara Ventures India IPO",
+      "name": "Omara Ventures India",
+      "fullName": "Omara Ventures India Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/omara-ventures-india-ipo/3194/",
       "cgSlug": "omara-ventures-india",
       "segment": "sme",
@@ -1522,8 +1522,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "EverestIMS Technologies IPO",
-      "fullName": "EverestIMS Technologies IPO",
+      "name": "EverestIMS Technologies",
+      "fullName": "EverestIMS Technologies Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/everestims-technologies-ipo/2063/",
       "cgSlug": "everestims-technologies",
       "segment": "sme",
@@ -1538,8 +1538,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Black Opal Consultants IPO",
-      "fullName": "Black Opal Consultants IPO",
+      "name": "Black Opal Consultants",
+      "fullName": "Black Opal Consultants Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/black-opal-consultants-ipo/2798/",
       "cgSlug": "black-opal-consultants",
       "segment": "sme",
@@ -1554,8 +1554,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Papadmalji Agro Foods IPO",
-      "fullName": "Papadmalji Agro Foods IPO",
+      "name": "Papadmalji Agro Foods",
+      "fullName": "Papadmalji Agro Foods Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/papadmalji-agro-foods-ipo/2823/",
       "cgSlug": "papadmalji-agro-foods",
       "segment": "sme",
@@ -1570,8 +1570,8 @@
       "listingAt": "NSE SME"
     },
     {
-      "name": "Vans Electroengineerings IPO",
-      "fullName": "Vans Electroengineerings IPO",
+      "name": "Vans Electroengineerings",
+      "fullName": "Vans Electroengineerings Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/vans-electroengineerings-ipo/3197/",
       "cgSlug": "vans-electroengineerings",
       "segment": "sme",
@@ -1586,8 +1586,8 @@
       "listingAt": "BSE SME"
     },
     {
-      "name": "Shree TNB Polymers IPO",
-      "fullName": "Shree TNB Polymers IPO",
+      "name": "Shree TNB Polymers",
+      "fullName": "Shree TNB Polymers Ltd.",
       "cgUrl": "https://www.chittorgarh.com/ipo/shree-tnb-polymers-ipo/3095/",
       "cgSlug": "shree-tnb-polymers",
       "segment": "sme",
