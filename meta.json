@@ -1,8 +1,10 @@
 {
-  "lastRun": "2026-12-28T22:39:12.401Z",
+  "lastRun": "2026-12-29T07:21:20.916Z",
   "lastOk": "2026-12-28T22:39:12.401Z",
-  "ok": true,
-  "errors": {},
+  "ok": false,
+  "errors": {
+    "investorgain": "page loaded but no IPO rows were found (layout change?)"
+  },
   "archiveAt": "2026-12-28T22:39:12.401Z",
   "counts": {
     "ipos": 60,
